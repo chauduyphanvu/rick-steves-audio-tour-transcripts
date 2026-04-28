@@ -1,0 +1,8156 @@
+{
+  "source": "vienna-st-stephens-cathedral [vienna-st-stephens-cathedral].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "vienna-st-stephens-cathedral",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/vienna-st-stephens-cathedral.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.0,
+      "end": 2.78,
+      "text": "St. Stephen's Cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 3.86,
+      "end": 5.98,
+      "text": "Welcome to St. Stephen's Cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 6.8,
+      "end": 9.9,
+      "text": "This massive church with its 450-foot steeple",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 9.9,
+      "end": 12.74,
+      "text": "is the Gothic needle around which Vienna spins.",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 13.66,
+      "end": 15.36,
+      "text": "It's survived many wars",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 15.36,
+      "end": 18.5,
+      "text": "and today symbolizes the city's irrepressible spirit.",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 19.96,
+      "end": 21.52,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 22.18,
+      "end": 25.02,
+      "text": "Thanks for joining me on a visit to St. Stephen's Cathedral,",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 25.52,
+      "end": 28.0,
+      "text": "known to the Viennese as Steffen's Dome.",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 29.0,
+      "end": 31.76,
+      "text": "We'll see it both outside and in.",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 32.74,
+      "end": 34.5,
+      "text": "First, the soaring exterior",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 34.5,
+      "end": 37.56,
+      "text": "with its massive tower and colorful tile roof.",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 38.5,
+      "end": 41.76,
+      "text": "Then inside, there's the vaulted nave studded with statues.",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 43.0,
+      "end": 44.24,
+      "text": "We'll gaze into the eyes",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 44.24,
+      "end": 46.32,
+      "text": "of a remarkably lifelike self-portrait.",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 46.94,
+      "end": 49.3,
+      "text": "We'll see the chapel where Mozart was married,",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 49.9,
+      "end": 53.62,
+      "text": "plus an eclectic assortment of tombs, altars, and icons",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 53.62,
+      "end": 55.5,
+      "text": "from the Habsburg's mighty empire.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 55.5,
+      "end": 59.44,
+      "text": "Oh, yes, and a cannonball lodged in the wall.",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 60.86,
+      "end": 62.66,
+      "text": "Allow 45 minutes for this visit.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 63.86,
+      "end": 66.24,
+      "text": "The church is free to enter for a quick view from the doorway.",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 66.86,
+      "end": 68.68,
+      "text": "But to see all the sights inside,",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 68.84,
+      "end": 69.84,
+      "text": "you'll need to pay admission.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 71.18,
+      "end": 73.16,
+      "text": "According to the church's medieval creators,",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 73.66,
+      "end": 76.66,
+      "text": "St. Stephen's stands like a giant, jeweled reliquary,",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 76.88,
+      "end": 77.6,
+      "text": "praising God.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 78.56,
+      "end": 80.1,
+      "text": "Today, the church and its tower",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 80.1,
+      "end": 82.9,
+      "text": "have become Vienna's most iconic image.",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 85.96,
+      "end": 87.46,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 87.76,
+      "end": 90.34,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 90.82,
+      "end": 91.6,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 92.1,
+      "end": 93.62,
+      "text": "Guten Tag herr, Steves.",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 94.04,
+      "end": 96.04,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 96.04,
+      "end": 98.16,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 98.54,
+      "end": 100.18,
+      "text": "And my first tip",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 100.18,
+      "end": 102.1,
+      "text": "is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 103.1,
+      "end": 104.24,
+      "text": "Just press the icon",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 104.24,
+      "end": 106.04,
+      "text": "at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 106.04,
+      "end": 107.42,
+      "text": "You'll find any updates",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 107.42,
+      "end": 109.6,
+      "text": "and helpful instructions unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 110.2,
+      "end": 111.24,
+      "text": "Things like closures,",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 111.62,
+      "end": 112.28,
+      "text": "opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 112.58,
+      "end": 114.08,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 114.66,
+      "end": 115.8,
+      "text": "There's also tips",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 115.8,
+      "end": 117.68,
+      "text": "on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 117.68,
+      "end": 119.32,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 119.86,
+      "end": 120.16,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 120.4,
+      "end": 122.3,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 122.3,
+      "end": 123.84,
+      "text": "to review our updates",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 123.84,
+      "end": 125.24,
+      "text": "and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 125.7,
+      "end": 126.2,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 126.4,
+      "end": 127.02,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 127.56,
+      "end": 128.04,
+      "text": "And then...",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 129.06,
+      "end": 130.66,
+      "text": "Let the tour begin!",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 130.66,
+      "end": 136.06,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 136.6,
+      "end": 137.68,
+      "text": "The cathedral exterior.",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 139.24,
+      "end": 140.96,
+      "text": "Begin at Stephan's Plotz,",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 141.12,
+      "end": 142.7,
+      "text": "the square outside the church.",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 143.24,
+      "end": 145.18,
+      "text": "We'll start along the right-hand side",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 145.18,
+      "end": 146.04,
+      "text": "of St. Stephen's,",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 146.16,
+      "end": 147.54,
+      "text": "that is, the south side.",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 148.3,
+      "end": 150.24,
+      "text": "Find a spot where you can take in",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 150.24,
+      "end": 152.92,
+      "text": "the sheer magnitude of this massive church",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 152.92,
+      "end": 155.14,
+      "text": "with its skyscraping spire.",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 156.14,
+      "end": 157.78,
+      "text": "St. Stephen's is a marvel",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 157.78,
+      "end": 158.86,
+      "text": "of medieval architecture.",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 158.86,
+      "end": 161.28,
+      "text": "The towers and prickly steeples,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 161.8,
+      "end": 162.52,
+      "text": "pointed arches,",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 162.82,
+      "end": 163.4,
+      "text": "gargoyles,",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 163.66,
+      "end": 163.98,
+      "text": "statues,",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 164.44,
+      "end": 166.82,
+      "text": "and the colorful mosaic tile roof.",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 167.36,
+      "end": 168.66,
+      "text": "For 1,500 years,",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 168.82,
+      "end": 169.74,
+      "text": "this spot has been",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 169.74,
+      "end": 171.98,
+      "text": "the center of Vienna's Christian faith.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 172.86,
+      "end": 174.24,
+      "text": "The church we see today",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 174.24,
+      "end": 176.3,
+      "text": "is the third to occupy this space.",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 177.26,
+      "end": 178.98,
+      "text": "After a fire burned the previous church",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 178.98,
+      "end": 179.98,
+      "text": "around 1250,",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 180.28,
+      "end": 182.12,
+      "text": "today's entrance facade was built.",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 183.1,
+      "end": 184.6,
+      "text": "Over the next two and a half centuries,",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 184.74,
+      "end": 185.8,
+      "text": "they extended the nave",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 185.8,
+      "end": 186.78,
+      "text": "and added towers",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 186.78,
+      "end": 188.2,
+      "text": "at the end of each transept.",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 188.86,
+      "end": 190.24,
+      "text": "St. Stephen's covers",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 190.24,
+      "end": 191.74,
+      "text": "almost an acre of land.",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 192.46,
+      "end": 193.66,
+      "text": "That was a huge church",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 193.66,
+      "end": 195.86,
+      "text": "for a small medieval town of 10,000.",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 196.52,
+      "end": 197.52,
+      "text": "But Vienna's founder,",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 197.68,
+      "end": 199.44,
+      "text": "the Habsburg Duke Rudolf IV,",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 199.76,
+      "end": 201.76,
+      "text": "wanted to put his hometown on the map.",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 202.42,
+      "end": 203.26,
+      "text": "In 1340,",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 203.36,
+      "end": 204.8,
+      "text": "he bankrolled new construction.",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 205.64,
+      "end": 207.08,
+      "text": "St. Stephen's was to be bigger",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 207.08,
+      "end": 209.36,
+      "text": "than even St. Vitus Cathedral in Prague.",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 210.42,
+      "end": 211.22,
+      "text": "A century later,",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 211.46,
+      "end": 212.9,
+      "text": "the new church was so grand,",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 213.1,
+      "end": 214.4,
+      "text": "it helped convince the authorities",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 214.4,
+      "end": 216.06,
+      "text": "that Vienna deserved a bishop.",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 216.06,
+      "end": 219.02,
+      "text": "So the church became a cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 219.82,
+      "end": 220.34,
+      "text": "Politically,",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 220.46,
+      "end": 221.82,
+      "text": "Vienna soon replaced Prague",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 221.82,
+      "end": 224.28,
+      "text": "as the capital of the Holy Roman Empire.",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 225.28,
+      "end": 227.02,
+      "text": "The impressive south tower",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 227.02,
+      "end": 228.64,
+      "text": "is 450 feet tall",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 228.64,
+      "end": 230.7,
+      "text": "and capped with a golden orb and cross.",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 231.38,
+      "end": 232.98,
+      "text": "It took two generations to build,",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 233.08,
+      "end": 234.2,
+      "text": "about 65 years,",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 234.34,
+      "end": 236.36,
+      "text": "and was finished in 1433.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 237.04,
+      "end": 238.78,
+      "text": "No church spire in the empire",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 238.78,
+      "end": 239.98,
+      "text": "would ever be taller,",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 240.26,
+      "end": 241.44,
+      "text": "by Habsburg decree.",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 241.44,
+      "end": 243.48,
+      "text": "The tower is a rarity",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 243.48,
+      "end": 244.54,
+      "text": "among medieval churches",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 244.54,
+      "end": 245.98,
+      "text": "in that it was actually completed",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 245.98,
+      "end": 246.86,
+      "text": "as planned.",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 247.6,
+      "end": 248.5,
+      "text": "Many church towers,",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 248.72,
+      "end": 250.26,
+      "text": "like St. Stephen's North Tower,",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 250.64,
+      "end": 251.66,
+      "text": "remained unfinished",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 251.66,
+      "end": 252.4,
+      "text": "by the time",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 252.4,
+      "end": 253.98,
+      "text": "the Gothic style petered out.",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 255.04,
+      "end": 257.56,
+      "text": "With its 360-degree view,",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 257.86,
+      "end": 258.58,
+      "text": "the south tower",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 258.58,
+      "end": 259.4,
+      "text": "was once key",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 259.4,
+      "end": 260.56,
+      "text": "to the city's defense,",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 260.98,
+      "end": 262.64,
+      "text": "functioning as a lookout point.",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 263.6,
+      "end": 264.18,
+      "text": "These days,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 264.28,
+      "end": 265.44,
+      "text": "it offers a great view",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 265.44,
+      "end": 266.26,
+      "text": "to tourists.",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 266.26,
+      "end": 267.84,
+      "text": "But you'll earn it.",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 268.14,
+      "end": 270.86,
+      "text": "It's 343 tightly wound steps",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 270.86,
+      "end": 272.58,
+      "text": "up a spiral staircase.",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 273.68,
+      "end": 273.92,
+      "text": "Lisa,",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 274.02,
+      "end": 274.82,
+      "text": "they tell me that hike",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 274.82,
+      "end": 276.46,
+      "text": "burns about one soccer tort",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 276.46,
+      "end": 277.28,
+      "text": "worth of calories.",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 278.0,
+      "end": 278.7,
+      "text": "Oh, good.",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 278.78,
+      "end": 279.92,
+      "text": "I'll need to see it twice.",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 280.86,
+      "end": 281.64,
+      "text": "Once on top,",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 281.7,
+      "end": 282.34,
+      "text": "you can look down",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 282.34,
+      "end": 283.76,
+      "text": "on the church's colorful roof.",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 284.3,
+      "end": 285.46,
+      "text": "You can see Vienna's",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 285.46,
+      "end": 286.6,
+      "text": "low-level skyline,",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 286.78,
+      "end": 287.96,
+      "text": "how major skyscrapers",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 287.96,
+      "end": 289.44,
+      "text": "are exiled to the outskirts.",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 289.94,
+      "end": 291.18,
+      "text": "And in the distance,",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 291.38,
+      "end": 292.24,
+      "text": "to the southwest,",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 292.64,
+      "end": 293.56,
+      "text": "the green hills",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 293.56,
+      "end": 294.62,
+      "text": "of the Vienna woods",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 294.62,
+      "end": 296.84,
+      "text": "mark the start of the Alps.",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 297.96,
+      "end": 299.22,
+      "text": "For more than half a millennium,",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 299.38,
+      "end": 300.42,
+      "text": "St. Stephen's has been",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 300.42,
+      "end": 302.0,
+      "text": "the heart and soul of Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 302.68,
+      "end": 303.4,
+      "text": "Check your pockets",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 303.4,
+      "end": 304.36,
+      "text": "for 10-cent coins.",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 304.92,
+      "end": 305.94,
+      "text": "You'll see that Austria's",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 305.94,
+      "end": 306.92,
+      "text": "picked the south tower",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 306.92,
+      "end": 307.94,
+      "text": "as their icon.",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 308.82,
+      "end": 309.52,
+      "text": "Even today,",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 309.68,
+      "end": 310.44,
+      "text": "the Viennese have",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 310.44,
+      "end": 311.54,
+      "text": "an affectionate nickname",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 311.54,
+      "end": 312.2,
+      "text": "for the tower.",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 312.78,
+      "end": 313.44,
+      "text": "They call it",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 313.44,
+      "end": 313.98,
+      "text": "Steffel,",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 314.28,
+      "end": 315.28,
+      "text": "or Little Stevie.",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 316.32,
+      "end": 317.7,
+      "text": "Now let's look closer",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 317.7,
+      "end": 318.34,
+      "text": "at the church.",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 318.94,
+      "end": 319.88,
+      "text": "The colorful roof",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 319.88,
+      "end": 320.86,
+      "text": "is sharply pitched",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 320.86,
+      "end": 322.52,
+      "text": "and stands 200 feet tall.",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 323.16,
+      "end": 323.88,
+      "text": "It's covered in",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 323.88,
+      "end": 326.22,
+      "text": "230,000 ceramic tiles.",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 326.96,
+      "end": 327.94,
+      "text": "The zigzag pattern",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 327.94,
+      "end": 328.98,
+      "text": "here on the south side",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 328.98,
+      "end": 330.0,
+      "text": "is purely decorative",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 330.0,
+      "end": 331.54,
+      "text": "with no special symbolism.",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 332.64,
+      "end": 333.16,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 333.4,
+      "end": 334.68,
+      "text": "find the middle buttress.",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 335.6,
+      "end": 336.16,
+      "text": "Look above",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 336.16,
+      "end": 337.28,
+      "text": "the low green roof",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 337.28,
+      "end": 338.24,
+      "text": "and find the buttress",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 338.24,
+      "end": 339.22,
+      "text": "marked with the date",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 339.22,
+      "end": 340.32,
+      "text": "1683.",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 341.46,
+      "end": 342.08,
+      "text": "Look closer.",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 342.82,
+      "end": 343.12,
+      "text": "Hmm,",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 343.22,
+      "end": 344.24,
+      "text": "I don't see it.",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 344.52,
+      "end": 345.02,
+      "text": "No, closer,",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 345.12,
+      "end": 345.62,
+      "text": "even closer.",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 346.0,
+      "end": 346.44,
+      "text": "Do you see it?",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 346.5,
+      "end": 347.22,
+      "text": "What's that stuck",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 347.22,
+      "end": 347.84,
+      "text": "in the buttress?",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 348.3,
+      "end": 349.48,
+      "text": "It's a cannonball.",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 349.6,
+      "end": 349.98,
+      "text": "That's right,",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 350.02,
+      "end": 350.56,
+      "text": "it's a remnant",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 350.56,
+      "end": 351.58,
+      "text": "of when the Ottoman Turks",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 351.58,
+      "end": 352.76,
+      "text": "laid siege to the city",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 352.76,
+      "end": 353.82,
+      "text": "in 1683.",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 354.52,
+      "end": 355.74,
+      "text": "The church has weathered",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 355.74,
+      "end": 356.8,
+      "text": "other wars as well.",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 357.3,
+      "end": 357.78,
+      "text": "You'll notice",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 357.78,
+      "end": 358.7,
+      "text": "that the north tower",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 358.7,
+      "end": 359.6,
+      "text": "on the other side",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 359.6,
+      "end": 360.06,
+      "text": "of the church",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 360.06,
+      "end": 361.44,
+      "text": "is only half the size",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 361.44,
+      "end": 362.42,
+      "text": "of Little Steffel.",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 363.2,
+      "end": 364.02,
+      "text": "It was meant to be",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 364.02,
+      "end": 364.76,
+      "text": "just as big",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 364.76,
+      "end": 365.6,
+      "text": "as the south tower",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 365.6,
+      "end": 366.78,
+      "text": "with a matching steeple.",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 367.14,
+      "end": 368.28,
+      "text": "But in 1511,",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 368.4,
+      "end": 368.9,
+      "text": "the Ottomans",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 368.9,
+      "end": 369.92,
+      "text": "were approaching the city.",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 370.42,
+      "end": 371.24,
+      "text": "Construction funds",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 371.24,
+      "end": 372.1,
+      "text": "had to be diverted",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 372.1,
+      "end": 373.36,
+      "text": "to the defense department,",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 373.62,
+      "end": 374.24,
+      "text": "and the tower",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 374.24,
+      "end": 375.3,
+      "text": "was never finished.",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 376.26,
+      "end": 377.58,
+      "text": "Even in modern times,",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 377.58,
+      "end": 378.02,
+      "text": "the church",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 378.02,
+      "end": 379.14,
+      "text": "has suffered from war.",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 379.14,
+      "end": 380.42,
+      "text": "In fact,",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 380.72,
+      "end": 381.44,
+      "text": "you may see",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 381.44,
+      "end": 382.54,
+      "text": "some old black-and-white",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 382.54,
+      "end": 383.38,
+      "text": "photos posted",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 383.38,
+      "end": 384.0,
+      "text": "on the side",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 384.0,
+      "end": 384.66,
+      "text": "of the church",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 384.66,
+      "end": 385.96,
+      "text": "or on the square",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 385.96,
+      "end": 387.44,
+      "text": "which show how badly",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 387.44,
+      "end": 388.08,
+      "text": "the cathedral",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 388.08,
+      "end": 388.8,
+      "text": "was damaged",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 388.8,
+      "end": 389.74,
+      "text": "in World War II.",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 390.32,
+      "end": 391.52,
+      "text": "In 1945,",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 392.0,
+      "end": 392.88,
+      "text": "the war was reaching",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 392.88,
+      "end": 393.64,
+      "text": "its endgame,",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 393.92,
+      "end": 394.3,
+      "text": "and Vienna",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 394.3,
+      "end": 395.46,
+      "text": "was caught in the chaos",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 395.46,
+      "end": 396.84,
+      "text": "between the occupying Nazis",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 396.84,
+      "end": 398.7,
+      "text": "and the approaching Soviets.",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 399.36,
+      "end": 400.02,
+      "text": "Allied bombers",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 400.02,
+      "end": 400.8,
+      "text": "tried to drive",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 400.8,
+      "end": 401.68,
+      "text": "the Nazis out.",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 402.02,
+      "end": 402.6,
+      "text": "Buildings near",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 402.6,
+      "end": 403.02,
+      "text": "the church",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 403.02,
+      "end": 403.64,
+      "text": "caught fire.",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 403.88,
+      "end": 404.32,
+      "text": "The embers",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 404.32,
+      "end": 405.54,
+      "text": "jumped to the cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 405.98,
+      "end": 406.84,
+      "text": "The wooden roof,",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 406.96,
+      "end": 407.64,
+      "text": "which had survived",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 407.64,
+      "end": 408.68,
+      "text": "from Gothic times,",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 408.8,
+      "end": 409.34,
+      "text": "caught fire.",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 409.92,
+      "end": 410.6,
+      "text": "The cathedral's",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 410.6,
+      "end": 411.14,
+      "text": "huge bell",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 411.14,
+      "end": 412.16,
+      "text": "crashed to the ground,",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 412.3,
+      "end": 412.78,
+      "text": "and the fire",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 412.78,
+      "end": 414.16,
+      "text": "raged for two days.",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 415.06,
+      "end": 415.88,
+      "text": "The photos show",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 415.88,
+      "end": 416.22,
+      "text": "how,",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 416.46,
+      "end": 417.0,
+      "text": "while the wooden",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 417.0,
+      "end": 418.14,
+      "text": "outer roof burned,",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 418.44,
+      "end": 419.44,
+      "text": "the stone ceiling",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 419.44,
+      "end": 420.18,
+      "text": "survived,",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 420.44,
+      "end": 421.62,
+      "text": "dusted by cinders.",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 422.88,
+      "end": 423.76,
+      "text": "By the war's end,",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 423.86,
+      "end": 424.9,
+      "text": "Vienna was a mess,",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 425.08,
+      "end": 425.6,
+      "text": "bombed out",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 425.6,
+      "end": 426.64,
+      "text": "and poverty-stricken.",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 427.08,
+      "end": 428.2,
+      "text": "But one of Vienna's",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 428.2,
+      "end": 429.1,
+      "text": "first priorities",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 429.1,
+      "end": 430.16,
+      "text": "was rebuilding",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 430.16,
+      "end": 431.02,
+      "text": "their beloved",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 431.02,
+      "end": 432.36,
+      "text": "St. Stephen's Cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 433.16,
+      "end": 434.0,
+      "text": "Those who donated",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 434.0,
+      "end": 434.84,
+      "text": "got to own",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 434.84,
+      "end": 435.56,
+      "text": "one of the tiles.",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 435.98,
+      "end": 437.04,
+      "text": "By 1952,",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 437.04,
+      "end": 437.82,
+      "text": "the new roof",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 437.82,
+      "end": 438.3,
+      "text": "was built,",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 438.6,
+      "end": 439.4,
+      "text": "in the old style,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 439.68,
+      "end": 440.54,
+      "text": "restoring the church",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 440.54,
+      "end": 441.3,
+      "text": "once again",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 441.3,
+      "end": 442.64,
+      "text": "to its medieval glory.",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 443.94,
+      "end": 444.76,
+      "text": "Start circling",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 444.76,
+      "end": 445.36,
+      "text": "the church",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 445.36,
+      "end": 446.32,
+      "text": "counterclockwise.",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 447.24,
+      "end": 447.98,
+      "text": "Walk slowly",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 447.98,
+      "end": 449.18,
+      "text": "while Rick describes",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 449.18,
+      "end": 449.86,
+      "text": "a few points",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 449.86,
+      "end": 450.42,
+      "text": "of interest.",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 457.32,
+      "end": 458.62,
+      "text": "Circling the Exterior",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 458.62,
+      "end": 460.84,
+      "text": "First off,",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 460.9,
+      "end": 461.54,
+      "text": "the little buildings",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 461.54,
+      "end": 462.26,
+      "text": "lining the church",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 462.26,
+      "end": 462.72,
+      "text": "exterior",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 462.72,
+      "end": 463.98,
+      "text": "are sacristies.",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 464.36,
+      "end": 465.08,
+      "text": "That is,",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 465.16,
+      "end": 465.92,
+      "text": "utility buildings",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 465.92,
+      "end": 466.46,
+      "text": "for the running",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 466.46,
+      "end": 467.1,
+      "text": "of the church.",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 467.8,
+      "end": 468.12,
+      "text": "Next,",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 468.34,
+      "end": 469.02,
+      "text": "notice the entrance",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 469.02,
+      "end": 469.94,
+      "text": "to the South Tower.",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 470.44,
+      "end": 471.0,
+      "text": "If you're up",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 471.0,
+      "end": 471.82,
+      "text": "for paying admission",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 471.82,
+      "end": 472.76,
+      "text": "and climbing those",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 472.76,
+      "end": 474.54,
+      "text": "343 stairs to the top,",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 474.74,
+      "end": 475.44,
+      "text": "you could do it now.",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 475.8,
+      "end": 476.7,
+      "text": "But it's better to wait",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 476.7,
+      "end": 477.18,
+      "text": "until the end",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 477.18,
+      "end": 477.7,
+      "text": "of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 478.7,
+      "end": 479.18,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 479.52,
+      "end": 480.8,
+      "text": "look up high above.",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 481.3,
+      "end": 482.56,
+      "text": "The colorful roof tiles",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 482.56,
+      "end": 483.3,
+      "text": "here show the",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 483.3,
+      "end": 483.86,
+      "text": "double-headed",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 483.86,
+      "end": 484.7,
+      "text": "Habsburg Eagle.",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 485.26,
+      "end": 486.08,
+      "text": "He looks both",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 486.08,
+      "end": 487.32,
+      "text": "east and west,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 487.78,
+      "end": 488.82,
+      "text": "overseeing the vast",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 488.82,
+      "end": 489.78,
+      "text": "Habsburg Empire.",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 489.78,
+      "end": 492.46,
+      "text": "The initials F1",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 492.46,
+      "end": 493.64,
+      "text": "are for Emperor",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 493.64,
+      "end": 494.38,
+      "text": "Franz I,",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 494.86,
+      "end": 495.68,
+      "text": "and the date,",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 495.9,
+      "end": 496.72,
+      "text": "1831,",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 497.2,
+      "end": 497.94,
+      "text": "is when the roof",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 497.94,
+      "end": 498.68,
+      "text": "was installed.",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 499.6,
+      "end": 500.7,
+      "text": "As you continue",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 500.7,
+      "end": 501.36,
+      "text": "walking around",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 501.36,
+      "end": 501.82,
+      "text": "the backside",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 501.82,
+      "end": 502.56,
+      "text": "of the church,",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 502.78,
+      "end": 503.74,
+      "text": "look along the church",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 503.74,
+      "end": 504.12,
+      "text": "wall.",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 504.66,
+      "end": 505.92,
+      "text": "The carved reliefs,",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 506.14,
+      "end": 506.72,
+      "text": "memorials,",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 506.72,
+      "end": 507.68,
+      "text": "and tombstones",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 507.68,
+      "end": 508.86,
+      "text": "are a reminder",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 508.86,
+      "end": 509.76,
+      "text": "that the area",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 509.76,
+      "end": 510.68,
+      "text": "around the church",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 510.68,
+      "end": 511.68,
+      "text": "was a graveyard",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 511.68,
+      "end": 513.22,
+      "text": "until 1780.",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 514.16,
+      "end": 515.04,
+      "text": "Once you are",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 515.04,
+      "end": 515.76,
+      "text": "directly behind",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 515.76,
+      "end": 516.26,
+      "text": "the church,",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 516.5,
+      "end": 517.22,
+      "text": "continue walking",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 517.22,
+      "end": 518.22,
+      "text": "to the far corner",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 518.22,
+      "end": 519.04,
+      "text": "where you'll see",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 519.04,
+      "end": 520.08,
+      "text": "the cathedral bookstore.",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 520.98,
+      "end": 521.5,
+      "text": "On your way",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 521.5,
+      "end": 521.98,
+      "text": "to the corner",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 521.98,
+      "end": 522.62,
+      "text": "of the square,",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 523.18,
+      "end": 524.44,
+      "text": "enjoy a little music",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 524.44,
+      "end": 525.68,
+      "text": "by a Vienna favorite,",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 526.36,
+      "end": 526.68,
+      "text": "Mozart.",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 526.68,
+      "end": 552.72,
+      "text": "next next next",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 552.72,
+      "end": 552.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 552.72,
+      "end": 582.7,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 582.72,
+      "end": 612.7,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 612.72,
+      "end": 614.72,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 614.72,
+      "end": 615.52,
+      "text": "Besser Visser.",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 615.92,
+      "end": 616.72,
+      "text": "Besser Visser?",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 617.28,
+      "end": 617.96,
+      "text": "Let's see.",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 618.12,
+      "end": 619.22,
+      "text": "Besser is better.",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 619.72,
+      "end": 620.58,
+      "text": "Visser, knowing.",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 620.92,
+      "end": 622.38,
+      "text": "Oh, Mr. Know-it-all.",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 622.62,
+      "end": 622.98,
+      "text": "Well, yeah.",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 623.1,
+      "end": 623.62,
+      "text": "Thanks, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 623.88,
+      "end": 625.16,
+      "text": "In fact, you are correct.",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 625.54,
+      "end": 626.98,
+      "text": "Ich bin ein Besser Visser.",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 627.84,
+      "end": 629.6,
+      "text": "Pause in front of the bookshop.",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 630.06,
+      "end": 630.72,
+      "text": "The Dombuchhandlung.",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 631.66,
+      "end": 632.06,
+      "text": "Mm-hmm.",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 632.68,
+      "end": 638.52,
+      "text": "From here, you have a fine, wide view of the unfinished North Tower and the apse of the church.",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 639.34,
+      "end": 643.64,
+      "text": "From this vantage point, notice the exoskeletal fundamentals of Gothic architecture.",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 644.3,
+      "end": 647.84,
+      "text": "The buttresses lining the walls shore up a very heavy roof.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 648.3,
+      "end": 654.44,
+      "text": "This allowed for large windows that could be filled with stained glass to bathe the interior in colorful light.",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 654.44,
+      "end": 660.78,
+      "text": "A veritable battalion of storm-drained gargoyles stand ready to vomit water in rainstorms.",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 661.52,
+      "end": 670.08,
+      "text": "The colorful roof tiles show not the two-headed single eagle of Habsburg times, as on the other side, but two distinct eagles from 1950.",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 670.08,
+      "end": 675.14,
+      "text": "They represent the state of Austria, on the left, and the city of Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 676.26,
+      "end": 680.78,
+      "text": "Just above street level, notice the marble pulpit under the golden starburst.",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 681.46,
+      "end": 683.52,
+      "text": "This is for huge public gatherings.",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 684.18,
+      "end": 689.98,
+      "text": "The priest would stand here stoking public opinion against the Ottomans to crowds far bigger than could fit into the church.",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 690.8,
+      "end": 697.16,
+      "text": "Above the pulpit, in a scene from around 1700, a saint stands victoriously atop a vanquished Turk.",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 697.16,
+      "end": 700.5,
+      "text": "To your right is the Cathedral Museum.",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 700.96,
+      "end": 704.74,
+      "text": "Its collection of religious objects is, frankly, pricey and skippable.",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 705.82,
+      "end": 710.48,
+      "text": "Continue circling the church, passing a line of horse carriages waiting to take tourists for a ride.",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 711.02,
+      "end": 713.82,
+      "text": "These traditional two-horse buggies are called fiakkers.",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 714.72,
+      "end": 719.16,
+      "text": "A 20-minute narrated clip-clop around the old center costs about 50 euros.",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 720.0,
+      "end": 722.1,
+      "text": "You can split the cost with up to five others.",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 723.34,
+      "end": 725.0,
+      "text": "Notice the stonemason's hut.",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 725.0,
+      "end": 728.88,
+      "text": "It's the blocky, modern-looking building huddled next to the side of the cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 729.78,
+      "end": 731.52,
+      "text": "There's always been a stonemason here.",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 731.68,
+      "end": 735.32,
+      "text": "Keeping the fine stonework and good repair is a never-ending task.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 736.06,
+      "end": 738.48,
+      "text": "Even today, it's done in the traditional way.",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 739.18,
+      "end": 740.68,
+      "text": "Notice how dirty the church gets.",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 741.28,
+      "end": 744.58,
+      "text": "This local limestone is quite porous and absorbs modern pollution.",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 745.62,
+      "end": 749.5,
+      "text": "Until the 1960s, Steffen's Plotz was a very busy traffic circle.",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 749.5,
+      "end": 754.38,
+      "text": "In winter, acidic rainwater soaks into the surface and then freezes.",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 754.98,
+      "end": 757.34,
+      "text": "The stone corrodes and must be repaired.",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 758.18,
+      "end": 761.4,
+      "text": "Your church entry ticket helps fund this ongoing work.",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 762.7,
+      "end": 766.5,
+      "text": "Across the street, just past the horse carriages, is the Archbishop's Palace.",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 767.28,
+      "end": 769.88,
+      "text": "It's where the head of this church still lives today.",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 769.88,
+      "end": 776.52,
+      "text": "From here, we keep strolling around the church, eventually circling all the way back to the front.",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 777.02,
+      "end": 781.66,
+      "text": "The North Tower is 223 feet tall, half the size of Little Stevie.",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 782.3,
+      "end": 786.24,
+      "text": "The tower was begun in 1450 under Emperor Frederick III.",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 786.62,
+      "end": 787.42,
+      "text": "More on him later.",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 788.5,
+      "end": 792.98,
+      "text": "As you recall, it was left unfinished in 1511 due to the Ottoman invasions.",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 792.98,
+      "end": 801.44,
+      "text": "An elevator inside the church takes visitors to the top of this tower for a fine view of the city and a peek at its big bell.",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 802.46,
+      "end": 809.26,
+      "text": "The bell, nicknamed the Boomer or Pumarin, is huge, nearly 10 feet across, weighing 21 tons.",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 810.36,
+      "end": 814.9,
+      "text": "By comparison, our Liberty Bell is 4 feet across and weighs only 1 ton.",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 815.62,
+      "end": 820.4,
+      "text": "The Boomer is supposedly the second biggest bell in the world that rings by swinging.",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 820.4,
+      "end": 825.32,
+      "text": "It stands as a physical symbol of victory over the Ottomans in 1683.",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 826.32,
+      "end": 831.24,
+      "text": "It was cast in 1711 from cannons and cannonballs, captured when Vienna was liberated.",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 832.2,
+      "end": 836.52,
+      "text": "During World War II, when the church caught fire, the Pumarin fell to the ground and cracked.",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 837.1,
+      "end": 839.08,
+      "text": "It had to be melted down and recast.",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 839.72,
+      "end": 844.5,
+      "text": "These days, locals know the Pumarin as the bell that rings in the Austrian New Year.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 845.48,
+      "end": 848.44,
+      "text": "And around the corner is the cathedral's front door.",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 848.44,
+      "end": 855.12,
+      "text": "Find a spot far enough back where you can take in the entire west facade, the main entrance.",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 862.04,
+      "end": 863.64,
+      "text": "The main entrance.",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 865.0,
+      "end": 868.86,
+      "text": "This is the oldest part of the church, from around the year 1250.",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 869.3,
+      "end": 873.42,
+      "text": "It retains part of a church that stood here earlier but was destroyed by fire.",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 873.42,
+      "end": 877.88,
+      "text": "Before Vienna was Christian, there was a pagan Roman temple on this spot.",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 878.46,
+      "end": 882.66,
+      "text": "The Roman fortress, Vindabona, stood roughly where the glassy modern building stands today.",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 883.38,
+      "end": 886.46,
+      "text": "The church facade pays homage to that ancient heritage.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 887.04,
+      "end": 889.12,
+      "text": "Roman-era statues are embedded in the facade.",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 889.92,
+      "end": 894.18,
+      "text": "The two octagonal towers flanking the main doorway are dubbed the Heathen Towers.",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 894.74,
+      "end": 897.16,
+      "text": "They're built with a few recycled Roman stones.",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 897.16,
+      "end": 901.92,
+      "text": "The Christians made sure they flipped the stones over to hide the pagan inscriptions.",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 903.2,
+      "end": 908.12,
+      "text": "While the rest of the church is in the Gothic style, this older west facade is Romanesque,",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 908.36,
+      "end": 911.52,
+      "text": "that is, imitating the grandeur and style of ancient Rome.",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 912.68,
+      "end": 913.64,
+      "text": "Study the details.",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 914.04,
+      "end": 917.06,
+      "text": "Above the doorway, Christ looks down triumphant over death.",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 917.68,
+      "end": 920.66,
+      "text": "Flanked by angels with dramatic wings, he welcomes all.",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 921.4,
+      "end": 924.8,
+      "text": "Ornate tree-like pillars support a canopy of foliage and creatures.",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 924.8,
+      "end": 929.82,
+      "text": "All this intricate symbolism was rich in meaning to the faithful medieval worshiper.",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 930.58,
+      "end": 933.88,
+      "text": "The fine carving above the door was originally painted in bright colors.",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 934.54,
+      "end": 939.32,
+      "text": "In the 19th century, the paint was scrubbed off, when pure stone was more in vogue.",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 940.54,
+      "end": 941.64,
+      "text": "Now move in closer.",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 942.38,
+      "end": 945.26,
+      "text": "To the right of the doorway, find some letters carved in the wall.",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 945.56,
+      "end": 949.14,
+      "text": "It's about chest-high, behind the plexiglass, under the first plaque.",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 949.8,
+      "end": 951.62,
+      "text": "It says O-5.",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 951.62,
+      "end": 956.24,
+      "text": "This dates from the 1940s, when Austria was under Nazi rule.",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 956.68,
+      "end": 957.38,
+      "text": "Here's the story.",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 957.96,
+      "end": 960.3,
+      "text": "When the Nazis annexed Austria in 1938,",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 960.78,
+      "end": 964.04,
+      "text": "they refused to call the country by its true name, Oosterreich.",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 964.48,
+      "end": 967.52,
+      "text": "They insisted on the Nazi term, Ostmark.",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 968.52,
+      "end": 971.44,
+      "text": "Austrian patriots wanted to keep the true name alive.",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 971.78,
+      "end": 975.7,
+      "text": "So they secretly carved O-5 as a code to their fellow countrymen.",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 975.7,
+      "end": 978.36,
+      "text": "The O stands for Oosterreich.",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 978.66,
+      "end": 981.82,
+      "text": "The 5 stands for the fifth letter of the alphabet, E.",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 982.22,
+      "end": 985.8,
+      "text": "When an E follows the O, it works like an umlaut,",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 986.04,
+      "end": 989.5,
+      "text": "giving the O its correct pronunciation, Oosterreich.",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 990.66,
+      "end": 991.86,
+      "text": "Enter the church.",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 992.48,
+      "end": 994.78,
+      "text": "Remember, you can step inside the church for free.",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 995.32,
+      "end": 998.48,
+      "text": "And walk up most of its left aisle, also for free.",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 998.48,
+      "end": 1001.9,
+      "text": "But to see all the sights, there's a charge.",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 1002.86,
+      "end": 1003.36,
+      "text": "Go in.",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 1004.04,
+      "end": 1005.38,
+      "text": "Let your eyes adjust,",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 1005.72,
+      "end": 1007.84,
+      "text": "while Rick points out some sights near the entryway.",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 1008.54,
+      "end": 1011.1,
+      "text": "Start by taking in the impressive nave.",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 1018.38,
+      "end": 1020.16,
+      "text": "The church interior.",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 1020.64,
+      "end": 1021.7,
+      "text": "Sights in the entryway.",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 1022.76,
+      "end": 1025.26,
+      "text": "Peer through the gate down the immense nave.",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 1025.26,
+      "end": 1029.04,
+      "text": "It's more than a football field long and nine stories tall.",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 1029.9,
+      "end": 1033.26,
+      "text": "The nave is lined with clusters of slender pillars that soar upward.",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 1034.2,
+      "end": 1036.88,
+      "text": "These support the ribbed crisscross arches of the ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 1037.62,
+      "end": 1040.62,
+      "text": "Stylistically, the nave is Gothic, with a Baroque overlay.",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 1041.38,
+      "end": 1043.26,
+      "text": "It's a spacious, glorious venue",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 1043.26,
+      "end": 1045.4,
+      "text": "that's often used for high-profile concerts.",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 1046.4,
+      "end": 1047.18,
+      "text": "If you're interested,",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 1047.32,
+      "end": 1049.86,
+      "text": "the concert ticket office is just outside the church.",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 1050.9,
+      "end": 1052.54,
+      "text": "To the right, as you face the nave,",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 1052.54,
+      "end": 1055.68,
+      "text": "is a gold and silver frame like a sunburst.",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 1056.46,
+      "end": 1059.38,
+      "text": "It holds a crude image of Mary holding baby Jesus.",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 1060.14,
+      "end": 1061.74,
+      "text": "It's the Maria Poch icon.",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 1062.7,
+      "end": 1065.48,
+      "text": "This once stood in a humble Hungarian village church.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 1066.08,
+      "end": 1067.46,
+      "text": "Then, in 1697,",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 1067.96,
+      "end": 1070.4,
+      "text": "Central Europe was being threatened by the Muslim Turks.",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 1070.94,
+      "end": 1073.54,
+      "text": "The picture of Mary is said to have wept real tears.",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 1074.38,
+      "end": 1076.36,
+      "text": "Fortunately, Vienna's own Prince Eugene",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 1076.36,
+      "end": 1079.04,
+      "text": "saved the day at the stunning Battle of Zenta",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 1079.04,
+      "end": 1080.46,
+      "text": "in modern-day Serbia.",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 1080.46,
+      "end": 1084.02,
+      "text": "The icon was brought to St. Stephen's in triumph.",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 1085.4,
+      "end": 1087.34,
+      "text": "These days, Maria Poch is still popular.",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 1087.94,
+      "end": 1089.44,
+      "text": "You may see crowds of pilgrims",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 1089.44,
+      "end": 1092.12,
+      "text": "leaving flowers or lighting candles around the icon.",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 1092.8,
+      "end": 1094.68,
+      "text": "They're most likely Hungarians,",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 1095.18,
+      "end": 1095.9,
+      "text": "thanking the Virgin",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 1095.9,
+      "end": 1098.68,
+      "text": "for helping Prince Eugene save their homeland.",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 1099.92,
+      "end": 1101.5,
+      "text": "Others pray to Maria Poch",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 1101.5,
+      "end": 1103.08,
+      "text": "to help in their daily lives.",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 1103.96,
+      "end": 1106.48,
+      "text": "During the years of Soviet repression in Eastern Europe,",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 1106.84,
+      "end": 1108.56,
+      "text": "the icon became a rallying point",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 1108.56,
+      "end": 1110.22,
+      "text": "for the Greek Catholic Church.",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 1110.98,
+      "end": 1112.92,
+      "text": "These are Catholics from Eastern Europe",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 1112.92,
+      "end": 1114.4,
+      "text": "who followed the Pope in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 1114.74,
+      "end": 1116.68,
+      "text": "but share some Greek Orthodox traditions.",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 1117.56,
+      "end": 1119.32,
+      "text": "The Byzantine-style Maria Poch",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 1119.32,
+      "end": 1121.62,
+      "text": "seemed to comfort those oppressed worshipers,",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 1121.78,
+      "end": 1123.72,
+      "text": "and they're grateful to this day.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 1124.84,
+      "end": 1127.22,
+      "text": "Now, look up over the church entrance",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 1127.22,
+      "end": 1128.38,
+      "text": "at the choir loft.",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 1128.38,
+      "end": 1130.58,
+      "text": "The 10,000-pip organ,",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 1130.7,
+      "end": 1131.94,
+      "text": "which dates from 1960,",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 1132.06,
+      "end": 1133.08,
+      "text": "is one of Europe's biggest,",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 1133.54,
+      "end": 1135.7,
+      "text": "but it's currently broken and sits unused.",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 1136.36,
+      "end": 1137.64,
+      "text": "It's too big to remove,",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 1137.9,
+      "end": 1140.2,
+      "text": "and some think it's become a necessary part",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 1140.2,
+      "end": 1142.52,
+      "text": "of the structural support to the actual building.",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 1142.94,
+      "end": 1144.58,
+      "text": "So it just sits there.",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 1144.58,
+      "end": 1148.04,
+      "text": "Let's head for the left side of the nave.",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 1148.56,
+      "end": 1150.9,
+      "text": "Near the back of the church is a gift shop.",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 1151.32,
+      "end": 1153.04,
+      "text": "There's always a gift shop.",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 1153.5,
+      "end": 1156.16,
+      "text": "Yep, but this one's well worth a quick look.",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 1156.6,
+      "end": 1157.92,
+      "text": "Step inside and check out",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 1157.92,
+      "end": 1160.7,
+      "text": "the 14th-century statuary decorating its wall,",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 1161.1,
+      "end": 1163.56,
+      "text": "some of the finest carvings in the church.",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 1164.24,
+      "end": 1165.5,
+      "text": "Pretty impressive.",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 1166.32,
+      "end": 1168.6,
+      "text": "Now, step back into the church",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 1168.6,
+      "end": 1171.22,
+      "text": "and find the gated entrance to a chapel.",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 1171.22,
+      "end": 1174.58,
+      "text": "It honors a man who made a big mark on Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 1175.16,
+      "end": 1178.52,
+      "text": "It's the chapel of Prince Eugene of Savoy.",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 1179.62,
+      "end": 1182.9,
+      "text": "Prince Eugene was a teenage seminary student from France.",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 1183.48,
+      "end": 1185.86,
+      "text": "He arrived in Vienna in 1683,",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 1186.3,
+      "end": 1188.48,
+      "text": "just as the city was about to be overrun",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 1188.48,
+      "end": 1189.56,
+      "text": "by the Ottoman Turks.",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 1190.42,
+      "end": 1193.04,
+      "text": "He volunteered for the army and helped save the city.",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 1193.68,
+      "end": 1195.2,
+      "text": "This launched a brilliant career",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 1195.2,
+      "end": 1197.3,
+      "text": "as perhaps the greatest military leader",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 1197.3,
+      "end": 1198.64,
+      "text": "in Habsburg history.",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 1198.64,
+      "end": 1201.16,
+      "text": "It made him rich and famous.",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 1202.06,
+      "end": 1203.7,
+      "text": "Eugene built the Belvedere Palace,",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 1203.92,
+      "end": 1206.4,
+      "text": "now a museum with great city views and great art.",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 1206.88,
+      "end": 1207.7,
+      "text": "When Eugene died,",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 1207.9,
+      "end": 1209.58,
+      "text": "the great Philostrians buried him here,",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 1209.84,
+      "end": 1210.7,
+      "text": "under this chapel,",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 1211.1,
+      "end": 1213.02,
+      "text": "marked by a tomb hatch in the floor.",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 1214.34,
+      "end": 1216.72,
+      "text": "Nearby is the entrance to the main nave.",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 1217.16,
+      "end": 1218.38,
+      "text": "To continue this tour,",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 1218.64,
+      "end": 1219.7,
+      "text": "you'll need to buy a ticket.",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 1220.52,
+      "end": 1222.16,
+      "text": "If you don't pay the entrance fee,",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 1222.44,
+      "end": 1223.7,
+      "text": "you can try looking on",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 1223.7,
+      "end": 1225.36,
+      "text": "from the free parts of the church,",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 1225.36,
+      "end": 1227.94,
+      "text": "but you really can't see what I'll be describing.",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 1227.94,
+      "end": 1231.52,
+      "text": "Pause the audio guide while you pay admission.",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 1232.0,
+      "end": 1233.38,
+      "text": "We'll meet you in the nave.",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 1233.38,
+      "end": 1243.44,
+      "text": "The nave and its statues.",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 1244.86,
+      "end": 1247.42,
+      "text": "Find a spot where you can look straight down the nave.",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 1248.14,
+      "end": 1249.74,
+      "text": "Notice all the statues on the columns.",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 1250.4,
+      "end": 1252.72,
+      "text": "They stand about 30 to 40 feet above the ground.",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 1253.82,
+      "end": 1255.62,
+      "text": "St. Stephen's is richly populated",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 1255.62,
+      "end": 1258.5,
+      "text": "with 77 life-size stone statues.",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1259.04,
+      "end": 1261.56,
+      "text": "Together, they make a saintly parade",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1261.56,
+      "end": 1263.0,
+      "text": "leading to the high altar.",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1264.38,
+      "end": 1266.46,
+      "text": "Check out the first pillar on the right.",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1267.12,
+      "end": 1268.56,
+      "text": "On the side facing the wall",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1268.56,
+      "end": 1270.74,
+      "text": "is the Madonna with the protective mantle.",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1271.52,
+      "end": 1273.04,
+      "text": "She's shown using her cloak",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1273.04,
+      "end": 1275.2,
+      "text": "to give refuge to grateful people",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1275.2,
+      "end": 1276.7,
+      "text": "of all walks of life.",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1277.72,
+      "end": 1279.06,
+      "text": "On that same pillar,",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1279.58,
+      "end": 1281.68,
+      "text": "find Moses with the Ten Commandments.",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1282.68,
+      "end": 1284.14,
+      "text": "As you explore the church,",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1284.24,
+      "end": 1286.1,
+      "text": "you'll find other beautifully carved saints",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1286.1,
+      "end": 1286.84,
+      "text": "on the pillars.",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1287.84,
+      "end": 1289.38,
+      "text": "There are more Madonnas.",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1289.38,
+      "end": 1291.76,
+      "text": "There's St. George killing the dragon.",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1292.64,
+      "end": 1295.08,
+      "text": "Francis of Assisi wears his distinctive robe.",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1295.84,
+      "end": 1298.04,
+      "text": "And St. Sebastian's easy to recognize.",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1298.74,
+      "end": 1300.7,
+      "text": "He's the martyr riddled with arrows.",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1301.7,
+      "end": 1304.52,
+      "text": "For now, turn your attention to ground level.",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1305.2,
+      "end": 1307.2,
+      "text": "Start down the nave toward the altar.",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1307.96,
+      "end": 1309.74,
+      "text": "At the second pillar on the left",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1309.74,
+      "end": 1311.32,
+      "text": "is the carved pulpit.",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1311.32,
+      "end": 1320.98,
+      "text": "The pulpit.",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1322.14,
+      "end": 1323.72,
+      "text": "This marvelous pulpit,",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1323.86,
+      "end": 1326.14,
+      "text": "carved of sandstone around the year 1500,",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1326.76,
+      "end": 1328.38,
+      "text": "stands on the cusp of the Gothic",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1328.38,
+      "end": 1329.96,
+      "text": "and Renaissance worlds.",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1330.94,
+      "end": 1333.9,
+      "text": "It's a masterpiece carved from three separate blocks.",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1334.68,
+      "end": 1336.04,
+      "text": "See if you can find the seams.",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1336.98,
+      "end": 1339.76,
+      "text": "A spiral stairway winds up to the lectern.",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1339.76,
+      "end": 1342.38,
+      "text": "It's surrounded and supported",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1342.38,
+      "end": 1344.36,
+      "text": "by the four church fathers.",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1345.6,
+      "end": 1347.4,
+      "text": "These were early Christian thinkers",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1347.4,
+      "end": 1350.24,
+      "text": "whose writings influenced church dogma.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1351.34,
+      "end": 1352.5,
+      "text": "Each has a very different",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1352.5,
+      "end": 1354.48,
+      "text": "and very human facial expression.",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1355.48,
+      "end": 1357.48,
+      "text": "Identify them from back to front.",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1358.58,
+      "end": 1360.28,
+      "text": "Ambrose is a daydreamer.",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1361.14,
+      "end": 1362.58,
+      "text": "Jerome, a skeptic.",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1363.46,
+      "end": 1364.68,
+      "text": "Gregory is a teacher,",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1365.1,
+      "end": 1366.88,
+      "text": "while Augustine is a listener.",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1366.88,
+      "end": 1369.3,
+      "text": "Take your time here.",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1369.82,
+      "end": 1372.0,
+      "text": "The pulpit is as crammed with religious meaning",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1372.0,
+      "end": 1374.78,
+      "text": "as it is with beautifully realistic carvings.",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1375.82,
+      "end": 1376.96,
+      "text": "At the top of the stairway,",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1377.22,
+      "end": 1378.94,
+      "text": "the railing swarms with lizards,",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1379.26,
+      "end": 1380.1,
+      "text": "symbols of light.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1380.96,
+      "end": 1382.84,
+      "text": "The toads are animals of darkness.",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1383.64,
+      "end": 1385.82,
+      "text": "At the top stands the dog of the Lord,",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1385.98,
+      "end": 1387.58,
+      "text": "making sure none of those toads",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1387.58,
+      "end": 1388.42,
+      "text": "pollute the sermon.",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1389.7,
+      "end": 1390.5,
+      "text": "Below the toads,",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1390.58,
+      "end": 1392.26,
+      "text": "there are wheels with three parts,",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1392.54,
+      "end": 1393.42,
+      "text": "symbolizing the Trinity.",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1394.02,
+      "end": 1396.18,
+      "text": "These roll up to meet the Trinity in heaven.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1396.9,
+      "end": 1398.78,
+      "text": "Other wheels roll down to earth.",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1399.4,
+      "end": 1401.22,
+      "text": "The downhill wheels have four spokes,",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1401.66,
+      "end": 1402.4,
+      "text": "the four seasons,",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1402.86,
+      "end": 1404.1,
+      "text": "the four cardinal directions.",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1404.86,
+      "end": 1406.56,
+      "text": "They symbolize mortal life.",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1407.88,
+      "end": 1409.5,
+      "text": "Now find the guy peeking out",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1409.5,
+      "end": 1410.4,
+      "text": "from under the stairs.",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1411.14,
+      "end": 1412.52,
+      "text": "He leans out from a window,",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1412.92,
+      "end": 1414.44,
+      "text": "sculptor's compass in hand,",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1414.6,
+      "end": 1416.76,
+      "text": "to observe the world and his work.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1417.4,
+      "end": 1419.94,
+      "text": "This may be a self-portrait of the sculptor.",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1420.52,
+      "end": 1421.4,
+      "text": "In medieval times,",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1421.48,
+      "end": 1423.08,
+      "text": "art was done for the glory of God,",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1423.08,
+      "end": 1425.22,
+      "text": "and artists worked anonymously.",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1426.18,
+      "end": 1427.52,
+      "text": "But this pulpit was carved",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1427.52,
+      "end": 1429.72,
+      "text": "just as humanist Renaissance ideals",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1429.72,
+      "end": 1431.18,
+      "text": "were creeping in from Italy.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1431.9,
+      "end": 1434.0,
+      "text": "Individual artists were becoming famous.",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1434.56,
+      "end": 1435.94,
+      "text": "So this may be the artist.",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1436.6,
+      "end": 1437.14,
+      "text": "For years,",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1437.24,
+      "end": 1438.18,
+      "text": "it was thought the sculptor",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1438.18,
+      "end": 1440.76,
+      "text": "was the Hungarian mason Anton Pilgrim.",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1441.5,
+      "end": 1443.24,
+      "text": "But now many scholars believe",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1443.24,
+      "end": 1444.36,
+      "text": "it's the Dutch sculptor,",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1444.62,
+      "end": 1446.28,
+      "text": "Nikolaj Gerhard van Leiden.",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1447.28,
+      "end": 1448.14,
+      "text": "Whoever it is,",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1448.4,
+      "end": 1449.98,
+      "text": "both men worked extensively",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1449.98,
+      "end": 1451.18,
+      "text": "on the cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1451.18,
+      "end": 1454.7,
+      "text": "There's another similar self-portrait nearby.",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1455.48,
+      "end": 1456.94,
+      "text": "It's a few steps further ahead,",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1457.22,
+      "end": 1458.28,
+      "text": "past the next column,",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1458.64,
+      "end": 1460.04,
+      "text": "on the left wall of the church.",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1460.82,
+      "end": 1462.18,
+      "text": "You can see it through the fence.",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1462.84,
+      "end": 1465.0,
+      "text": "He holds a compass and L-square,",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1465.24,
+      "end": 1465.88,
+      "text": "like an architect.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1466.64,
+      "end": 1468.86,
+      "text": "This sculpted bust may be of Pilgrim",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1468.86,
+      "end": 1469.94,
+      "text": "or Gerhard.",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1470.52,
+      "end": 1472.5,
+      "text": "It's carved in wood and painted.",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1473.24,
+      "end": 1473.8,
+      "text": "Symbolically,",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1473.9,
+      "end": 1475.52,
+      "text": "the man shoulders the heavy burden",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1475.52,
+      "end": 1477.12,
+      "text": "of being a master builder",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1477.12,
+      "end": 1478.86,
+      "text": "in this amazing place.",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1480.08,
+      "end": 1481.64,
+      "text": "Continue up the nave,",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1481.92,
+      "end": 1483.58,
+      "text": "enjoying the fine statues",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1483.58,
+      "end": 1484.16,
+      "text": "on the pillars.",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1485.02,
+      "end": 1486.14,
+      "text": "You'll reach a gate",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1486.14,
+      "end": 1487.54,
+      "text": "in the center of the church.",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1488.3,
+      "end": 1488.98,
+      "text": "Turn right",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1488.98,
+      "end": 1490.72,
+      "text": "and enter the south transept.",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1491.4,
+      "end": 1493.02,
+      "text": "Go all the way to the doors.",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1493.72,
+      "end": 1494.74,
+      "text": "Then look left",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1494.74,
+      "end": 1495.62,
+      "text": "to find a chapel.",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1496.28,
+      "end": 1497.7,
+      "text": "It's marked with a plaque",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1497.7,
+      "end": 1498.64,
+      "text": "about Mozart.",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1498.64,
+      "end": 1508.3,
+      "text": "Mozart in St. Stephen's",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1508.3,
+      "end": 1510.82,
+      "text": "The plaque explains",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1510.82,
+      "end": 1512.74,
+      "text": "that Wolfgang Amadeus Mozart",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1512.74,
+      "end": 1514.0,
+      "text": "and Costanza Weber",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1514.0,
+      "end": 1515.02,
+      "text": "were married here",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1515.02,
+      "end": 1516.26,
+      "text": "in St. Stephen's.",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1517.16,
+      "end": 1518.28,
+      "text": "Mozart's life in Vienna",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1518.28,
+      "end": 1519.82,
+      "text": "was inextricably linked",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1519.82,
+      "end": 1520.74,
+      "text": "with this church.",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1521.34,
+      "end": 1522.22,
+      "text": "He was married here,",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1522.76,
+      "end": 1523.72,
+      "text": "attended Mass here,",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1524.02,
+      "end": 1525.74,
+      "text": "and baptized two of his children",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1525.74,
+      "end": 1526.5,
+      "text": "right here.",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1527.04,
+      "end": 1528.58,
+      "text": "You can see the baptismal font",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1528.58,
+      "end": 1529.76,
+      "text": "in the adjacent chapel.",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1530.18,
+      "end": 1531.26,
+      "text": "It's a fine piece",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1531.26,
+      "end": 1532.28,
+      "text": "from around 1500",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1532.28,
+      "end": 1533.62,
+      "text": "with a stone bottom",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1533.62,
+      "end": 1535.12,
+      "text": "and matching carved wood top.",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1543.76,
+      "end": 1545.6,
+      "text": "Mozart was born in Salzburg",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1545.6,
+      "end": 1546.8,
+      "text": "in 1756.",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1547.76,
+      "end": 1548.96,
+      "text": "As a child prodigy,",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1549.04,
+      "end": 1549.8,
+      "text": "he toured Europe",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1549.8,
+      "end": 1550.78,
+      "text": "and became famous.",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1551.98,
+      "end": 1553.0,
+      "text": "Eight-year-old Wolfie",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1553.0,
+      "end": 1553.82,
+      "text": "even performed",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1553.82,
+      "end": 1555.28,
+      "text": "for Empress Maria Theresa",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1555.28,
+      "end": 1556.1,
+      "text": "and her family",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1556.1,
+      "end": 1557.42,
+      "text": "at the Habsburg Palace",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1557.42,
+      "end": 1558.1,
+      "text": "here in Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1558.58,
+      "end": 1560.34,
+      "text": "At 25,",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1560.54,
+      "end": 1561.3,
+      "text": "he had a falling out",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1561.3,
+      "end": 1562.48,
+      "text": "with his domineering father",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1562.48,
+      "end": 1564.26,
+      "text": "and left Salzburg in a huff.",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1565.02,
+      "end": 1566.46,
+      "text": "He settled in Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1566.68,
+      "end": 1567.78,
+      "text": "which was fast becoming",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1567.78,
+      "end": 1568.96,
+      "text": "Europe's music capital.",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1577.54,
+      "end": 1578.9,
+      "text": "Here he found fame",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1578.9,
+      "end": 1580.14,
+      "text": "as a concert pianist",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1580.14,
+      "end": 1581.68,
+      "text": "and freelance composer.",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1582.52,
+      "end": 1583.44,
+      "text": "While in Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1583.54,
+      "end": 1584.82,
+      "text": "he wrote The Marriage of Figaro,",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1585.32,
+      "end": 1586.08,
+      "text": "Don Giovanni,",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1586.08,
+      "end": 1587.42,
+      "text": "and the Magic Flute.",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1587.42,
+      "end": 1589.16,
+      "text": "He and Costanza",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1589.16,
+      "end": 1590.28,
+      "text": "bought a lavish apartment",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1590.28,
+      "end": 1591.6,
+      "text": "a block east of the church.",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1592.66,
+      "end": 1594.16,
+      "text": "It's now the lackluster",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1594.16,
+      "end": 1595.42,
+      "text": "Mozart House Museum,",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1595.78,
+      "end": 1596.96,
+      "text": "which I find disappointing.",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1598.26,
+      "end": 1599.94,
+      "text": "They lived at the epicenter",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1599.94,
+      "end": 1601.02,
+      "text": "of Viennese society",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1601.02,
+      "end": 1601.88,
+      "text": "among musicians,",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1602.22,
+      "end": 1602.52,
+      "text": "actors,",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1602.7,
+      "end": 1603.74,
+      "text": "and aristocrats.",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1604.74,
+      "end": 1606.24,
+      "text": "Mozart played in a string quartet",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1606.24,
+      "end": 1607.18,
+      "text": "with Joseph Haydn.",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1607.92,
+      "end": 1608.44,
+      "text": "At church,",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1608.64,
+      "end": 1609.18,
+      "text": "he would have heard",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1609.18,
+      "end": 1609.92,
+      "text": "the organ played",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1609.92,
+      "end": 1611.1,
+      "text": "by Beethoven's teacher.",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1612.1,
+      "end": 1613.38,
+      "text": "Mozart may have even met",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1613.38,
+      "end": 1614.7,
+      "text": "young Beethoven himself.",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1615.42,
+      "end": 1616.22,
+      "text": "Or maybe not.",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1616.62,
+      "end": 1617.26,
+      "text": "Accounts vary.",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1627.66,
+      "end": 1629.02,
+      "text": "After his early success,",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1629.28,
+      "end": 1630.88,
+      "text": "Mozart fell on hard times,",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1630.98,
+      "end": 1632.04,
+      "text": "and the couple had to move",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1632.04,
+      "end": 1632.78,
+      "text": "to the suburbs.",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1632.78,
+      "end": 1640.0,
+      "text": "When Mozart died,",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1640.22,
+      "end": 1641.84,
+      "text": "only 35 years old,",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1641.94,
+      "end": 1642.98,
+      "text": "his remains were dumped",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1642.98,
+      "end": 1644.1,
+      "text": "in a mass grave",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1644.1,
+      "end": 1645.02,
+      "text": "outside of town.",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1655.6,
+      "end": 1656.64,
+      "text": "But he was honored",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1656.64,
+      "end": 1657.62,
+      "text": "with a funeral service",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1657.62,
+      "end": 1658.82,
+      "text": "here in St. Stephen's.",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1659.36,
+      "end": 1659.98,
+      "text": "It was held",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1659.98,
+      "end": 1660.84,
+      "text": "in the Prince Eugene",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1660.84,
+      "end": 1661.88,
+      "text": "of Savoy Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1661.88,
+      "end": 1663.2,
+      "text": "where they played",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1663.2,
+      "end": 1663.88,
+      "text": "his famous",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1663.88,
+      "end": 1665.14,
+      "text": "but unfinished",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1665.14,
+      "end": 1666.14,
+      "text": "Requiem.",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1666.98,
+      "end": 1667.94,
+      "text": "That's the Requiem",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1667.94,
+      "end": 1668.76,
+      "text": "you're listening to",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1668.76,
+      "end": 1669.38,
+      "text": "right now.",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1686.0,
+      "end": 1687.64,
+      "text": "Leave the south transept",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1687.64,
+      "end": 1688.6,
+      "text": "and turn right.",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1688.72,
+      "end": 1689.84,
+      "text": "Uh, excuse me, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1690.18,
+      "end": 1690.92,
+      "text": "Besser Visser here.",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1690.92,
+      "end": 1692.44,
+      "text": "Oh boy, you again?",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1692.86,
+      "end": 1693.46,
+      "text": "Before you leave",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1693.46,
+      "end": 1694.3,
+      "text": "the south transept",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1694.3,
+      "end": 1694.82,
+      "text": "altogether,",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1695.3,
+      "end": 1696.72,
+      "text": "pause at the right-hand column",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1696.72,
+      "end": 1697.5,
+      "text": "near the entrance",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1697.5,
+      "end": 1698.54,
+      "text": "to the south transept.",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1699.2,
+      "end": 1700.96,
+      "text": "Find the fine carved statue",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1700.96,
+      "end": 1702.4,
+      "text": "from 1330.",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1703.1,
+      "end": 1703.76,
+      "text": "It depicts",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1703.76,
+      "end": 1704.46,
+      "text": "the Madonna",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1704.46,
+      "end": 1705.58,
+      "text": "of the Servants.",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1706.3,
+      "end": 1706.94,
+      "text": "This remains",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1706.94,
+      "end": 1707.88,
+      "text": "a favorite of people",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1707.88,
+      "end": 1708.64,
+      "text": "like housekeepers",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1708.64,
+      "end": 1709.86,
+      "text": "who clean your hotel room.",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1710.48,
+      "end": 1712.26,
+      "text": "And hard-working narrators.",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1713.26,
+      "end": 1714.14,
+      "text": "As you leave",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1714.14,
+      "end": 1715.06,
+      "text": "the south transept,",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1715.36,
+      "end": 1716.0,
+      "text": "turn right",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1716.0,
+      "end": 1716.92,
+      "text": "and walk down",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1716.92,
+      "end": 1717.72,
+      "text": "the right aisle.",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1717.72,
+      "end": 1719.02,
+      "text": "Up ahead,",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1719.3,
+      "end": 1720.32,
+      "text": "dominating the chapel",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1720.32,
+      "end": 1721.52,
+      "text": "at the front right",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1721.52,
+      "end": 1722.44,
+      "text": "corner of the church,",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1722.44,
+      "end": 1724.66,
+      "text": "is a large marble tomb.",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1731.94,
+      "end": 1733.84,
+      "text": "The Tomb of Frederick III.",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1735.26,
+      "end": 1737.48,
+      "text": "This imposing red marble coffin",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1737.48,
+      "end": 1739.26,
+      "text": "is like a big king-size bed",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1739.26,
+      "end": 1740.98,
+      "text": "with Frederick lying on top.",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1741.48,
+      "end": 1743.7,
+      "text": "He's surrounded by many coats of arms",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1743.7,
+      "end": 1745.52,
+      "text": "representing his many territories.",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1745.52,
+      "end": 1748.18,
+      "text": "The tomb was likely designed",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1748.18,
+      "end": 1750.38,
+      "text": "by Nicolaus Gerhardt van Leiden,",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1751.02,
+      "end": 1752.42,
+      "text": "the man who may have done the pulpit.",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1753.64,
+      "end": 1754.7,
+      "text": "Frederick III lived",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1754.7,
+      "end": 1757.06,
+      "text": "from 1415 to 1493.",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1758.14,
+      "end": 1759.16,
+      "text": "He's often considered",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1759.16,
+      "end": 1760.3,
+      "text": "the father of Vienna",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1760.3,
+      "end": 1761.62,
+      "text": "for turning the small village",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1761.62,
+      "end": 1762.9,
+      "text": "into a royal town",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1762.9,
+      "end": 1764.48,
+      "text": "with a cosmopolitan feel.",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1765.48,
+      "end": 1766.84,
+      "text": "Frederick secured a bishopric,",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1767.12,
+      "end": 1768.28,
+      "text": "turning the newly completed",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1768.28,
+      "end": 1769.4,
+      "text": "St. Stephen's Church",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1769.4,
+      "end": 1770.46,
+      "text": "into a cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1771.1,
+      "end": 1771.94,
+      "text": "He was the father",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1771.94,
+      "end": 1773.08,
+      "text": "of Maximilian I,",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1773.08,
+      "end": 1774.14,
+      "text": "whom he married off",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1774.14,
+      "end": 1775.2,
+      "text": "to Mary of Burgundy.",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1775.6,
+      "end": 1776.76,
+      "text": "Their combined lands",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1776.76,
+      "end": 1777.8,
+      "text": "instantly made",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1777.8,
+      "end": 1778.8,
+      "text": "the Habsburg Empire",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1778.8,
+      "end": 1779.78,
+      "text": "a major player",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1779.78,
+      "end": 1780.98,
+      "text": "in European politics.",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1781.72,
+      "end": 1782.54,
+      "text": "The lavish tomb,",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1782.82,
+      "end": 1783.4,
+      "text": "made of marble",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1783.4,
+      "end": 1784.18,
+      "text": "from Salzburg,",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1784.28,
+      "end": 1785.6,
+      "text": "has proved as durable",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1785.6,
+      "end": 1786.98,
+      "text": "as Frederick's legacy.",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1787.98,
+      "end": 1788.96,
+      "text": "When the precious tomb",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1788.96,
+      "end": 1790.16,
+      "text": "was threatened by bombs",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1790.16,
+      "end": 1791.3,
+      "text": "during World War II,",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1791.78,
+      "end": 1792.96,
+      "text": "locals encased it",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1792.96,
+      "end": 1794.56,
+      "text": "in a protective shell of brick.",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1795.56,
+      "end": 1796.58,
+      "text": "Walk to the middle",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1796.58,
+      "end": 1797.3,
+      "text": "of the church",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1797.3,
+      "end": 1798.78,
+      "text": "and face the main altar",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1798.78,
+      "end": 1800.88,
+      "text": "with its towering altarpiece.",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1800.88,
+      "end": 1808.78,
+      "text": "The High Altar",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1808.78,
+      "end": 1811.28,
+      "text": "The tall, ornate,",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1811.4,
+      "end": 1812.58,
+      "text": "black marble altarpiece",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1812.58,
+      "end": 1813.66,
+      "text": "barely fits under",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1813.66,
+      "end": 1814.74,
+      "text": "the towering vaults",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1814.74,
+      "end": 1815.32,
+      "text": "of the ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1816.28,
+      "end": 1818.3,
+      "text": "It was built in 1641",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1818.3,
+      "end": 1820.68,
+      "text": "by Tobias and Johann Pak.",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1821.44,
+      "end": 1822.46,
+      "text": "At the top stands",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1822.46,
+      "end": 1823.78,
+      "text": "a statue of Mary.",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1824.58,
+      "end": 1825.5,
+      "text": "The large painting,",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1825.74,
+      "end": 1826.58,
+      "text": "painted on copper,",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1826.9,
+      "end": 1827.94,
+      "text": "depicts the namesake",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1827.94,
+      "end": 1828.52,
+      "text": "of the church,",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1828.8,
+      "end": 1829.38,
+      "text": "St. Stephen.",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1829.38,
+      "end": 1831.9,
+      "text": "Stephen is at the bottom.",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1832.86,
+      "end": 1833.54,
+      "text": "Having refused",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1833.54,
+      "end": 1835.22,
+      "text": "to stop professing his faith,",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1835.58,
+      "end": 1836.82,
+      "text": "he's pelted with rocks",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1836.82,
+      "end": 1838.0,
+      "text": "by an angry mob.",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1838.76,
+      "end": 1839.82,
+      "text": "As he kneels,",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1839.94,
+      "end": 1840.6,
+      "text": "ready to die,",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1840.94,
+      "end": 1841.8,
+      "text": "he gazes up.",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1842.44,
+      "end": 1843.22,
+      "text": "He's rewarded",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1843.22,
+      "end": 1844.54,
+      "text": "with a vision of Christ,",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1844.92,
+      "end": 1845.42,
+      "text": "the cross,",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1845.68,
+      "end": 1846.76,
+      "text": "and the angels of heaven.",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1847.9,
+      "end": 1848.76,
+      "text": "The stained glass",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1848.76,
+      "end": 1849.62,
+      "text": "behind the painting,",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1849.78,
+      "end": 1850.44,
+      "text": "some of the oldest",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1850.44,
+      "end": 1851.08,
+      "text": "in the church,",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1851.48,
+      "end": 1852.94,
+      "text": "creates a kaleidoscopic",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1852.94,
+      "end": 1853.78,
+      "text": "jeweled backdrop.",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1854.98,
+      "end": 1856.7,
+      "text": "To the left of the main altar",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1856.7,
+      "end": 1858.5,
+      "text": "is a painted altarpiece.",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1858.5,
+      "end": 1869.2,
+      "text": "The Wiener Neustadter Altar",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1869.2,
+      "end": 1871.62,
+      "text": "This altarpiece",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1871.62,
+      "end": 1872.92,
+      "text": "is a brilliant example",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1872.92,
+      "end": 1874.08,
+      "text": "of high Gothic art.",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1874.94,
+      "end": 1875.62,
+      "text": "Take some time",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1875.62,
+      "end": 1876.2,
+      "text": "to appreciate",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1876.2,
+      "end": 1877.3,
+      "text": "the intricate carving",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1877.3,
+      "end": 1878.68,
+      "text": "of this richly painted",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1878.68,
+      "end": 1879.9,
+      "text": "and gilded masterpiece.",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1881.0,
+      "end": 1882.0,
+      "text": "It's a triptych,",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1882.28,
+      "end": 1883.8,
+      "text": "meaning it has three panels,",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1884.2,
+      "end": 1885.24,
+      "text": "supported by hinges,",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1885.24,
+      "end": 1886.74,
+      "text": "so it can be opened",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1886.74,
+      "end": 1887.58,
+      "text": "and closed",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1887.58,
+      "end": 1889.28,
+      "text": "according to the church calendar.",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1890.44,
+      "end": 1891.22,
+      "text": "It was commissioned",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1891.22,
+      "end": 1892.46,
+      "text": "by Frederick III",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1892.46,
+      "end": 1894.2,
+      "text": "in 1447,",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1894.78,
+      "end": 1896.22,
+      "text": "adding yet another treasure",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1896.22,
+      "end": 1897.48,
+      "text": "to this great cathedral,",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1898.02,
+      "end": 1899.36,
+      "text": "which became a kind of archive",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1899.36,
+      "end": 1900.58,
+      "text": "of Austrian history.",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1901.52,
+      "end": 1902.78,
+      "text": "Our last stop",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1902.78,
+      "end": 1904.16,
+      "text": "is about 30 steps away.",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1904.76,
+      "end": 1905.66,
+      "text": "Head for the center",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1905.66,
+      "end": 1906.28,
+      "text": "of the church,",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1906.5,
+      "end": 1907.76,
+      "text": "where we'll finish our tour.",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1908.42,
+      "end": 1910.2,
+      "text": "Return to the central nave",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1910.2,
+      "end": 1911.28,
+      "text": "and turn right.",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1912.06,
+      "end": 1912.54,
+      "text": "From here,",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1912.9,
+      "end": 1914.08,
+      "text": "look back down the church",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1914.08,
+      "end": 1915.36,
+      "text": "and marvel at the beauty",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1915.36,
+      "end": 1916.84,
+      "text": "of the Gothic architecture.",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1917.78,
+      "end": 1918.18,
+      "text": "Then,",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1918.5,
+      "end": 1919.92,
+      "text": "walk back up the nave",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1919.92,
+      "end": 1920.8,
+      "text": "toward the gate",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1920.8,
+      "end": 1922.08,
+      "text": "to the third column.",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1922.82,
+      "end": 1924.16,
+      "text": "When you reach the gate,",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1924.4,
+      "end": 1925.02,
+      "text": "look immediately",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1925.02,
+      "end": 1925.72,
+      "text": "to the right.",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1926.3,
+      "end": 1927.28,
+      "text": "Find the third column",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1927.28,
+      "end": 1928.3,
+      "text": "with the gate attached.",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1928.98,
+      "end": 1929.86,
+      "text": "On that column,",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1930.12,
+      "end": 1931.76,
+      "text": "about 10 feet above the ground,",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1931.76,
+      "end": 1932.88,
+      "text": "is a plaque.",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1940.38,
+      "end": 1942.24,
+      "text": "The plaque of rebuilding.",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1943.88,
+      "end": 1945.02,
+      "text": "St. Stephen's is proud",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1945.02,
+      "end": 1946.58,
+      "text": "to be Austria's national church.",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1947.08,
+      "end": 1948.24,
+      "text": "The plaque celebrates",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1948.24,
+      "end": 1950.1,
+      "text": "St. Stephen's ongoing legacy.",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1950.84,
+      "end": 1952.0,
+      "text": "It explains in German",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1952.0,
+      "end": 1953.42,
+      "text": "how the church was rebuilt",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1953.42,
+      "end": 1954.58,
+      "text": "after World War II.",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1955.34,
+      "end": 1956.54,
+      "text": "Each region of Austria",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1956.54,
+      "end": 1957.28,
+      "text": "is mentioned.",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1957.86,
+      "end": 1958.42,
+      "text": "Read along.",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1958.94,
+      "end": 1959.46,
+      "text": "Die Glocke,",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1959.68,
+      "end": 1960.1,
+      "text": "the bell,",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1960.1,
+      "end": 1961.14,
+      "text": "was financed",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1961.14,
+      "end": 1962.64,
+      "text": "by the state of Upper Austria.",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1963.46,
+      "end": 1964.04,
+      "text": "Das Tor,",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1964.18,
+      "end": 1964.96,
+      "text": "the entrance portal,",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1965.16,
+      "end": 1966.3,
+      "text": "was from Steiermark.",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1967.16,
+      "end": 1968.96,
+      "text": "The windows were from Tyrol.",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1969.46,
+      "end": 1971.04,
+      "text": "The pews from Vorarlberg.",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1971.58,
+      "end": 1973.26,
+      "text": "The floor from Lower Austria.",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1973.74,
+      "end": 1974.4,
+      "text": "And so on.",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1975.72,
+      "end": 1976.8,
+      "text": "During World War II,",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1977.06,
+      "end": 1977.86,
+      "text": "many of the city's",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1977.86,
+      "end": 1978.8,
+      "text": "top art treasures",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1978.8,
+      "end": 1980.04,
+      "text": "were stowed safely",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1980.04,
+      "end": 1981.64,
+      "text": "in cellars and salt mines.",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1982.68,
+      "end": 1983.26,
+      "text": "They were hidden",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1983.26,
+      "end": 1984.9,
+      "text": "by both the Nazi occupiers",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1984.9,
+      "end": 1986.4,
+      "text": "to protect against war damage",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1986.4,
+      "end": 1987.7,
+      "text": "and by citizens",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1987.7,
+      "end": 1989.88,
+      "text": "to protect against Nazi looters.",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1990.84,
+      "end": 1991.9,
+      "text": "Here at St. Stephen's,",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1991.94,
+      "end": 1993.04,
+      "text": "the stained glass windows",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1993.04,
+      "end": 1993.96,
+      "text": "behind the high altar",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1993.96,
+      "end": 1995.6,
+      "text": "were meticulously dismantled",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1995.6,
+      "end": 1996.62,
+      "text": "and packed away.",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1997.24,
+      "end": 1998.54,
+      "text": "The precious pulpit",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1998.54,
+      "end": 1999.46,
+      "text": "was encased",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1999.46,
+      "end": 2000.6,
+      "text": "in a shell of brick.",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 2001.32,
+      "end": 2002.84,
+      "text": "The Maria Poch icon",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 2002.84,
+      "end": 2003.66,
+      "text": "was stashed",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 2003.66,
+      "end": 2004.3,
+      "text": "in the basement.",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 2005.26,
+      "end": 2006.18,
+      "text": "As the war",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 2006.18,
+      "end": 2007.38,
+      "text": "was drawing to a close,",
+      "chapter": null
+    },
+    {
+      "id": 1016,
+      "start": 2007.46,
+      "end": 2008.62,
+      "text": "it appeared St. Stephen's",
+      "chapter": null
+    },
+    {
+      "id": 1017,
+      "start": 2008.62,
+      "end": 2010.02,
+      "text": "would escape major damage.",
+      "chapter": null
+    },
+    {
+      "id": 1018,
+      "start": 2010.76,
+      "end": 2011.86,
+      "text": "But as the Nazis",
+      "chapter": null
+    },
+    {
+      "id": 1019,
+      "start": 2011.86,
+      "end": 2012.44,
+      "text": "were fleeing,",
+      "chapter": null
+    },
+    {
+      "id": 1020,
+      "start": 2012.6,
+      "end": 2013.7,
+      "text": "the bitter Nazi commander",
+      "chapter": null
+    },
+    {
+      "id": 1021,
+      "start": 2013.7,
+      "end": 2014.78,
+      "text": "in charge of the city",
+      "chapter": null
+    },
+    {
+      "id": 1022,
+      "start": 2014.78,
+      "end": 2015.78,
+      "text": "ordered that the church",
+      "chapter": null
+    },
+    {
+      "id": 1023,
+      "start": 2015.78,
+      "end": 2016.48,
+      "text": "be destroyed.",
+      "chapter": null
+    },
+    {
+      "id": 1024,
+      "start": 2016.48,
+      "end": 2016.98,
+      "text": "Fortunately,",
+      "chapter": null
+    },
+    {
+      "id": 1025,
+      "start": 2018.32,
+      "end": 2019.78,
+      "text": "his underlings disobeyed.",
+      "chapter": null
+    },
+    {
+      "id": 1026,
+      "start": 2020.42,
+      "end": 2020.98,
+      "text": "Unfortunately,",
+      "chapter": null
+    },
+    {
+      "id": 1027,
+      "start": 2021.44,
+      "end": 2022.36,
+      "text": "the church caught fire",
+      "chapter": null
+    },
+    {
+      "id": 1028,
+      "start": 2022.36,
+      "end": 2023.42,
+      "text": "during Allied bombing.",
+      "chapter": null
+    },
+    {
+      "id": 1029,
+      "start": 2024.22,
+      "end": 2025.32,
+      "text": "The wooden roof",
+      "chapter": null
+    },
+    {
+      "id": 1030,
+      "start": 2025.32,
+      "end": 2027.02,
+      "text": "collapsed onto the stone vaults",
+      "chapter": null
+    },
+    {
+      "id": 1031,
+      "start": 2027.02,
+      "end": 2027.58,
+      "text": "of the ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 1032,
+      "start": 2028.12,
+      "end": 2029.42,
+      "text": "Most of the clear glass windows",
+      "chapter": null
+    },
+    {
+      "id": 1033,
+      "start": 2029.42,
+      "end": 2030.64,
+      "text": "of the nave were destroyed.",
+      "chapter": null
+    },
+    {
+      "id": 1034,
+      "start": 2031.34,
+      "end": 2032.04,
+      "text": "They were replaced",
+      "chapter": null
+    },
+    {
+      "id": 1035,
+      "start": 2032.04,
+      "end": 2033.2,
+      "text": "in the 1950s",
+      "chapter": null
+    },
+    {
+      "id": 1036,
+      "start": 2033.2,
+      "end": 2034.66,
+      "text": "by the Tupperware-colored glass",
+      "chapter": null
+    },
+    {
+      "id": 1037,
+      "start": 2034.66,
+      "end": 2035.4,
+      "text": "you see today.",
+      "chapter": null
+    },
+    {
+      "id": 1038,
+      "start": 2036.12,
+      "end": 2037.06,
+      "text": "But thankfully,",
+      "chapter": null
+    },
+    {
+      "id": 1039,
+      "start": 2037.22,
+      "end": 2038.28,
+      "text": "the church survived,",
+      "chapter": null
+    },
+    {
+      "id": 1040,
+      "start": 2038.54,
+      "end": 2039.42,
+      "text": "largely intact.",
+      "chapter": null
+    },
+    {
+      "id": 1041,
+      "start": 2039.86,
+      "end": 2040.9,
+      "text": "The people of Vienna",
+      "chapter": null
+    },
+    {
+      "id": 1042,
+      "start": 2040.9,
+      "end": 2041.98,
+      "text": "opened their wallets",
+      "chapter": null
+    },
+    {
+      "id": 1043,
+      "start": 2041.98,
+      "end": 2043.28,
+      "text": "to rebuild their church",
+      "chapter": null
+    },
+    {
+      "id": 1044,
+      "start": 2043.28,
+      "end": 2044.56,
+      "text": "to its former glory.",
+      "chapter": null
+    },
+    {
+      "id": 1045,
+      "start": 2045.28,
+      "end": 2046.64,
+      "text": "Through wars and time,",
+      "chapter": null
+    },
+    {
+      "id": 1046,
+      "start": 2046.76,
+      "end": 2047.62,
+      "text": "the church remains",
+      "chapter": null
+    },
+    {
+      "id": 1047,
+      "start": 2047.62,
+      "end": 2048.72,
+      "text": "a symbol of Vienna",
+      "chapter": null
+    },
+    {
+      "id": 1048,
+      "start": 2048.72,
+      "end": 2050.1,
+      "text": "and its proud people.",
+      "chapter": null
+    },
+    {
+      "id": 1049,
+      "start": 2051.02,
+      "end": 2051.68,
+      "text": "Standing here",
+      "chapter": null
+    },
+    {
+      "id": 1050,
+      "start": 2051.68,
+      "end": 2052.22,
+      "text": "at the center",
+      "chapter": null
+    },
+    {
+      "id": 1051,
+      "start": 2052.22,
+      "end": 2053.7,
+      "text": "of this magnificent church,",
+      "chapter": null
+    },
+    {
+      "id": 1052,
+      "start": 2054.08,
+      "end": 2054.68,
+      "text": "you're also",
+      "chapter": null
+    },
+    {
+      "id": 1053,
+      "start": 2054.68,
+      "end": 2055.94,
+      "text": "at the very center",
+      "chapter": null
+    },
+    {
+      "id": 1054,
+      "start": 2055.94,
+      "end": 2057.24,
+      "text": "of Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 1055,
+      "start": 2059.72,
+      "end": 2061.12,
+      "text": "We hope you've enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 1056,
+      "start": 2061.12,
+      "end": 2061.7,
+      "text": "this tour",
+      "chapter": null
+    },
+    {
+      "id": 1057,
+      "start": 2061.7,
+      "end": 2063.04,
+      "text": "of St. Stephen's Cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 1058,
+      "start": 2063.56,
+      "end": 2065.02,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 1059,
+      "start": 2065.12,
+      "end": 2066.24,
+      "text": "the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 1060,
+      "start": 2067.12,
+      "end": 2067.92,
+      "text": "If you're up",
+      "chapter": null
+    },
+    {
+      "id": 1061,
+      "start": 2067.92,
+      "end": 2068.7,
+      "text": "for more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 1062,
+      "start": 2068.7,
+      "end": 2069.72,
+      "text": "we have other",
+      "chapter": null
+    },
+    {
+      "id": 1063,
+      "start": 2069.72,
+      "end": 2070.98,
+      "text": "Vienna audio guides.",
+      "chapter": null
+    },
+    {
+      "id": 1064,
+      "start": 2070.98,
+      "end": 2073.0,
+      "text": "The Vienna City Walk",
+      "chapter": null
+    },
+    {
+      "id": 1065,
+      "start": 2073.0,
+      "end": 2074.3,
+      "text": "starts just a few blocks",
+      "chapter": null
+    },
+    {
+      "id": 1066,
+      "start": 2074.3,
+      "end": 2075.44,
+      "text": "away at the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 1067,
+      "start": 2076.52,
+      "end": 2078.0,
+      "text": "The Ringstrasse Tram Tour",
+      "chapter": null
+    },
+    {
+      "id": 1068,
+      "start": 2078.0,
+      "end": 2079.46,
+      "text": "also starts from there.",
+      "chapter": null
+    },
+    {
+      "id": 1069,
+      "start": 2080.46,
+      "end": 2080.86,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 1070,
+      "start": 2081.04,
+      "end": 2082.14,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 1071,
+      "start": 2082.14,
+      "end": 2083.02,
+      "text": "from the Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 1072,
+      "start": 2083.02,
+      "end": 2083.98,
+      "text": "Vienna Guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1073,
+      "start": 2084.58,
+      "end": 2085.38,
+      "text": "For more details",
+      "chapter": null
+    },
+    {
+      "id": 1074,
+      "start": 2085.38,
+      "end": 2086.56,
+      "text": "on eating, sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 1075,
+      "start": 2086.72,
+      "end": 2087.84,
+      "text": "and sightseeing in Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 1076,
+      "start": 2088.24,
+      "end": 2089.6,
+      "text": "refer to the most recent edition",
+      "chapter": null
+    },
+    {
+      "id": 1077,
+      "start": 2089.6,
+      "end": 2090.54,
+      "text": "of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1078,
+      "start": 2091.54,
+      "end": 2093.2,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 1079,
+      "start": 2093.2,
+      "end": 2093.96,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 1080,
+      "start": 2094.2,
+      "end": 2095.14,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 1081,
+      "start": 2095.14,
+      "end": 2096.04,
+      "text": "about our guidebooks,",
+      "chapter": null
+    },
+    {
+      "id": 1082,
+      "start": 2096.18,
+      "end": 2096.74,
+      "text": "TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 1083,
+      "start": 2096.92,
+      "end": 2097.4,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 1084,
+      "start": 2097.4,
+      "end": 2098.18,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1085,
+      "start": 2098.54,
+      "end": 2099.42,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 1086,
+      "start": 2099.42,
+      "end": 2100.84,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1087,
+      "start": 2100.98,
+      "end": 2103.26,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 1088,
+      "start": 2103.26,
+      "end": 2105.16,
+      "text": "by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1089,
+      "start": 2106.12,
+      "end": 2106.56,
+      "text": "Thanks.",
+      "chapter": null
+    },
+    {
+      "id": 1090,
+      "start": 2107.0,
+      "end": 2107.94,
+      "text": "Auf Wiedersehen.",
+      "chapter": null
+    },
+    {
+      "id": 1091,
+      "start": 2108.38,
+      "end": 2109.44,
+      "text": "And goodbye for now.",
+      "chapter": null
+    },
+    {
+      "id": 1092,
+      "start": 2109.44,
+      "end": 2135.48,
+      "text": "next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 1093,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1094,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1095,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1096,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1097,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1098,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1099,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1100,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1101,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1102,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1103,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1104,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1105,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1106,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1107,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1108,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1109,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1110,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1111,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1112,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1113,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1114,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1115,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1116,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1117,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1118,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1119,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1120,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1121,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1122,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1123,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1124,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1125,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1126,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1127,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1128,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1129,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1130,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1131,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1132,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1133,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1134,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1135,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1136,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1137,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1138,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1139,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1140,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1141,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1142,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1143,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1144,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1145,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1146,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1147,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1148,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1149,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1150,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1151,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1152,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1153,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1154,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1155,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1156,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1157,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1158,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1159,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1160,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1161,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1162,
+      "start": 2135.48,
+      "end": 2135.48,
+      "text": "",
+      "chapter": null
+    }
+  ]
+}

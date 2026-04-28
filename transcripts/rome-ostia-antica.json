@@ -1,0 +1,6196 @@
+{
+  "source": "rome-ostia-antica [rome-ostia-antica].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "rome-ostia-antica",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/rome-ostia-antica.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.56,
+      "text": "Ostia Antica.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 3.86,
+      "end": 5.98,
+      "text": "For an exciting day trip from Rome,",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 6.2,
+      "end": 8.56,
+      "text": "pop down to the ancient port of Ostia,",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 8.92,
+      "end": 11.04,
+      "text": "a ruined city that's similar to Pompeii,",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 11.28,
+      "end": 13.4,
+      "text": "but less touristed and, in some ways,",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 13.62,
+      "end": 14.76,
+      "text": "even more interesting.",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 15.8,
+      "end": 18.1,
+      "text": "Because Ostia was a working port town,",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 18.42,
+      "end": 21.4,
+      "text": "it shows a more complete and gritty look at Roman life.",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 23.38,
+      "end": 24.84,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 25.24,
+      "end": 28.2,
+      "text": "Thanks for joining me on a walk through Ostia Antica.",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 29.0,
+      "end": 31.5,
+      "text": "We'll travel the same streets the ancients did,",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 31.8,
+      "end": 34.36,
+      "text": "seeing the warehouses, apartment flats, mansions,",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 34.62,
+      "end": 36.12,
+      "text": "shopping arcades and baths",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 36.12,
+      "end": 39.9,
+      "text": "that served a once-thriving port town of 60,000 people.",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 40.82,
+      "end": 42.5,
+      "text": "Allow about two hours for the visit,",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 42.88,
+      "end": 45.76,
+      "text": "plus an hour each way to get there and back from downtown Rome.",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 46.78,
+      "end": 48.24,
+      "text": "Ostia is never crowded,",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 48.5,
+      "end": 50.52,
+      "text": "and you can turn your imagination loose.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 51.04,
+      "end": 54.76,
+      "text": "See how everyday Romans lived, worked, shopped,",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 54.98,
+      "end": 57.54,
+      "text": "worshipped, worked out, and just enjoyed life",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 57.54,
+      "end": 60.26,
+      "text": "here in the seaport that, 2,000 years ago,",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 60.52,
+      "end": 62.96,
+      "text": "was the gateway to the city of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 66.84,
+      "end": 68.36,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 68.72,
+      "end": 71.26,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 71.72,
+      "end": 72.52,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 73.06,
+      "end": 73.98,
+      "text": "Buongiorno, Rick.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 74.42,
+      "end": 76.24,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 76.24,
+      "end": 78.34,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 78.72,
+      "end": 82.84,
+      "text": "And my first tip is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 83.28,
+      "end": 86.22,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 86.22,
+      "end": 88.7,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 88.7,
+      "end": 89.78,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 90.4,
+      "end": 92.46,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 92.76,
+      "end": 94.28,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 94.86,
+      "end": 97.86,
+      "text": "There's also tips on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 97.86,
+      "end": 99.5,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 100.06,
+      "end": 100.34,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 100.58,
+      "end": 102.48,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 102.48,
+      "end": 105.42,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 105.88,
+      "end": 106.38,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 106.58,
+      "end": 107.2,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 107.7,
+      "end": 108.22,
+      "text": "And now,",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 108.52,
+      "end": 110.02,
+      "text": "lace up your dusty sandals",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 110.02,
+      "end": 112.58,
+      "text": "as we tread the ancient cobblestones of...",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 113.58,
+      "end": 115.1,
+      "text": "Ostia Antica.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 117.86,
+      "end": 119.44,
+      "text": "The tour begins,",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 119.88,
+      "end": 120.9,
+      "text": "entering Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 122.14,
+      "end": 123.78,
+      "text": "We'll start our tour",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 123.78,
+      "end": 125.42,
+      "text": "at the entrance to the ruins,",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 125.8,
+      "end": 126.78,
+      "text": "where you buy your ticket.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 127.46,
+      "end": 128.56,
+      "text": "So buy your ticket",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 128.56,
+      "end": 130.0,
+      "text": "and enter the site.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 130.74,
+      "end": 131.9,
+      "text": "Once inside the gate,",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 132.28,
+      "end": 133.72,
+      "text": "walk about 30 yards in.",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 134.28,
+      "end": 135.2,
+      "text": "Keep an eye out",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 135.2,
+      "end": 136.88,
+      "text": "on the right-hand side of the path",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 136.88,
+      "end": 138.3,
+      "text": "for a posted sign",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 138.3,
+      "end": 140.42,
+      "text": "showing a big map of Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 141.26,
+      "end": 142.9,
+      "text": "Because this place is so huge,",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 143.12,
+      "end": 145.02,
+      "text": "the map is a great place to start.",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 145.44,
+      "end": 146.64,
+      "text": "It gets us oriented,",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 146.92,
+      "end": 149.06,
+      "text": "both spatially and historically.",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 149.68,
+      "end": 151.0,
+      "text": "As you study the map,",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 151.36,
+      "end": 152.46,
+      "text": "let Rick introduce you",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 152.46,
+      "end": 155.16,
+      "text": "to the ancient city of Ostia Antica.",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 155.84,
+      "end": 156.58,
+      "text": "Thanks, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 157.26,
+      "end": 158.98,
+      "text": "The map shows that Ostia",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 158.98,
+      "end": 161.6,
+      "text": "was ideally located to be Rome's port town,",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 161.6,
+      "end": 163.16,
+      "text": "situated at the mouth,",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 163.48,
+      "end": 164.34,
+      "text": "or Ostium,",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 164.66,
+      "end": 165.66,
+      "text": "of the Tiber River.",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 166.44,
+      "end": 168.4,
+      "text": "The map shows the ancient coastline",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 168.4,
+      "end": 170.14,
+      "text": "and the former course of the river,",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 170.4,
+      "end": 172.02,
+      "text": "which eventually abandoned its city.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 173.06,
+      "end": 174.44,
+      "text": "Notice how the core of Ostia",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 174.44,
+      "end": 176.6,
+      "text": "was a rectangular Roman military camp,",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 176.96,
+      "end": 178.2,
+      "text": "with two major roads",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 178.2,
+      "end": 179.4,
+      "text": "crossing at the forum.",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 180.88,
+      "end": 181.72,
+      "text": "Ostia was founded",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 181.72,
+      "end": 183.3,
+      "text": "in the 4th century B.C.",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 183.36,
+      "end": 185.0,
+      "text": "and gobbled up early by Rome.",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 185.94,
+      "end": 186.8,
+      "text": "Ostia was important",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 186.8,
+      "end": 187.84,
+      "text": "both for its salt",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 187.84,
+      "end": 189.08,
+      "text": "and for its port.",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 189.92,
+      "end": 190.66,
+      "text": "Its main industry",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 190.66,
+      "end": 191.46,
+      "text": "was the salt,",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 191.6,
+      "end": 193.22,
+      "text": "gleaned from nearby salt flats,",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 193.36,
+      "end": 194.72,
+      "text": "which was a precious preserver",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 194.72,
+      "end": 196.24,
+      "text": "of meat in ancient times.",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 197.2,
+      "end": 197.64,
+      "text": "Ostia,",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 197.9,
+      "end": 199.74,
+      "text": "often called Rome's first colony,",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 200.14,
+      "end": 201.9,
+      "text": "also served as a naval base,",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 202.0,
+      "end": 202.72,
+      "text": "protecting Rome",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 202.72,
+      "end": 204.42,
+      "text": "from any invasion by river.",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 205.32,
+      "end": 207.0,
+      "text": "By about 150 B.C.,",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 207.0,
+      "end": 207.82,
+      "text": "when Rome controlled",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 207.82,
+      "end": 208.98,
+      "text": "the entire Mediterranean,",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 209.38,
+      "end": 210.28,
+      "text": "there was no more threat",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 210.28,
+      "end": 211.42,
+      "text": "of invasion by sea.",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 212.3,
+      "end": 213.18,
+      "text": "Ostia's importance",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 213.18,
+      "end": 214.2,
+      "text": "became commercial",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 214.2,
+      "end": 215.34,
+      "text": "rather than military.",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 216.48,
+      "end": 217.74,
+      "text": "Rome eventually outgrew",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 217.74,
+      "end": 218.64,
+      "text": "the port of Ostia,",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 218.64,
+      "end": 220.24,
+      "text": "and a vast new port",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 220.24,
+      "end": 221.1,
+      "text": "was dug nearby,",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 221.1,
+      "end": 222.52,
+      "text": "where Rome's airport",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 222.52,
+      "end": 223.3,
+      "text": "now stands.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 224.12,
+      "end": 225.02,
+      "text": "But Ostia remained",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 225.02,
+      "end": 226.06,
+      "text": "a key administrative",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 226.06,
+      "end": 227.28,
+      "text": "and warehousing center,",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 227.72,
+      "end": 228.9,
+      "text": "busy with the big business",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 228.9,
+      "end": 229.94,
+      "text": "of keeping more than",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 229.94,
+      "end": 231.22,
+      "text": "a million Romans fed",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 231.22,
+      "end": 232.34,
+      "text": "and in sandals.",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 233.42,
+      "end": 234.02,
+      "text": "Eventually,",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 234.34,
+      "end": 235.52,
+      "text": "things really soured",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 235.52,
+      "end": 236.2,
+      "text": "for Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 236.9,
+      "end": 237.48,
+      "text": "Rome fell,",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 238.0,
+      "end": 239.3,
+      "text": "the river changed course,",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 239.72,
+      "end": 240.9,
+      "text": "the port was abandoned,",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 241.5,
+      "end": 242.02,
+      "text": "silted up,",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 242.36,
+      "end": 244.26,
+      "text": "became a malaria-infested swamp,",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 244.62,
+      "end": 246.14,
+      "text": "and was eventually forgotten.",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 246.14,
+      "end": 248.64,
+      "text": "The mud that buried Ostia",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 248.64,
+      "end": 250.06,
+      "text": "actually protected it",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 250.06,
+      "end": 251.28,
+      "text": "from the ravages of time",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 251.28,
+      "end": 253.46,
+      "text": "and from stone-scavenging",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 253.46,
+      "end": 254.4,
+      "text": "medieval peasants.",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 255.52,
+      "end": 256.52,
+      "text": "On our tour,",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 256.86,
+      "end": 257.54,
+      "text": "we'll head west",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 257.54,
+      "end": 259.06,
+      "text": "down the town's main drag,",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 259.22,
+      "end": 260.4,
+      "text": "Decumanus Maximus,",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 260.52,
+      "end": 261.36,
+      "text": "to the city center,",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 261.58,
+      "end": 261.98,
+      "text": "the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 262.94,
+      "end": 263.64,
+      "text": "Along the way,",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 263.96,
+      "end": 264.68,
+      "text": "we'll make a couple",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 264.68,
+      "end": 265.7,
+      "text": "of slight detours",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 265.7,
+      "end": 266.68,
+      "text": "before finishing",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 266.68,
+      "end": 267.42,
+      "text": "at the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 268.26,
+      "end": 269.22,
+      "text": "Consider your visit",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 269.22,
+      "end": 270.3,
+      "text": "a three-part affair.",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 270.78,
+      "end": 271.1,
+      "text": "First,",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 271.32,
+      "end": 272.48,
+      "text": "follow this audio tour.",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 273.14,
+      "end": 273.46,
+      "text": "Next,",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 273.78,
+      "end": 274.6,
+      "text": "enjoy the museum",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 274.6,
+      "end": 275.72,
+      "text": "and consider getting a bite",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 275.72,
+      "end": 276.68,
+      "text": "to eat at the cafeteria.",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 277.76,
+      "end": 278.2,
+      "text": "Finally,",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 278.54,
+      "end": 279.7,
+      "text": "explore the back lanes,",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 279.82,
+      "end": 280.62,
+      "text": "going on a visual",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 280.62,
+      "end": 281.42,
+      "text": "scavenger hunt",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 281.42,
+      "end": 282.74,
+      "text": "as you wander your way",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 282.74,
+      "end": 284.1,
+      "text": "back here to the entrance.",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 284.86,
+      "end": 285.14,
+      "text": "Ready?",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 285.78,
+      "end": 286.18,
+      "text": "Ready.",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 287.02,
+      "end": 288.5,
+      "text": "One of four city gates",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 288.5,
+      "end": 289.34,
+      "text": "is just ahead,",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 289.72,
+      "end": 291.04,
+      "text": "so start walking toward it.",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 291.82,
+      "end": 293.16,
+      "text": "As you approach the gate,",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 293.32,
+      "end": 294.7,
+      "text": "the area on your left,",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 294.98,
+      "end": 296.46,
+      "text": "just outside the city walls,",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 296.6,
+      "end": 298.56,
+      "text": "was the necropolis.",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 298.56,
+      "end": 316.66,
+      "text": "The Necropolis",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 316.66,
+      "end": 320.08,
+      "text": "Ancient Romans buried their dead",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 320.08,
+      "end": 321.72,
+      "text": "outside the city walls.",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 322.38,
+      "end": 324.46,
+      "text": "Ostia was a famously pagan town,",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 324.68,
+      "end": 325.74,
+      "text": "slow to become Christian.",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 325.74,
+      "end": 327.22,
+      "text": "To a pagan,",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 327.56,
+      "end": 328.34,
+      "text": "the closest thing",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 328.34,
+      "end": 329.18,
+      "text": "to an afterlife",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 329.18,
+      "end": 330.3,
+      "text": "was to be remembered.",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 331.12,
+      "end": 331.76,
+      "text": "If their families",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 331.76,
+      "end": 332.52,
+      "text": "could afford it,",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 332.78,
+      "end": 333.52,
+      "text": "they'd have a tomb",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 333.52,
+      "end": 334.54,
+      "text": "on the roadside",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 334.54,
+      "end": 335.84,
+      "text": "with a thumbnail bio",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 335.84,
+      "end": 337.02,
+      "text": "carved into the stone",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 337.02,
+      "end": 338.02,
+      "text": "that all could read",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 338.02,
+      "end": 339.02,
+      "text": "as they came and went.",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 339.92,
+      "end": 340.54,
+      "text": "For example,",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 341.12,
+      "end": 342.16,
+      "text": "My name was Caius.",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 342.4,
+      "end": 343.42,
+      "text": "I was a baker.",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 344.0,
+      "end": 344.26,
+      "text": "Or,",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 344.62,
+      "end": 345.64,
+      "text": "My name was Julius.",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 346.2,
+      "end": 347.66,
+      "text": "I made fruity orange drinks.",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 348.68,
+      "end": 350.38,
+      "text": "The Romans called this area",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 350.38,
+      "end": 351.28,
+      "text": "a necropolis,",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 351.8,
+      "end": 353.0,
+      "text": "or city of the dead.",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 353.0,
+      "end": 354.58,
+      "text": "Christians preferred",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 354.58,
+      "end": 355.76,
+      "text": "the term cemetery",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 355.76,
+      "end": 356.58,
+      "text": "from the Greek",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 356.58,
+      "end": 357.96,
+      "text": "for resting place.",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 359.02,
+      "end": 360.06,
+      "text": "You can detour left",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 360.06,
+      "end": 360.72,
+      "text": "off the path",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 360.72,
+      "end": 362.32,
+      "text": "to find family sepulchres",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 362.32,
+      "end": 363.36,
+      "text": "marked by arches.",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 364.3,
+      "end": 365.2,
+      "text": "These were private,",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 365.38,
+      "end": 366.06,
+      "text": "open-air rooms",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 366.06,
+      "end": 366.9,
+      "text": "lined with niches",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 366.9,
+      "end": 368.22,
+      "text": "for urns filled with ashes.",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 369.66,
+      "end": 371.62,
+      "text": "Until the first century A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 371.62,
+      "end": 372.7,
+      "text": "cremation was common.",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 373.56,
+      "end": 373.8,
+      "text": "Later,",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 374.06,
+      "end": 375.44,
+      "text": "in the second and third centuries,",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 375.76,
+      "end": 376.46,
+      "text": "the Romans here",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 376.46,
+      "end": 377.46,
+      "text": "buried their dead",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 377.46,
+      "end": 378.16,
+      "text": "in marble",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 378.16,
+      "end": 379.62,
+      "text": "and terracotta sarcophagi,",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 380.04,
+      "end": 380.72,
+      "text": "which were then",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 380.72,
+      "end": 381.94,
+      "text": "placed in tombs.",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 383.0,
+      "end": 384.0,
+      "text": "Ahead,",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 384.1,
+      "end": 385.12,
+      "text": "where the road narrows,",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 385.28,
+      "end": 386.4,
+      "text": "are the scant remains",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 386.4,
+      "end": 387.3,
+      "text": "of what was",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 387.3,
+      "end": 388.3,
+      "text": "the main entrance",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 388.3,
+      "end": 389.58,
+      "text": "to the ancient city",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 389.58,
+      "end": 390.36,
+      "text": "of Ostia,",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 390.92,
+      "end": 391.48,
+      "text": "the gate",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 391.48,
+      "end": 393.22,
+      "text": "called the Porta Romana.",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 408.92,
+      "end": 410.84,
+      "text": "The Porta Romana Gate",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 410.84,
+      "end": 414.54,
+      "text": "Just as Rome's Porta Ostienza",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 414.54,
+      "end": 415.56,
+      "text": "faced Ostia,",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 416.2,
+      "end": 417.58,
+      "text": "Ostia's Porta Romana",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 417.58,
+      "end": 418.74,
+      "text": "faced Rome.",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 419.8,
+      "end": 420.24,
+      "text": "Logically,",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 420.48,
+      "end": 421.44,
+      "text": "just inside the gate,",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 421.6,
+      "end": 422.54,
+      "text": "which was locked at night,",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 422.9,
+      "end": 423.62,
+      "text": "you'd find a place",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 423.62,
+      "end": 424.4,
+      "text": "to leave your animal",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 424.4,
+      "end": 425.38,
+      "text": "and a warehouse.",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 425.86,
+      "end": 426.52,
+      "text": "We'll see both",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 426.52,
+      "end": 427.2,
+      "text": "in a moment.",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 428.34,
+      "end": 429.28,
+      "text": "Inside the gate,",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 429.46,
+      "end": 429.96,
+      "text": "to the left,",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 430.04,
+      "end": 430.82,
+      "text": "under the big tree,",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 431.24,
+      "end": 432.16,
+      "text": "you can see the bits",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 432.16,
+      "end": 433.24,
+      "text": "of the Latin inscription",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 433.24,
+      "end": 433.96,
+      "text": "that proclaim",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 433.96,
+      "end": 435.1,
+      "text": "to all who entered,",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 435.5,
+      "end": 436.54,
+      "text": "the senate and the people",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 436.54,
+      "end": 437.72,
+      "text": "of the colony of Ostia",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 437.72,
+      "end": 439.06,
+      "text": "constructed these walls.",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 439.06,
+      "end": 440.82,
+      "text": "The colony reference",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 440.82,
+      "end": 441.44,
+      "text": "is a reminder",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 441.44,
+      "end": 443.0,
+      "text": "that Ostia was the first bit",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 443.0,
+      "end": 444.02,
+      "text": "of the Roman Empire.",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 445.26,
+      "end": 445.86,
+      "text": "Beyond that,",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 445.98,
+      "end": 446.76,
+      "text": "also on the left,",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 446.86,
+      "end": 447.74,
+      "text": "is a big basin",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 447.74,
+      "end": 449.16,
+      "text": "once fed by a fountain.",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 449.84,
+      "end": 450.96,
+      "text": "This was where animals",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 450.96,
+      "end": 451.8,
+      "text": "could be watered.",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 452.72,
+      "end": 454.06,
+      "text": "Check out the information panel",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 454.06,
+      "end": 455.16,
+      "text": "with a helpful artist's",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 455.16,
+      "end": 456.34,
+      "text": "reconstruction of the site.",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 457.06,
+      "end": 458.36,
+      "text": "The less-than-helpful verbiage",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 458.36,
+      "end": 459.54,
+      "text": "is what locals refer to",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 459.54,
+      "end": 460.7,
+      "text": "as aria frita,",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 460.98,
+      "end": 461.56,
+      "text": "fried air,",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 461.9,
+      "end": 462.62,
+      "text": "greasy and heavy,",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 462.62,
+      "end": 463.5,
+      "text": "but containing",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 463.5,
+      "end": 464.6,
+      "text": "nothing of value.",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 464.6,
+      "end": 466.48,
+      "text": "From the gate,",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 466.72,
+      "end": 467.76,
+      "text": "Ostia's main street,",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 467.92,
+      "end": 469.18,
+      "text": "the Decumanus Maximus,",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 469.24,
+      "end": 470.36,
+      "text": "leads straight to the forum",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 470.36,
+      "end": 471.7,
+      "text": "where this walk ends.",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 472.58,
+      "end": 473.4,
+      "text": "Note that this road",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 473.4,
+      "end": 473.92,
+      "text": "is elevated",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 473.92,
+      "end": 475.44,
+      "text": "above some buildings' foundations.",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 476.32,
+      "end": 477.04,
+      "text": "Over the centuries,",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 477.18,
+      "end": 478.66,
+      "text": "Ostia's ground level rose.",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 479.26,
+      "end": 480.4,
+      "text": "You can actually identify",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 480.4,
+      "end": 481.76,
+      "text": "buildings from the Republic,",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 482.14,
+      "end": 483.42,
+      "text": "that's centuries before Christ,",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 483.6,
+      "end": 484.36,
+      "text": "and the Empire,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 484.62,
+      "end": 485.62,
+      "text": "centuries after Christ,",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 485.92,
+      "end": 486.6,
+      "text": "by their level.",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 487.48,
+      "end": 489.1,
+      "text": "Anything you walk down into",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 489.1,
+      "end": 490.94,
+      "text": "is from that earlier period.",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 490.94,
+      "end": 493.94,
+      "text": "Just inside the gate",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 493.94,
+      "end": 494.74,
+      "text": "and to the right",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 494.74,
+      "end": 495.6,
+      "text": "is the first",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 495.6,
+      "end": 496.74,
+      "text": "of several warehouses.",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 497.44,
+      "end": 498.52,
+      "text": "Start walking down",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 498.52,
+      "end": 499.26,
+      "text": "the main street,",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 499.54,
+      "end": 500.66,
+      "text": "checking out the warehouses,",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 500.98,
+      "end": 501.84,
+      "text": "all on the right.",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 510.22,
+      "end": 511.54,
+      "text": "Republican Warehouses",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 511.54,
+      "end": 514.96,
+      "text": "Ostia's first century B.C.",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 515.0,
+      "end": 516.3,
+      "text": "was busy with activities",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 516.3,
+      "end": 517.68,
+      "text": "relating to the river port.",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 518.56,
+      "end": 519.44,
+      "text": "The goods of the port,",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 519.62,
+      "end": 520.92,
+      "text": "such as grain from Sicily,",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 520.94,
+      "end": 521.34,
+      "text": "Egypt,",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 521.44,
+      "end": 522.54,
+      "text": "and the rest of North Africa,",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 522.82,
+      "end": 524.04,
+      "text": "were processed and stored",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 524.04,
+      "end": 524.94,
+      "text": "in warehouses here",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 524.94,
+      "end": 526.74,
+      "text": "before being consumed by Rome.",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 527.58,
+      "end": 529.12,
+      "text": "The warehouses had elevated floors",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 529.12,
+      "end": 530.18,
+      "text": "to keep things dry.",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 531.44,
+      "end": 531.94,
+      "text": "Ahead,",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 532.12,
+      "end": 533.06,
+      "text": "you'll see a series",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 533.06,
+      "end": 534.46,
+      "text": "of stubby brick columns.",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 535.2,
+      "end": 536.12,
+      "text": "These are the remains",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 536.12,
+      "end": 537.26,
+      "text": "of a roofed portico",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 537.26,
+      "end": 537.96,
+      "text": "that provided",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 537.96,
+      "end": 539.84,
+      "text": "a shady walkway into town.",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 540.88,
+      "end": 541.74,
+      "text": "Notice the bricks.",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 542.6,
+      "end": 542.96,
+      "text": "Generally,",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 543.48,
+      "end": 544.0,
+      "text": "rough bricks",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 544.0,
+      "end": 545.32,
+      "text": "are ancient originals,",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 545.76,
+      "end": 546.64,
+      "text": "while smooth bricks",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 546.64,
+      "end": 548.18,
+      "text": "are part of the reconstruction.",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 549.64,
+      "end": 550.84,
+      "text": "Ostia has been picked",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 550.84,
+      "end": 552.6,
+      "text": "clean since ancient times.",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 553.52,
+      "end": 554.4,
+      "text": "The port's treasures,",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 554.82,
+      "end": 555.16,
+      "text": "columns,",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 555.54,
+      "end": 555.88,
+      "text": "statues,",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 556.1,
+      "end": 556.94,
+      "text": "and precious marble",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 556.94,
+      "end": 558.56,
+      "text": "ended up gracing buildings",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 558.56,
+      "end": 559.38,
+      "text": "as far away",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 559.38,
+      "end": 559.84,
+      "text": "as Constantinople",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 560.54,
+      "end": 561.96,
+      "text": "in present-day Turkey.",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 562.96,
+      "end": 564.38,
+      "text": "Continue straight ahead",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 564.38,
+      "end": 565.6,
+      "text": "about 100 yards,",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 566.0,
+      "end": 567.3,
+      "text": "passing what were once",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 567.3,
+      "end": 568.6,
+      "text": "shops and warehouses.",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 569.32,
+      "end": 570.16,
+      "text": "Keep an eye out",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 570.16,
+      "end": 571.38,
+      "text": "for an old well",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 571.38,
+      "end": 572.74,
+      "text": "in the middle of the road.",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 573.58,
+      "end": 574.52,
+      "text": "Enjoy a little music",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 574.52,
+      "end": 575.48,
+      "text": "as you do some",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 575.48,
+      "end": 576.98,
+      "text": "imaginary window shopping",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 576.98,
+      "end": 577.84,
+      "text": "on the way",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 577.84,
+      "end": 578.54,
+      "text": "to the well.",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 578.54,
+      "end": 579.92,
+      "text": "and keep an eye out",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 579.92,
+      "end": 579.92,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 579.92,
+      "end": 579.92,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 579.92,
+      "end": 580.42,
+      "text": "!",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 580.42,
+      "end": 580.98,
+      "text": "I'll see you soon",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 580.98,
+      "end": 580.98,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 580.98,
+      "end": 581.54,
+      "text": "of the road.",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 581.54,
+      "end": 581.54,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 581.54,
+      "end": 582.02,
+      "text": "as soon as you do some",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 582.02,
+      "end": 582.76,
+      "text": "of the road.",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 582.76,
+      "end": 608.8,
+      "text": "next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 608.8,
+      "end": 608.8,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 608.8,
+      "end": 637.8,
+      "text": "¶¶",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 638.8,
+      "end": 667.8,
+      "text": "¶¶",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 668.8,
+      "end": 674.26,
+      "text": "By now, you should be approaching the well in the middle of the road.",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 675.14,
+      "end": 677.3,
+      "text": "The little well is actually medieval,",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 677.68,
+      "end": 681.22,
+      "text": "a remnant from dark-aged squatters who found shelter in these ruins.",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 681.98,
+      "end": 683.68,
+      "text": "From here, look to the right.",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 684.34,
+      "end": 685.98,
+      "text": "Find our next stop.",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 686.38,
+      "end": 688.82,
+      "text": "It's a viewpoint on the right side of the street.",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 689.38,
+      "end": 692.76,
+      "text": "Yeah, it's a platform with railings above on the right.",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 692.76,
+      "end": 694.88,
+      "text": "Start heading there.",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 695.28,
+      "end": 697.48,
+      "text": "You'll find some stairs leading up to that viewpoint.",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 698.06,
+      "end": 702.02,
+      "text": "Climb on up where you'll have a magnificent view over our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 702.48,
+      "end": 703.8,
+      "text": "the Baths of Neptune.",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 703.8,
+      "end": 712.14,
+      "text": "¶¶",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 712.14,
+      "end": 724.66,
+      "text": "The Baths of Neptune",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 724.66,
+      "end": 728.24,
+      "text": "Ancient Romans loved their bathhouses,",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 728.48,
+      "end": 732.48,
+      "text": "public places where people could get clean, work out, and socialize.",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 733.78,
+      "end": 736.06,
+      "text": "Examine the fine mosaic on the bath's floor.",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 736.06,
+      "end": 740.08,
+      "text": "It shows Neptune, the god of the sea, riding four horses through the water.",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 740.84,
+      "end": 744.06,
+      "text": "Apart from the Cupid riding the dolphin, the sea looks frightening.",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 744.56,
+      "end": 745.52,
+      "text": "It's because it was.",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 746.22,
+      "end": 749.18,
+      "text": "The large square to the left of the mosaic would have been busy",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 749.18,
+      "end": 753.68,
+      "text": "with people wrestling, stretching, doing jumping jacks, and getting rubdowns.",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 753.68,
+      "end": 757.48,
+      "text": "The niches that ring the square housed small businesses.",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 758.58,
+      "end": 760.14,
+      "text": "Now, look in the distance.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 760.76,
+      "end": 764.1,
+      "text": "The row of umbrella pines marks the original channel of the river",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 764.1,
+      "end": 766.8,
+      "text": "before it changed course, abandoning the town.",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 767.94,
+      "end": 771.0,
+      "text": "Climb back down to the main drag and continue to the right.",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 771.54,
+      "end": 773.56,
+      "text": "Our next stop is the theater,",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 774.04,
+      "end": 776.2,
+      "text": "another 100 yards further down the road,",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 776.6,
+      "end": 778.14,
+      "text": "also on the right-hand side.",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 779.04,
+      "end": 782.42,
+      "text": "While you walk, get into the festive spirit with a little music.",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 783.68,
+      "end": 813.66,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 813.68,
+      "end": 839.72,
+      "text": "next next next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 839.72,
+      "end": 839.72,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 843.68,
+      "end": 862.78,
+      "text": "By now, you should be at the theater on the right side of the street.",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 867.1,
+      "end": 869.22,
+      "text": "Theater, or teatro.",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 870.68,
+      "end": 873.28,
+      "text": "Enter the theater through its main central gate.",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 873.68,
+      "end": 876.66,
+      "text": "As you enter under the arch, look up.",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 877.58,
+      "end": 883.28,
+      "text": "The scant remains of the stucco decor under the entry arch give a hint of the elegance of this place 2,000 years ago.",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 884.18,
+      "end": 886.16,
+      "text": "Now continue to the end of the tunnel.",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 886.94,
+      "end": 891.34,
+      "text": "Here, the men would bid their women farewell and take seats close to the action,",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 891.84,
+      "end": 896.72,
+      "text": "while the women went to sit in the higher seats, typical of the gender division of public Rome.",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 897.6,
+      "end": 898.3,
+      "text": "Farewell, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 898.8,
+      "end": 900.68,
+      "text": "See you later, Max.",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 900.68,
+      "end": 907.0,
+      "text": "Before you is a typically Roman complex mixing religion, business, and entertainment.",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 907.4,
+      "end": 911.22,
+      "text": "A grand theater facing a temple surrounded by a commercial square.",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 912.18,
+      "end": 914.74,
+      "text": "Up to 4,000 residents could gather in this theater.",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 915.32,
+      "end": 920.72,
+      "text": "Plays were rowdy daytime events, like going to a day game at the ballpark with lots of audience participation.",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 921.46,
+      "end": 923.28,
+      "text": "And heaven help a bad actor.",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 923.28,
+      "end": 928.84,
+      "text": "The three rows of marble steps near the orchestra were reserved for the chairs of big shots.",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 929.88,
+      "end": 933.5,
+      "text": "In its day, a wall rose behind the stage, enclosing the theater.",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 934.46,
+      "end": 939.46,
+      "text": "Even today, this place, one of the oldest brick theaters anywhere, is used for concerts.",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 939.46,
+      "end": 943.34,
+      "text": "You can climb to the top of the theater for a commanding view.",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 944.68,
+      "end": 948.94,
+      "text": "After exploring the theater, turn your attention to some of the nearby buildings.",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 949.64,
+      "end": 956.26,
+      "text": "Head for the area behind the stage, that is, farther away from the main street, where you'll find a big square.",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 957.1,
+      "end": 959.42,
+      "text": "Originally, this courtyard was lined with offices.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 960.64,
+      "end": 963.0,
+      "text": "Walk counterclockwise around the square.",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 963.58,
+      "end": 965.98,
+      "text": "The sidewalks are decorated with mosaics.",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 965.98,
+      "end": 968.66,
+      "text": "The most notable are on the right.",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 982.42,
+      "end": 984.5,
+      "text": "The Square of the Guilds",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 984.5,
+      "end": 990.84,
+      "text": "This grand square evolved from a simple place where businessmen would stroll and powwow together",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 990.84,
+      "end": 996.58,
+      "text": "to become a monumental square lined with more than 60 offices of shipowners and traders.",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 997.44,
+      "end": 1001.4,
+      "text": "This was the bustling center of Rome's import-export industry.",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 1002.02,
+      "end": 1007.0,
+      "text": "As you stroll up the right-hand side of the square, enjoy the fine sidewalks.",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 1007.38,
+      "end": 1012.12,
+      "text": "You'll see the word novic, which means ship, and refers to the shipping industry.",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 1012.84,
+      "end": 1019.1,
+      "text": "Along the sidewalk, 2nd-century A.D. mosaics advertised the services offered by the various shops.",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 1019.1,
+      "end": 1025.24,
+      "text": "Walking counterclockwise, circle the square to read the mosaics that advertised in Latin",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 1025.24,
+      "end": 1029.14,
+      "text": "and in pictograms for illiterate or non-Latin-reading sailors.",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 1029.98,
+      "end": 1032.4,
+      "text": "Rick, here's a symbol I can read. A lighthouse.",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 1033.14,
+      "end": 1035.88,
+      "text": "Yeah, that was the sign of the port of Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 1037.04,
+      "end": 1041.42,
+      "text": "Grain containers are reminders that grain was the major import of Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 1041.42,
+      "end": 1047.36,
+      "text": "The elephant, marking the office of a place in present-day Libya, symbolized the sale of ivory,",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 1047.7,
+      "end": 1053.18,
+      "text": "or perhaps of exotic animals, great for parties, private spectacles, and coliseum events.",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 1053.82,
+      "end": 1057.2,
+      "text": "The fine mosaic in the corner shows the innovative Roman ships.",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 1057.86,
+      "end": 1061.96,
+      "text": "When ship technology enabled boats to tack back and forth and sail into the wind,",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 1062.42,
+      "end": 1066.7,
+      "text": "commerce moved more readily, making the Mediterranean a thriving Roman free-trade zone.",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 1066.7,
+      "end": 1071.6,
+      "text": "So much was on sale here. I see wild animals.",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 1071.98,
+      "end": 1075.22,
+      "text": "Which were sold to the gladiator arenas for entertainment.",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 1075.98,
+      "end": 1079.34,
+      "text": "I also see some of those tall jugs with the two handles.",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 1080.0,
+      "end": 1083.08,
+      "text": "These amphora would be filled with oil or grain.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 1083.76,
+      "end": 1088.08,
+      "text": "In other shops facing the square, you could buy some rope or even a boat.",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 1088.76,
+      "end": 1092.3,
+      "text": "Just keep circling counterclockwise to the far left corner.",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 1092.3,
+      "end": 1097.18,
+      "text": "Statues of notable local guild members and business leaders decorated the courtyard.",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 1098.18,
+      "end": 1102.92,
+      "text": "The temple in the center was likely dedicated to Ceres, the goddess of harvest and abundance,",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 1103.26,
+      "end": 1106.4,
+      "text": "or, in Ostia's case, prosperity from good business.",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 1107.48,
+      "end": 1110.04,
+      "text": "Take some time to explore the rest of the square.",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 1110.76,
+      "end": 1113.42,
+      "text": "When you're ready to leave, head back toward the theater.",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 1114.36,
+      "end": 1118.68,
+      "text": "As you leave the square, find the small white altar over on the far right.",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 1118.68,
+      "end": 1125.34,
+      "text": "This would have been used to sacrifice animals such as the rams carved into the corners to ask for favor from the gods.",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 1126.2,
+      "end": 1133.1,
+      "text": "The entrails could be read to define the future and determine whether the gods were for or against a particular business venture.",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 1133.92,
+      "end": 1137.56,
+      "text": "This altar is a copy. The original is back in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 1137.56,
+      "end": 1142.98,
+      "text": "Our next stop is the Mill, a few minutes' walk from the theater.",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 1143.56,
+      "end": 1146.98,
+      "text": "To get there, return to the main street and turn right.",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 1147.58,
+      "end": 1157.02,
+      "text": "Continue down the Decumanus Maximus about two blocks until you reach the intersection where the Decumanus Maximus crosses via De Molini.",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 1157.02,
+      "end": 1161.44,
+      "text": "You know, Lisa, while we walk, that altar we just saw got me thinking.",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 1162.0,
+      "end": 1163.12,
+      "text": "No wonder it's a copy.",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 1163.74,
+      "end": 1168.62,
+      "text": "Think about the burden on Italy of protecting and preserving what's actually all of Europe's cultural heritage",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 1168.62,
+      "end": 1172.88,
+      "text": "against illegal digging, exportation, vandalism, weather, and pollution.",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 1173.56,
+      "end": 1177.76,
+      "text": "There's even a special branch of the Carabinieri dedicated to art theft.",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 1178.52,
+      "end": 1180.46,
+      "text": "Okay, so no souvenirs.",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 1180.46,
+      "end": 1186.74,
+      "text": "About two blocks down the Decumanus Maximus, you reach the intersection with Via de Molini.",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 1187.48,
+      "end": 1191.42,
+      "text": "It's marked by the Tempio Republicano on the corner to the right.",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 1192.54,
+      "end": 1197.7,
+      "text": "Via de Molini marks where the town's first wall once stood surrounding the oldest part of Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 1198.34,
+      "end": 1203.94,
+      "text": "Remember, Ostia got its start as a fort, a rectangular military camp called a castrum.",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 1203.94,
+      "end": 1211.88,
+      "text": "Before continuing straight into that oldest part of Ostia, turn right down Via de Molini.",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 1212.74,
+      "end": 1213.68,
+      "text": "Turn right.",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 1214.02,
+      "end": 1214.7,
+      "text": "Got it.",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 1214.78,
+      "end": 1214.94,
+      "text": "Okay.",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 1215.7,
+      "end": 1220.38,
+      "text": "Start walking about a block and a half to reach our next stop, the Mill.",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 1220.9,
+      "end": 1222.66,
+      "text": "It's on the left-hand side of the street.",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 1223.6,
+      "end": 1226.7,
+      "text": "But don't take the left onto Via Casa de Diana.",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 1227.02,
+      "end": 1230.56,
+      "text": "We'll pass that for now and return to that street next.",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 1230.56,
+      "end": 1236.26,
+      "text": "Yes, just keep going until you see a sign for Molino del Silvano on the left.",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 1236.8,
+      "end": 1237.46,
+      "text": "See you there.",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 1253.12,
+      "end": 1253.98,
+      "text": "The Mill",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 1253.98,
+      "end": 1261.52,
+      "text": "This mill building, which is also marked as a bakery or panificio, dates from 120 A.D.",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 1262.48,
+      "end": 1266.2,
+      "text": "The lava millstones in front of you were used to grind grain.",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 1267.48,
+      "end": 1268.54,
+      "text": "Study the workings.",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 1269.02,
+      "end": 1272.94,
+      "text": "A bowl-like lower structure carefully cupped a moving upper section.",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 1273.82,
+      "end": 1276.6,
+      "text": "Grain would be sprinkled in from a sack hanging from the ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 1276.6,
+      "end": 1283.92,
+      "text": "Mules or workers would power the grinding by walking in circles, pushing inserted wooden poles around and around.",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 1285.06,
+      "end": 1291.04,
+      "text": "Powdery flour with not much grit would eventually tumble out of the bottom of the mill, ready to be made into bread.",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 1292.2,
+      "end": 1297.94,
+      "text": "Now, backtrack half a block down Via de Molini in the direction of the main street.",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 1297.94,
+      "end": 1303.52,
+      "text": "At the big tree, take the first right onto Via Casa de Diana.",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 1314.28,
+      "end": 1316.0,
+      "text": "Via Casa de Diana",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 1316.0,
+      "end": 1321.52,
+      "text": "Stroll down the street, keeping an eye out for our first stop, a tavern.",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 1321.52,
+      "end": 1324.68,
+      "text": "It's about halfway down the block on the left.",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 1325.36,
+      "end": 1328.74,
+      "text": "This street gives us a look at how ordinary Romans would have lived.",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 1329.32,
+      "end": 1337.5,
+      "text": "We'll be seeing a typical apartment building and, just across the street from that, a tavern where they could eat, drink, and catch a little live music.",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 1338.2,
+      "end": 1341.62,
+      "text": "We'll start with the tavern called the Insula of the Thermopolium.",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 1342.14,
+      "end": 1344.82,
+      "text": "Again, it's halfway down the block on the left.",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 1344.82,
+      "end": 1354.16,
+      "text": "At the Insula of the Thermopolium, step past the grooved threshold, which once held a sliding wooden door, and belly up to the tavern's bar.",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1355.12,
+      "end": 1362.72,
+      "text": "You'll see display shelves with food and drinks for sale, a small sink, and a cute fresco advertising food, drink, and music.",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1363.58,
+      "end": 1364.62,
+      "text": "Too smoky and noisy?",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1365.16,
+      "end": 1368.42,
+      "text": "Just step out back and enjoy the quiet courtyard with the fountain.",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1369.22,
+      "end": 1369.58,
+      "text": "Nice.",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1370.1,
+      "end": 1374.6,
+      "text": "Hey, Rick, what kind of music did the Romans listen to in taverns like this?",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1375.14,
+      "end": 1378.26,
+      "text": "Well, you know who their favorite hard rock band was?",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1378.9,
+      "end": 1380.42,
+      "text": "I had to ask.",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1381.12,
+      "end": 1381.44,
+      "text": "Who?",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1382.36,
+      "end": 1383.32,
+      "text": "ACBC.",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1384.06,
+      "end": 1385.08,
+      "text": "Oh, brother.",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1385.7,
+      "end": 1386.94,
+      "text": "Let's move on.",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1387.2,
+      "end": 1388.38,
+      "text": "Exit the tavern.",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1388.94,
+      "end": 1390.12,
+      "text": "Uno, due, tres.",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1390.36,
+      "end": 1393.04,
+      "text": "I'm on the highway to Hades.",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1393.42,
+      "end": 1394.16,
+      "text": "Oh, boy.",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1394.66,
+      "end": 1399.0,
+      "text": "Head across the street to our next stop, the Insula of the Paintings.",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1399.38,
+      "end": 1401.8,
+      "text": "Find the staircase and start hiking up.",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1401.8,
+      "end": 1409.68,
+      "text": "Climb all the way to the open rooftop for a good view and a chance to imagine life here as an apartment dweller in ancient Rome.",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1410.94,
+      "end": 1415.04,
+      "text": "An Insula was a multi-storied tenement complex where the lower middle class lived.",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1416.02,
+      "end": 1419.64,
+      "text": "These were miserable, cramped apartment buildings up to ten floors high.",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1420.08,
+      "end": 1421.74,
+      "text": "The average was about five floors.",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1421.74,
+      "end": 1426.6,
+      "text": "People living on the higher floors climbed ladder-like stairs to get to their rooms.",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1427.28,
+      "end": 1428.16,
+      "text": "There was no plumbing.",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1428.7,
+      "end": 1429.58,
+      "text": "It was stinky.",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1430.48,
+      "end": 1435.26,
+      "text": "Windows were just open holes covered with shutters or curtains of cloth dipped in grease.",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1435.6,
+      "end": 1437.26,
+      "text": "They let in all the street noise.",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1438.44,
+      "end": 1441.22,
+      "text": "Buildings were made cheaply of wood with weak foundations.",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1441.76,
+      "end": 1443.76,
+      "text": "That's why so many burned or collapsed.",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1443.76,
+      "end": 1447.26,
+      "text": "The apartments had no heat and no kitchen.",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1447.84,
+      "end": 1449.82,
+      "text": "Food was cooked or purchased elsewhere.",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1450.7,
+      "end": 1452.54,
+      "text": "Garbage was just tossed out the windows.",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1453.54,
+      "end": 1458.44,
+      "text": "Chariot and cart traffic were allowed only at night, and there was lots of night noise.",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1459.42,
+      "end": 1463.74,
+      "text": "The wealthier classes, on the other hand, lived in sprawling and luxurious mansions.",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1464.6,
+      "end": 1470.08,
+      "text": "These were generally built on one floor, with a series of rooms facing a central open courtyard.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1470.08,
+      "end": 1472.88,
+      "text": "Decorative pools collected rainwater.",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1473.66,
+      "end": 1476.1,
+      "text": "Statues, mosaics, and frescoes were everywhere.",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1476.92,
+      "end": 1480.46,
+      "text": "Rome's wealthy were as comfortable as its poor were wretched.",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1481.74,
+      "end": 1484.62,
+      "text": "From this rooftop perch, find the museum.",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1485.0,
+      "end": 1485.94,
+      "text": "It's the modern building.",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1486.9,
+      "end": 1491.76,
+      "text": "Behind the museum, modern pleasure boats mark where today's Tiber spills into the Mediterranean.",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1492.78,
+      "end": 1495.9,
+      "text": "After Rome's fall, the Tiber River changed course.",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1495.9,
+      "end": 1501.96,
+      "text": "It continued to deposit silt at the river mouth, pushing the coastline further and further away.",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1502.9,
+      "end": 1507.38,
+      "text": "Today, the mouth, or Ostium, for which the town is named, is far away.",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1508.32,
+      "end": 1516.38,
+      "text": "Our next stop is the Forum, the center of town in ancient Ostia, located a half block away.",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1516.9,
+      "end": 1523.24,
+      "text": "To get there, you'll go back downstairs and continue down via Casa de Diana to the end of the street.",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1523.24,
+      "end": 1528.3,
+      "text": "When you run into the high brick temple called the Capitolium, you'll turn left,",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1528.68,
+      "end": 1532.14,
+      "text": "which leads to the grand open space called the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1533.1,
+      "end": 1537.48,
+      "text": "It'll take a while, so rewind to review Lisa's directions if you need to,",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1537.68,
+      "end": 1542.24,
+      "text": "then pause the audio guide and restart it when you reach the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1542.86,
+      "end": 1543.48,
+      "text": "See you there!",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1547.48,
+      "end": 1548.5,
+      "text": "The Forum",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1548.5,
+      "end": 1552.52,
+      "text": "This square marks the center of Ostia.",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1553.34,
+      "end": 1558.52,
+      "text": "After Rome conquered Ostia in about 400 B.C., it built a military camp, or Castrum.",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1558.98,
+      "end": 1562.42,
+      "text": "That was a rectangular fort with east, west, north, and south gates,",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1562.62,
+      "end": 1565.74,
+      "text": "and two main roads converging here on the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1566.86,
+      "end": 1571.02,
+      "text": "Throughout the Empire, Roman citizens found comfort in this standard city plan.",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1571.02,
+      "end": 1577.2,
+      "text": "While people found it no fun to be conquered, the Empire brought order and stability to their lives",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1577.2,
+      "end": 1582.82,
+      "text": "through laws and through the creation of grid-planned cities and grand squares such as this one.",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1583.98,
+      "end": 1588.04,
+      "text": "Over time, Ostia's main square became filled with monumental structures.",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1588.98,
+      "end": 1592.72,
+      "text": "Dominating this square was its grand temple from 120 A.D.",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1592.72,
+      "end": 1598.48,
+      "text": "The marble veneer was scavenged in the Middle Ages, leaving only the core brickwork we see today.",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1599.54,
+      "end": 1601.62,
+      "text": "Note the reinforcement arches in the brick.",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1602.8,
+      "end": 1606.92,
+      "text": "The temple, called the Capitolium, after the original atop Capitol Hill in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1607.24,
+      "end": 1611.12,
+      "text": "was dedicated to the pagan trinity of Jupiter, Juno, and Minerva.",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1612.0,
+      "end": 1617.58,
+      "text": "A Forum dominated by the Capitolium Temple was a standard feature of colonies throughout the Empire.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1617.58,
+      "end": 1624.0,
+      "text": "The purpose, to transport the Roman cult of Jupiter, Juno, and Minerva to the newly conquered population.",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1625.1,
+      "end": 1628.76,
+      "text": "On the opposite side of the square, distinguished by its sawed-off column,",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1629.18,
+      "end": 1635.14,
+      "text": "is a temple celebrating the power of the Empire itself, the Temple of Roma and Augustus.",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1636.12,
+      "end": 1638.24,
+      "text": "Its position is powerfully symbolic.",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1638.92,
+      "end": 1642.6,
+      "text": "The power of the Emperor, who himself was divine, stands equal,",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1642.88,
+      "end": 1645.38,
+      "text": "facing the power of the Capitolium's Big Three.",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1645.38,
+      "end": 1649.14,
+      "text": "The basilica also faces the Forum Square.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1649.92,
+      "end": 1652.74,
+      "text": "With your back to the Capitolium Temple, it's to your right,",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1652.98,
+      "end": 1656.72,
+      "text": "and consists today of little more than a footprint of the original building.",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1657.82,
+      "end": 1663.04,
+      "text": "Dating from about 100 A.D., this was where lawyers and businessmen formalized deals.",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1664.34,
+      "end": 1668.5,
+      "text": "Its central nave and two side aisles led to a high altar, where the judge sat.",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1669.46,
+      "end": 1670.36,
+      "text": "Let's move on.",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1670.36,
+      "end": 1678.5,
+      "text": "With your back to the Capitolium Temple, start walking across the Forum to the left of that Temple of Roma and Augustus.",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1679.16,
+      "end": 1682.96,
+      "text": "You're looking for a grand arch on the left side of the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1683.78,
+      "end": 1687.46,
+      "text": "By the way, we're nearing the end of our tour, which ends at the Ostia Museum.",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1688.18,
+      "end": 1692.52,
+      "text": "There, you'll find lots of tourist services, including a public toilet.",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1692.52,
+      "end": 1698.08,
+      "text": "But first, let's see something you don't see featured in most guidebooks on Rome.",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1698.7,
+      "end": 1700.42,
+      "text": "An ancient toilet.",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1701.24,
+      "end": 1703.66,
+      "text": "All right, a BCWC.",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1704.1,
+      "end": 1708.38,
+      "text": "To get there, find that grand arch on the left side of the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1708.88,
+      "end": 1711.18,
+      "text": "Pass through it onto an old street.",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1711.72,
+      "end": 1718.46,
+      "text": "Just a few steps in on the left, you'll find an almost inviting ancient 20-hole latrine.",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1719.32,
+      "end": 1721.84,
+      "text": "Study the remains of this public toilet.",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1722.52,
+      "end": 1727.88,
+      "text": "At the entrance, you can still see the pivot hole in the floor that once supported its revolving door.",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1728.54,
+      "end": 1731.54,
+      "text": "Now, check out those 20 toilet holes.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1732.18,
+      "end": 1737.02,
+      "text": "The cutout below each seat was to accommodate what they used instead of toilet paper.",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1737.58,
+      "end": 1740.74,
+      "text": "A washable, reusable sponge on a stick.",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1741.42,
+      "end": 1745.4,
+      "text": "Rushing water below each seat, brought in by an aqueduct, did the flushing.",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1746.18,
+      "end": 1748.54,
+      "text": "Not a lot of privacy here.",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1749.12,
+      "end": 1751.46,
+      "text": "Nope. Privacy was not a concern.",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1751.46,
+      "end": 1756.62,
+      "text": "In fact, even today, there's no word for privacy in the Italian language.",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1756.98,
+      "end": 1759.26,
+      "text": "They just use our word and roll the R.",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1759.78,
+      "end": 1760.38,
+      "text": "Privacy.",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1761.32,
+      "end": 1761.88,
+      "text": "Privacy.",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1762.34,
+      "end": 1762.56,
+      "text": "Bene.",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1762.56,
+      "end": 1764.36,
+      "text": "Let's move on.",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1764.36,
+      "end": 1770.7,
+      "text": "Our next stop, the Forum Baths, are that sprawling complex just opposite the toilets.",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1771.16,
+      "end": 1774.1,
+      "text": "But to get there, you'll need to backtrack a bit toward the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1774.88,
+      "end": 1775.38,
+      "text": "Got it.",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1775.74,
+      "end": 1777.4,
+      "text": "Backtracking to the big arch.",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1778.2,
+      "end": 1781.78,
+      "text": "Walk back under that arch and take a U-turn left.",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1782.26,
+      "end": 1788.72,
+      "text": "A few yards down, just before a tree, you'll find five stone steps that lead into the baths.",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1789.06,
+      "end": 1789.68,
+      "text": "Head on in.",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1789.68,
+      "end": 1796.0,
+      "text": "Of all the public baths in Ostia, including the Neptune baths we saw earlier, these here",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1796.0,
+      "end": 1798.16,
+      "text": "were Ostia's best and largest.",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1798.96,
+      "end": 1801.96,
+      "text": "Just wander around here looking at the various pools.",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1802.62,
+      "end": 1807.54,
+      "text": "Think of the sophisticated infrastructure of Ostia while Rick tells the story.",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1807.54,
+      "end": 1819.56,
+      "text": "The Forum Baths.",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1820.86,
+      "end": 1826.08,
+      "text": "As you wander around this huge complex, try to imagine it filled with naked people, steaming",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1826.08,
+      "end": 1826.88,
+      "text": "and busy.",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1827.94,
+      "end": 1831.78,
+      "text": "Government-subsidized bathhouses were a popular place in any Roman city.",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1831.78,
+      "end": 1837.42,
+      "text": "Like health clubs today, baths were a place to work out and relax, as well as an important",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1837.42,
+      "end": 1838.8,
+      "text": "social and business center.",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1839.94,
+      "end": 1841.36,
+      "text": "The floors and walls were heated.",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1841.96,
+      "end": 1844.46,
+      "text": "Roman engineers were experts at radiant heat.",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1845.14,
+      "end": 1849.56,
+      "text": "A huge furnace under the floor heated water and air that was then sent through pipes under",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1849.56,
+      "end": 1850.9,
+      "text": "the floors and in the walls.",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1851.78,
+      "end": 1854.92,
+      "text": "In fact, you can still see some of the hollow bricks in the walls.",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1854.92,
+      "end": 1857.68,
+      "text": "Notice the fine marble steps.",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1858.04,
+      "end": 1858.8,
+      "text": "Great for lounging.",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1859.1,
+      "end": 1860.08,
+      "text": "They led into the pools.",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1861.16,
+      "end": 1866.66,
+      "text": "People used olive oil rather than soap to wash, so the water needed to be periodically skimmed",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1866.66,
+      "end": 1867.34,
+      "text": "by servants.",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1868.4,
+      "end": 1873.44,
+      "text": "Like a high-end spa, there was a laconicum, that's a sweating room, and two tepidaria,",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1873.74,
+      "end": 1875.7,
+      "text": "where Romans were rubbed down by masseuses.",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1875.7,
+      "end": 1879.04,
+      "text": "And there was a steamy calderium with three pools.",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1880.4,
+      "end": 1882.9,
+      "text": "Our final stop is the Ostia Museum.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1883.46,
+      "end": 1885.34,
+      "text": "To get there, return to the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1885.98,
+      "end": 1888.12,
+      "text": "Once at the Forum, look for the museum.",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1888.7,
+      "end": 1894.32,
+      "text": "It's the modern pink building in the distance, located behind the Capitolium.",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1895.18,
+      "end": 1901.12,
+      "text": "At the museum, you'll also find a cafeteria, a shop next door, and toilets.",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1901.98,
+      "end": 1905.1,
+      "text": "When you're done, don't forget to wash your sponge on a stick.",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1905.1,
+      "end": 1905.78,
+      "text": "Rick!",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1906.62,
+      "end": 1911.44,
+      "text": "For now, pause the audio guide and restart it when you reach the museum.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1911.9,
+      "end": 1912.76,
+      "text": "Ring it out.",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1916.78,
+      "end": 1918.48,
+      "text": "The Ostia Museum",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1918.48,
+      "end": 1924.12,
+      "text": "This small museum offers a delightful look at some of Ostia's finest statuary.",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1925.02,
+      "end": 1928.08,
+      "text": "As you browse, don't worry too much about exactly what's what.",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1928.5,
+      "end": 1931.06,
+      "text": "Just wander and imagine these fine statues.",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1931.46,
+      "end": 1934.7,
+      "text": "Tangled wrestlers, kissing cupids, playful gods,",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1934.7,
+      "end": 1938.48,
+      "text": "adorning the courtyards of wealthy Ostia families.",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1939.26,
+      "end": 1943.08,
+      "text": "Most of the statues are 2nd and 3rd century A.D. Roman pieces,",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1943.44,
+      "end": 1946.06,
+      "text": "inspired by earlier and famous Greek originals.",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1947.02,
+      "end": 1949.36,
+      "text": "The portrait busts are of real people,",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1949.6,
+      "end": 1952.46,
+      "text": "the kind you'd sit next to in the baths or on the toilets.",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1953.42,
+      "end": 1956.04,
+      "text": "Realistic busts were a forte of Roman sculptors.",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1956.04,
+      "end": 1962.06,
+      "text": "Roman religion honored the man of the house, and his father, and his grandfather.",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1962.6,
+      "end": 1966.94,
+      "text": "A statue of daddy and grandpa was common in the corner of any proper house.",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1968.04,
+      "end": 1970.66,
+      "text": "Also, with the emperor considered a god,",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1971.04,
+      "end": 1975.32,
+      "text": "you'd find his bust in classrooms, at the post office, and so on.",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1975.32,
+      "end": 1981.26,
+      "text": "The sarcophagi, the marble coffins, generally feature mythological scenes.",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1982.78,
+      "end": 1986.66,
+      "text": "Perhaps the most interesting room is to the left as you enter, just before the steps.",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1987.48,
+      "end": 1990.72,
+      "text": "It features statues from religions of foreign lands.",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1991.68,
+      "end": 1994.16,
+      "text": "Being a port town, Ostia-accommodated people",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1994.16,
+      "end": 1997.16,
+      "text": "end their religious needs from all over the known world.",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1997.16,
+      "end": 2002.78,
+      "text": "For example, the large statue of a man sacrificing a bull is a Mithraic altarpiece.",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 2004.04,
+      "end": 2008.5,
+      "text": "While this museum is the endpoint of our tour, Ostia has more to offer.",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 2009.24,
+      "end": 2011.56,
+      "text": "As you make your way back to the entry gate,",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 2011.86,
+      "end": 2015.94,
+      "text": "you can go on an archaeological scavenger hunt through Ostia's back streets.",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 2016.82,
+      "end": 2019.58,
+      "text": "Find the hidden mosaics, fading frescoes,",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 2019.7,
+      "end": 2023.18,
+      "text": "and fast-food joints of these ancient and fascinating people.",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 2023.86,
+      "end": 2026.5,
+      "text": "Or just take a break in the museum cafeteria,",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 2026.5,
+      "end": 2028.44,
+      "text": "reflect on the passage of time,",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 2028.76,
+      "end": 2031.38,
+      "text": "and stick something tasty in your ostium.",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 2034.1,
+      "end": 2036.68,
+      "text": "We hope you've enjoyed this slice of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 2037.0,
+      "end": 2039.84,
+      "text": "Thanks to Gene Openshaw, the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 2040.34,
+      "end": 2041.74,
+      "text": "If you're planning more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 2041.98,
+      "end": 2044.54,
+      "text": "we have lots of audio tours available for Rome,",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 2044.88,
+      "end": 2046.92,
+      "text": "including a walk through the heart of Rome,",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 2047.34,
+      "end": 2049.14,
+      "text": "the Colosseum, the Roman Forum,",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 2049.44,
+      "end": 2051.16,
+      "text": "the Pantheon, St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 2051.34,
+      "end": 2053.32,
+      "text": "the Vatican Museums and Sistine Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 2053.68,
+      "end": 2055.6,
+      "text": "as well as walks through Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 2055.6,
+      "end": 2056.74,
+      "text": "the Jewish Ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 2056.96,
+      "end": 2059.6,
+      "text": "and the remains of Ostia and Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 2060.36,
+      "end": 2061.52,
+      "text": "In one day?",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 2061.76,
+      "end": 2062.24,
+      "text": "No.",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 2063.2,
+      "end": 2066.56,
+      "text": "Remember, this tour was excerpted from the Rick Steves' Rome Guidebook",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 2066.56,
+      "end": 2068.72,
+      "text": "by Rick Steves and Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 2069.08,
+      "end": 2072.28,
+      "text": "For more details on eating, sleeping, and sightseeing in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 2072.62,
+      "end": 2074.76,
+      "text": "refer to the latest edition of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 2074.76,
+      "end": 2077.76,
+      "text": "For more free audio tours and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 2078.18,
+      "end": 2082.34,
+      "text": "and for information about our TV shows, bus tours, and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 2082.74,
+      "end": 2085.54,
+      "text": "visit our website at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 2086.42,
+      "end": 2089.58,
+      "text": "This tour was produced by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 2090.16,
+      "end": 2090.56,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 2091.12,
+      "end": 2091.44,
+      "text": "Ciao.",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 2091.44,
+      "end": 2117.48,
+      "text": "next next next next next next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 2117.48,
+      "end": 2117.48,
+      "text": "",
+      "chapter": null
+    }
+  ]
+}

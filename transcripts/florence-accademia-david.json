@@ -1,0 +1,7127 @@
+{
+  "source": "florence-accademia-david [florence-accademia-david].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "florence-accademia-david",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/florence-accademia-david.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.5,
+      "end": 3.68,
+      "text": "The Academia, Michelangelo's David.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 5.34,
+      "end": 8.72,
+      "text": "Michelangelo's David is the symbol of the Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 9.16,
+      "end": 11.24,
+      "text": "when Europe stepped out of medieval darkness",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 11.24,
+      "end": 14.24,
+      "text": "and into the light of the modern world.",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 16.02,
+      "end": 17.52,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 18.02,
+      "end": 19.5,
+      "text": "Thanks for joining me on a visit",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 19.5,
+      "end": 21.4,
+      "text": "to Florence's Academia Museum,",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 21.84,
+      "end": 22.6,
+      "text": "home of David,",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 23.02,
+      "end": 25.12,
+      "text": "a number of unfinished Michelangelo statues,",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 25.48,
+      "end": 27.76,
+      "text": "and a handful of other interesting sites.",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 28.72,
+      "end": 31.78,
+      "text": "Remember that the Academia often has long lines to get in,",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 32.2,
+      "end": 33.76,
+      "text": "so consider consulting a guidebook",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 33.76,
+      "end": 35.72,
+      "text": "about getting a reservation in advance.",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 36.72,
+      "end": 38.32,
+      "text": "You'll want to allow about half an hour",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 38.32,
+      "end": 40.46,
+      "text": "to do justice to this audio-guided tour,",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 40.88,
+      "end": 43.1,
+      "text": "as we see Michelangelo's most famous work,",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 43.34,
+      "end": 44.88,
+      "text": "as well as the so-called prisoners",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 44.88,
+      "end": 47.16,
+      "text": "that give insight into the sculpting process",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 47.16,
+      "end": 48.8,
+      "text": "of this complex genius.",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 53.02,
+      "end": 54.54,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 54.84,
+      "end": 57.44,
+      "text": "I've invited a good friend and virtual travel buddy",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 57.44,
+      "end": 58.96,
+      "text": "Buongiorno, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 59.54,
+      "end": 60.42,
+      "text": "Ciao, Ricardo.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 61.12,
+      "end": 62.88,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 62.88,
+      "end": 65.0,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 65.52,
+      "end": 69.58,
+      "text": "And my first tip is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 70.06,
+      "end": 72.96,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 73.4,
+      "end": 75.46,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 75.46,
+      "end": 76.52,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 77.06,
+      "end": 79.24,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 79.5,
+      "end": 81.02,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 81.52,
+      "end": 84.62,
+      "text": "There's also tips on how to use this audio tour,",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 84.62,
+      "end": 86.26,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 86.78,
+      "end": 87.08,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 87.32,
+      "end": 89.22,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 89.22,
+      "end": 92.16,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 92.7,
+      "end": 93.18,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 93.38,
+      "end": 94.0,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 94.54,
+      "end": 95.32,
+      "text": "And now,",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 95.86,
+      "end": 97.04,
+      "text": "let's go see David!",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 97.04,
+      "end": 100.44,
+      "text": "The tour begins with David.",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 103.14,
+      "end": 106.2,
+      "text": "Enter the museum and pick up your ticket or reservation.",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 107.3,
+      "end": 110.48,
+      "text": "Show your ticket, turn left, and look right",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 110.48,
+      "end": 113.54,
+      "text": "down the long hall with David at the far end,",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 114.0,
+      "end": 115.38,
+      "text": "under a halo-like dome.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 115.38,
+      "end": 117.5,
+      "text": "Yes, you're really here.",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 118.3,
+      "end": 120.0,
+      "text": "With David presiding at the altar,",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 120.36,
+      "end": 121.88,
+      "text": "the prisoners lining the nave,",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 122.18,
+      "end": 124.6,
+      "text": "and hordes of pilgrims crowding in to look.",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 125.34,
+      "end": 128.68,
+      "text": "You've arrived at Florence's Cathedral of Humanism.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 134.68,
+      "end": 136.14,
+      "text": "Start with the ultimate,",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 136.76,
+      "end": 137.8,
+      "text": "Michelangelo's David,",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 138.38,
+      "end": 140.32,
+      "text": "14 feet high, gleaming white,",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 140.42,
+      "end": 142.64,
+      "text": "and exalted by the dome over his head.",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 142.64,
+      "end": 145.26,
+      "text": "David rarely disappoints,",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 145.6,
+      "end": 147.7,
+      "text": "even for those with high expectations.",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 148.42,
+      "end": 148.76,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 149.38,
+      "end": 151.86,
+      "text": "David by Michelangelo Bonarotti",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 151.86,
+      "end": 153.8,
+      "text": "from 1504.",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 154.64,
+      "end": 157.48,
+      "text": "When you look into the eyes of Michelangelo's David,",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 157.74,
+      "end": 160.34,
+      "text": "you're looking into the eyes of Renaissance man.",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 161.32,
+      "end": 164.54,
+      "text": "This 14-foot-tall symbol of divine victory over evil",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 164.54,
+      "end": 166.14,
+      "text": "represents a new century",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 166.14,
+      "end": 168.28,
+      "text": "and a whole new Renaissance outlook.",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 168.98,
+      "end": 171.94,
+      "text": "This is the age of Columbus and Classicism,",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 171.94,
+      "end": 174.0,
+      "text": "Galileo and Gutenberg,",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 174.58,
+      "end": 175.98,
+      "text": "Luther and Leonardo,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 176.54,
+      "end": 178.6,
+      "text": "of Florence and the Renaissance.",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 180.1,
+      "end": 181.42,
+      "text": "In 1501,",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 181.58,
+      "end": 182.92,
+      "text": "Michelangelo Bonarotti,",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 183.2,
+      "end": 184.8,
+      "text": "a 26-year-old Florentine,",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 184.86,
+      "end": 186.96,
+      "text": "was commissioned to carve a large-scale work",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 186.96,
+      "end": 187.58,
+      "text": "for the Duomo,",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 187.94,
+      "end": 188.82,
+      "text": "Florence's cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 189.7,
+      "end": 190.9,
+      "text": "He was given a block of marble",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 190.9,
+      "end": 192.34,
+      "text": "that other sculptors had rejected",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 192.34,
+      "end": 194.2,
+      "text": "as too tall, shallow, and flawed",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 194.2,
+      "end": 195.18,
+      "text": "to be of any value.",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 195.78,
+      "end": 198.08,
+      "text": "But Michelangelo picked up his hammer and chisel,",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 198.5,
+      "end": 200.38,
+      "text": "knocked a knot off what became David's heart,",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 200.38,
+      "end": 201.8,
+      "text": "and started to work.",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 202.96,
+      "end": 204.48,
+      "text": "Approach closer to the statue.",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 205.08,
+      "end": 207.36,
+      "text": "You'll find that no matter what angle",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 207.36,
+      "end": 208.6,
+      "text": "you view David from,",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 208.9,
+      "end": 209.82,
+      "text": "he's impressive.",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 210.76,
+      "end": 213.2,
+      "text": "The figure of David comes from a Bible story.",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 213.92,
+      "end": 215.76,
+      "text": "The Israelites, God's chosen people,",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 216.1,
+      "end": 218.14,
+      "text": "are surrounded by barbarian warriors",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 218.14,
+      "end": 220.64,
+      "text": "led by a brutish giant named Goliath.",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 221.3,
+      "end": 223.16,
+      "text": "The giant challenges the Israelites",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 223.16,
+      "end": 224.9,
+      "text": "to send someone out to fight him.",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 224.9,
+      "end": 226.54,
+      "text": "Everyone's afraid",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 226.54,
+      "end": 228.98,
+      "text": "except for one young shepherd boy, David.",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 229.88,
+      "end": 231.08,
+      "text": "Armed only with a sling,",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 231.14,
+      "end": 232.42,
+      "text": "which he's thrown over his shoulder,",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 232.92,
+      "end": 235.2,
+      "text": "David cradles a stone in the pouch of the sling",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 235.2,
+      "end": 237.04,
+      "text": "and faces Goliath.",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 238.12,
+      "end": 239.12,
+      "text": "In this carving,",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 239.26,
+      "end": 240.54,
+      "text": "Michelangelo captures David",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 240.54,
+      "end": 241.98,
+      "text": "as he's sizing up his enemy.",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 242.68,
+      "end": 244.34,
+      "text": "He stands relaxed but alert,",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 245.42,
+      "end": 246.36,
+      "text": "leaning on one leg",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 246.36,
+      "end": 247.56,
+      "text": "in a classical pose",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 247.56,
+      "end": 248.9,
+      "text": "known as contrapposto.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 249.68,
+      "end": 251.28,
+      "text": "In his powerful right hand,",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 251.36,
+      "end": 252.46,
+      "text": "he fondles the stone,",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 252.6,
+      "end": 253.96,
+      "text": "ready to fling it at the giant.",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 253.96,
+      "end": 256.08,
+      "text": "His gaze is steady,",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 256.58,
+      "end": 258.46,
+      "text": "searching with intense concentration,",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 258.98,
+      "end": 261.02,
+      "text": "but also with extreme confidence.",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 262.08,
+      "end": 264.06,
+      "text": "Michelangelo has caught the precise moment",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 264.06,
+      "end": 265.6,
+      "text": "when David is saying to himself,",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 265.92,
+      "end": 267.32,
+      "text": "I can take this guy.",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 268.76,
+      "end": 270.24,
+      "text": "Note that while some scholars",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 270.24,
+      "end": 271.66,
+      "text": "think David's pose indicates",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 271.66,
+      "end": 273.38,
+      "text": "he's already slain the giant,",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 273.74,
+      "end": 275.3,
+      "text": "others believe, as I do,",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 275.6,
+      "end": 277.6,
+      "text": "that Michelangelo has portrayed David",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 277.6,
+      "end": 279.26,
+      "text": "preparing to fight the giant.",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 279.76,
+      "end": 280.54,
+      "text": "That's why,",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 280.78,
+      "end": 282.14,
+      "text": "unlike depictions of David",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 282.14,
+      "end": 283.08,
+      "text": "after the kill,",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 283.08,
+      "end": 284.72,
+      "text": "this one doesn't show",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 284.72,
+      "end": 286.32,
+      "text": "the giant's severed head.",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 287.7,
+      "end": 288.84,
+      "text": "David is a symbol",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 288.84,
+      "end": 290.24,
+      "text": "of Renaissance optimism.",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 291.16,
+      "end": 292.0,
+      "text": "He's no brute.",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 292.4,
+      "end": 293.36,
+      "text": "He's a civilized,",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 293.52,
+      "end": 294.26,
+      "text": "thinking individual",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 294.26,
+      "end": 295.44,
+      "text": "who can grapple with",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 295.44,
+      "end": 296.86,
+      "text": "and overcome problems.",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 297.6,
+      "end": 298.46,
+      "text": "He needs no armor,",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 298.82,
+      "end": 300.22,
+      "text": "only his God-given body",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 300.22,
+      "end": 300.9,
+      "text": "and wits.",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 301.98,
+      "end": 303.04,
+      "text": "Look at his right hand",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 303.04,
+      "end": 304.4,
+      "text": "with the raised veins",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 304.4,
+      "end": 305.98,
+      "text": "and strong, relaxed fingers.",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 305.98,
+      "end": 307.7,
+      "text": "Many complained",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 307.7,
+      "end": 308.74,
+      "text": "that it was too big",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 308.74,
+      "end": 309.78,
+      "text": "and overdeveloped.",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 310.5,
+      "end": 311.52,
+      "text": "But this represents",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 311.52,
+      "end": 312.48,
+      "text": "the hand of a man",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 312.48,
+      "end": 314.18,
+      "text": "powered by the strength of God.",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 314.94,
+      "end": 315.76,
+      "text": "No mere boy",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 315.76,
+      "end": 316.7,
+      "text": "could slay the giant,",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 317.16,
+      "end": 317.84,
+      "text": "but David,",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 318.2,
+      "end": 319.06,
+      "text": "powered by God,",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 319.26,
+      "end": 320.78,
+      "text": "could and did.",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 321.94,
+      "end": 323.76,
+      "text": "Look closely at David's head,",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 324.16,
+      "end": 324.98,
+      "text": "then compare it",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 324.98,
+      "end": 326.18,
+      "text": "with the size of his body.",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 326.9,
+      "end": 327.58,
+      "text": "The proportions",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 327.58,
+      "end": 329.18,
+      "text": "are just a bit off.",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 329.82,
+      "end": 330.14,
+      "text": "You see,",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 330.34,
+      "end": 330.82,
+      "text": "originally,",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 331.12,
+      "end": 332.24,
+      "text": "the statue was commissioned",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 332.24,
+      "end": 333.66,
+      "text": "to stand on the roof",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 333.66,
+      "end": 334.26,
+      "text": "of the Duomo.",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 334.96,
+      "end": 336.2,
+      "text": "But during the three years",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 336.2,
+      "end": 337.06,
+      "text": "it took to sculpt,",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 337.4,
+      "end": 338.54,
+      "text": "they decided instead",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 338.54,
+      "end": 339.44,
+      "text": "to place it",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 339.44,
+      "end": 340.44,
+      "text": "guarding the entrance",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 340.44,
+      "end": 341.42,
+      "text": "of the town hall,",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 341.68,
+      "end": 342.8,
+      "text": "or Palazzo Vecchio.",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 343.4,
+      "end": 344.54,
+      "text": "If David's head",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 344.54,
+      "end": 345.6,
+      "text": "seems a bit big",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 345.6,
+      "end": 346.32,
+      "text": "for his body,",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 346.78,
+      "end": 348.06,
+      "text": "it's because Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 348.06,
+      "end": 348.92,
+      "text": "had designed it",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 348.92,
+      "end": 349.44,
+      "text": "to appear",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 349.44,
+      "end": 350.56,
+      "text": "in the right proportion",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 350.56,
+      "end": 351.88,
+      "text": "when seen from street level",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 351.88,
+      "end": 352.9,
+      "text": "far below",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 352.9,
+      "end": 353.86,
+      "text": "the church rooftop.",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 355.04,
+      "end": 356.5,
+      "text": "When David was finished,",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 356.62,
+      "end": 357.22,
+      "text": "the Colossus",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 357.22,
+      "end": 358.5,
+      "text": "was placed standing up",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 358.5,
+      "end": 358.92,
+      "text": "in a cart",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 358.92,
+      "end": 360.54,
+      "text": "and dragged across rollers",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 360.54,
+      "end": 362.04,
+      "text": "from Michelangelo's workshop",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 362.04,
+      "end": 362.82,
+      "text": "through the streets",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 362.82,
+      "end": 364.08,
+      "text": "to the Palazzo Vecchio.",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 365.36,
+      "end": 366.34,
+      "text": "There David stood,",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 366.64,
+      "end": 367.6,
+      "text": "naked and outdoors,",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 367.8,
+      "end": 369.38,
+      "text": "for 350 years.",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 370.2,
+      "end": 371.0,
+      "text": "In the right light,",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 371.32,
+      "end": 372.08,
+      "text": "you can see signs",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 372.08,
+      "end": 372.64,
+      "text": "of weathering",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 372.64,
+      "end": 373.26,
+      "text": "on his shoulders.",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 374.62,
+      "end": 375.6,
+      "text": "Also note the crack",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 375.6,
+      "end": 376.62,
+      "text": "in David's left arm",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 376.62,
+      "end": 377.56,
+      "text": "where it was broken off",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 377.56,
+      "end": 379.24,
+      "text": "during a 1527 riot.",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 380.42,
+      "end": 381.56,
+      "text": "In 1873,",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 381.88,
+      "end": 383.0,
+      "text": "to conserve the masterpiece,",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 383.48,
+      "end": 384.4,
+      "text": "the statue was finally",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 384.4,
+      "end": 385.52,
+      "text": "replaced with a copy",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 385.52,
+      "end": 386.62,
+      "text": "and moved here.",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 387.94,
+      "end": 388.86,
+      "text": "David now stands",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 388.86,
+      "end": 389.74,
+      "text": "under a wonderful",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 389.74,
+      "end": 390.98,
+      "text": "Renaissance-style dome",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 390.98,
+      "end": 392.58,
+      "text": "designed just for him.",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 392.82,
+      "end": 394.62,
+      "text": "David is interesting",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 394.62,
+      "end": 395.92,
+      "text": "from every angle.",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 396.6,
+      "end": 397.56,
+      "text": "Start from the front.",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 398.32,
+      "end": 398.94,
+      "text": "From this view,",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 399.28,
+      "end": 399.9,
+      "text": "he's a picture",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 399.9,
+      "end": 401.42,
+      "text": "of relaxed confidence.",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 402.64,
+      "end": 403.24,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 403.56,
+      "end": 405.3,
+      "text": "walk over to the right.",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 406.32,
+      "end": 408.26,
+      "text": "Take about 20 steps or so.",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 409.3,
+      "end": 410.26,
+      "text": "Then look back",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 410.26,
+      "end": 410.96,
+      "text": "so you're looking",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 410.96,
+      "end": 412.34,
+      "text": "straight into his face.",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 413.66,
+      "end": 414.62,
+      "text": "Gazing into his eyes",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 414.62,
+      "end": 415.14,
+      "text": "from here,",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 415.52,
+      "end": 417.4,
+      "text": "he seems a bit less sure",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 417.4,
+      "end": 419.1,
+      "text": "as he furrows his brow",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 419.1,
+      "end": 420.3,
+      "text": "and contemplates",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 420.3,
+      "end": 421.38,
+      "text": "the terrible giant.",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 422.44,
+      "end": 422.72,
+      "text": "Rick,",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 422.88,
+      "end": 423.82,
+      "text": "here's something else",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 423.82,
+      "end": 424.5,
+      "text": "that's interesting.",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 425.22,
+      "end": 425.78,
+      "text": "Check out",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 425.78,
+      "end": 427.36,
+      "text": "David's left foot.",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 428.08,
+      "end": 429.46,
+      "text": "So that's his left foot",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 429.46,
+      "end": 430.66,
+      "text": "on the right-hand side?",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 431.12,
+      "end": 431.46,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 431.98,
+      "end": 432.74,
+      "text": "Get really close",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 432.74,
+      "end": 433.32,
+      "text": "to the barrier",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 433.32,
+      "end": 435.4,
+      "text": "and look at his toes.",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 435.98,
+      "end": 437.22,
+      "text": "His second toe",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 437.22,
+      "end": 438.36,
+      "text": "was damaged",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 438.36,
+      "end": 439.4,
+      "text": "back in 1991",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 439.4,
+      "end": 440.58,
+      "text": "when the statue",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 440.58,
+      "end": 441.26,
+      "text": "was attacked",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 441.26,
+      "end": 442.6,
+      "text": "by a deranged visitor.",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 443.32,
+      "end": 443.68,
+      "text": "Hmm.",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 444.2,
+      "end": 445.1,
+      "text": "Great art can do",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 445.1,
+      "end": 446.24,
+      "text": "strange things to people.",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 446.24,
+      "end": 447.64,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 447.78,
+      "end": 448.96,
+      "text": "let's circle around back",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 448.96,
+      "end": 450.04,
+      "text": "behind the statue.",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 450.76,
+      "end": 452.8,
+      "text": "As you squeeze behind it,",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 453.0,
+      "end": 453.64,
+      "text": "look up.",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 454.64,
+      "end": 454.98,
+      "text": "Here,",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 455.18,
+      "end": 456.34,
+      "text": "from this vantage point,",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 456.5,
+      "end": 457.76,
+      "text": "you can really appreciate",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 457.76,
+      "end": 459.68,
+      "text": "the statue's sheer size.",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 460.74,
+      "end": 462.12,
+      "text": "Running down David's back,",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 462.44,
+      "end": 464.0,
+      "text": "you can see his sling",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 464.0,
+      "end": 464.96,
+      "text": "slung down.",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 465.88,
+      "end": 466.8,
+      "text": "His what?",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 467.06,
+      "end": 468.02,
+      "text": "His sling.",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 468.16,
+      "end": 469.16,
+      "text": "His sling, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 469.3,
+      "end": 470.64,
+      "text": "It's slung down his back.",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 471.24,
+      "end": 472.6,
+      "text": "Admire the perfect anatomy",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 472.6,
+      "end": 474.08,
+      "text": "of his tensed back muscles",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 474.08,
+      "end": 475.16,
+      "text": "and tight buns.",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 475.16,
+      "end": 477.18,
+      "text": "If I must.",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 478.1,
+      "end": 478.96,
+      "text": "But I'm not too fond",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 478.96,
+      "end": 479.52,
+      "text": "of his haircut.",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 479.66,
+      "end": 481.0,
+      "text": "Kind of a Renaissance mullet.",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 481.86,
+      "end": 482.18,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 482.68,
+      "end": 483.54,
+      "text": "complete your circuit",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 483.54,
+      "end": 485.26,
+      "text": "and then back up",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 485.26,
+      "end": 485.88,
+      "text": "far enough",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 485.88,
+      "end": 486.82,
+      "text": "so you can take in",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 486.82,
+      "end": 487.72,
+      "text": "the whole statue",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 487.72,
+      "end": 488.68,
+      "text": "one last time.",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 489.96,
+      "end": 491.56,
+      "text": "In Michelangelo's day,",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 491.94,
+      "end": 492.98,
+      "text": "Renaissance Florentines",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 492.98,
+      "end": 494.34,
+      "text": "could identify with David.",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 495.06,
+      "end": 495.52,
+      "text": "Like him,",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 495.6,
+      "end": 496.62,
+      "text": "they considered themselves",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 496.62,
+      "end": 497.88,
+      "text": "God-blessed underdogs",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 497.88,
+      "end": 498.56,
+      "text": "fighting their",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 498.56,
+      "end": 499.48,
+      "text": "city-state rivals.",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 500.44,
+      "end": 501.68,
+      "text": "In a deeper sense,",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 502.08,
+      "end": 502.96,
+      "text": "they were civilized",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 502.96,
+      "end": 504.0,
+      "text": "Renaissance people",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 504.0,
+      "end": 505.44,
+      "text": "slaying the ugly giant",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 505.44,
+      "end": 506.86,
+      "text": "of medieval superstition,",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 507.16,
+      "end": 507.7,
+      "text": "pessimism,",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 507.92,
+      "end": 508.78,
+      "text": "and oppression.",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 510.04,
+      "end": 510.64,
+      "text": "Today,",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 510.84,
+      "end": 511.74,
+      "text": "David stands as",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 511.74,
+      "end": 512.76,
+      "text": "the ultimate symbol",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 512.76,
+      "end": 513.68,
+      "text": "of the Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 514.38,
+      "end": 515.12,
+      "text": "of optimism,",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 515.74,
+      "end": 516.32,
+      "text": "humanism,",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 516.64,
+      "end": 518.08,
+      "text": "and of all that's good",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 518.08,
+      "end": 519.42,
+      "text": "in the human race.",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 520.52,
+      "end": 521.94,
+      "text": "David is certainly",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 521.94,
+      "end": 522.54,
+      "text": "the highlight",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 522.54,
+      "end": 523.22,
+      "text": "of the museum,",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 523.5,
+      "end": 524.0,
+      "text": "and it's worth",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 524.0,
+      "end": 524.8,
+      "text": "taking the time",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 524.8,
+      "end": 525.7,
+      "text": "to fully appreciate.",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 526.26,
+      "end": 526.94,
+      "text": "But for now,",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 527.12,
+      "end": 528.5,
+      "text": "our tour is moving on.",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 528.88,
+      "end": 529.9,
+      "text": "So turn your back",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 529.9,
+      "end": 530.42,
+      "text": "to David.",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 530.88,
+      "end": 532.22,
+      "text": "Start heading back down",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 532.22,
+      "end": 533.84,
+      "text": "the nave toward the entrance.",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 534.48,
+      "end": 536.18,
+      "text": "You'll pass by other statues",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 536.18,
+      "end": 537.08,
+      "text": "by Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 537.08,
+      "end": 538.34,
+      "text": "that line the hall.",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 539.38,
+      "end": 540.46,
+      "text": "We'll turn to these",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 540.46,
+      "end": 540.92,
+      "text": "in a minute,",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 541.26,
+      "end": 541.76,
+      "text": "but first,",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 542.18,
+      "end": 543.46,
+      "text": "let's get a fuller introduction",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 543.46,
+      "end": 544.98,
+      "text": "to the artist himself,",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 545.56,
+      "end": 547.22,
+      "text": "Michelangelo Bonarotti,",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 547.78,
+      "end": 549.02,
+      "text": "sculptor, painter,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 549.52,
+      "end": 549.86,
+      "text": "architect,",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 550.38,
+      "end": 551.18,
+      "text": "and poet.",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 552.26,
+      "end": 554.52,
+      "text": "Find the small bronze statue",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 554.52,
+      "end": 554.98,
+      "text": "of Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 555.52,
+      "end": 557.12,
+      "text": "at the far end of the hall,",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 557.44,
+      "end": 558.3,
+      "text": "next to the doorway.",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 558.98,
+      "end": 560.26,
+      "text": "It shows the head and torso",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 560.26,
+      "end": 562.12,
+      "text": "of a brooding Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 562.12,
+      "end": 577.8,
+      "text": "The bust of Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 577.8,
+      "end": 580.12,
+      "text": "by Daniele de Volterra",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 580.12,
+      "end": 581.5,
+      "text": "from 1564.",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 582.64,
+      "end": 584.1,
+      "text": "This bronze bust",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 584.1,
+      "end": 585.68,
+      "text": "by one of Michelangelo's pupils",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 585.68,
+      "end": 587.0,
+      "text": "shows a craggy,",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 587.16,
+      "end": 588.24,
+      "text": "wrinkled Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 588.24,
+      "end": 589.58,
+      "text": "just before his death",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 589.58,
+      "end": 590.68,
+      "text": "at age 89.",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 592.2,
+      "end": 593.02,
+      "text": "Michelangelo lived",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 593.02,
+      "end": 594.44,
+      "text": "a long and productive life.",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 595.4,
+      "end": 596.3,
+      "text": "Born to a poor",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 596.3,
+      "end": 597.2,
+      "text": "but noble family,",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 597.54,
+      "end": 598.12,
+      "text": "he was raised",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 598.12,
+      "end": 598.68,
+      "text": "in the neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 598.68,
+      "end": 600.1,
+      "text": "near Santa Croce Church.",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 600.98,
+      "end": 602.78,
+      "text": "He showed artistic talent early,",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 603.14,
+      "end": 603.8,
+      "text": "but his father",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 603.8,
+      "end": 604.48,
+      "text": "forbid him",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 604.48,
+      "end": 605.48,
+      "text": "from becoming an artist.",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 605.6,
+      "end": 606.1,
+      "text": "Back then,",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 606.34,
+      "end": 607.06,
+      "text": "that was a less",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 607.06,
+      "end": 608.02,
+      "text": "than noble profession.",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 609.2,
+      "end": 610.14,
+      "text": "At age 13,",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 610.26,
+      "end": 610.86,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 610.86,
+      "end": 612.24,
+      "text": "was plucked from obscurity",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 612.24,
+      "end": 612.94,
+      "text": "by none other",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 612.94,
+      "end": 614.08,
+      "text": "than the ruler of Florence,",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 614.22,
+      "end": 615.48,
+      "text": "Lorenzo the Magnificent.",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 616.12,
+      "end": 616.74,
+      "text": "He nurtured",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 616.74,
+      "end": 617.82,
+      "text": "the boy's budding talent",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 617.82,
+      "end": 618.84,
+      "text": "by making him a member",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 618.84,
+      "end": 620.34,
+      "text": "of his high-class household.",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 621.76,
+      "end": 623.06,
+      "text": "Look closely at the statue,",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 623.5,
+      "end": 624.58,
+      "text": "especially the nose.",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 625.74,
+      "end": 626.54,
+      "text": "As a teenager,",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 626.82,
+      "end": 627.42,
+      "text": "Michelangelo,",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 627.54,
+      "end": 628.42,
+      "text": "who would always be known",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 628.42,
+      "end": 629.82,
+      "text": "as temperamental and prickly,",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 630.1,
+      "end": 631.02,
+      "text": "got his nose broken",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 631.02,
+      "end": 631.5,
+      "text": "in a fight",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 631.5,
+      "end": 632.46,
+      "text": "with a rival artist.",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 633.32,
+      "end": 634.04,
+      "text": "As you can see",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 634.04,
+      "end": 634.82,
+      "text": "from this bust,",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 635.16,
+      "end": 635.88,
+      "text": "though Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 635.88,
+      "end": 636.84,
+      "text": "went on to create",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 636.84,
+      "end": 637.44,
+      "text": "great beauty,",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 637.86,
+      "end": 638.4,
+      "text": "he himself",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 638.4,
+      "end": 639.86,
+      "text": "was never classically handsome.",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 641.86,
+      "end": 642.3,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 642.3,
+      "end": 643.24,
+      "text": "first made his mark",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 643.24,
+      "end": 643.92,
+      "text": "by sculpting",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 643.92,
+      "end": 645.08,
+      "text": "the famous Pieta",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 645.08,
+      "end": 646.0,
+      "text": "in St. Peter's",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 646.0,
+      "end": 646.42,
+      "text": "in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 647.12,
+      "end": 647.98,
+      "text": "That convinced",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 647.98,
+      "end": 649.08,
+      "text": "Florence's city fathers",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 649.08,
+      "end": 649.76,
+      "text": "to trust him",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 649.76,
+      "end": 651.0,
+      "text": "with the monumental project",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 651.0,
+      "end": 652.04,
+      "text": "of sculpting David.",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 653.08,
+      "end": 654.1,
+      "text": "For the rest of his life,",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 654.22,
+      "end": 654.74,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 654.74,
+      "end": 655.66,
+      "text": "alternated working",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 655.66,
+      "end": 656.2,
+      "text": "in Florence",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 656.2,
+      "end": 657.24,
+      "text": "and in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 658.26,
+      "end": 658.74,
+      "text": "In Rome,",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 658.9,
+      "end": 659.28,
+      "text": "he painted",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 659.28,
+      "end": 660.26,
+      "text": "the Sistine Chapel",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 660.26,
+      "end": 661.08,
+      "text": "and designed",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 661.08,
+      "end": 662.48,
+      "text": "the Dome of St. Peter's.",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 663.3,
+      "end": 664.02,
+      "text": "In Florence,",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 664.1,
+      "end": 664.52,
+      "text": "you can see",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 664.52,
+      "end": 665.74,
+      "text": "his Medici chapels,",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 666.22,
+      "end": 666.92,
+      "text": "a rare painting",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 666.92,
+      "end": 667.52,
+      "text": "in the Uffizi,",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 667.96,
+      "end": 668.56,
+      "text": "and a number",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 668.56,
+      "end": 669.14,
+      "text": "of statues.",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 670.36,
+      "end": 671.22,
+      "text": "Michelangelo fans",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 671.22,
+      "end": 672.04,
+      "text": "will want to check out",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 672.04,
+      "end": 673.04,
+      "text": "his victory statue",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 673.04,
+      "end": 674.12,
+      "text": "in the Palazzo Vecchio,",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 674.8,
+      "end": 675.64,
+      "text": "Bacchus and Brutus",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 675.64,
+      "end": 676.32,
+      "text": "in the Bargello,",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 676.8,
+      "end": 677.68,
+      "text": "and a Pietà",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 677.68,
+      "end": 678.74,
+      "text": "in the Duomo Museum,",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 678.82,
+      "end": 679.48,
+      "text": "which he intended",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 679.48,
+      "end": 680.46,
+      "text": "for his own tomb.",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 681.56,
+      "end": 682.34,
+      "text": "When Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 682.34,
+      "end": 683.82,
+      "text": "died in 1564,",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 684.24,
+      "end": 684.92,
+      "text": "he was recognized",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 684.92,
+      "end": 686.14,
+      "text": "as the greatest artist",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 686.14,
+      "end": 686.82,
+      "text": "of his day,",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 687.18,
+      "end": 688.16,
+      "text": "called Il Divino,",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 688.54,
+      "end": 689.22,
+      "text": "Michelangelo,",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 689.48,
+      "end": 689.98,
+      "text": "the Divine.",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 691.26,
+      "end": 692.22,
+      "text": "He was buried",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 692.22,
+      "end": 692.9,
+      "text": "in his hometown",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 692.9,
+      "end": 693.56,
+      "text": "of Florence,",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 693.92,
+      "end": 694.78,
+      "text": "marked by a tomb",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 694.78,
+      "end": 695.76,
+      "text": "in Santa Croce,",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 696.22,
+      "end": 696.8,
+      "text": "just a block",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 696.8,
+      "end": 697.88,
+      "text": "from his boyhood home.",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 699.44,
+      "end": 700.26,
+      "text": "The Accademia",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 700.26,
+      "end": 701.36,
+      "text": "gives us a chance",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 701.36,
+      "end": 702.4,
+      "text": "to get up close",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 702.4,
+      "end": 703.0,
+      "text": "and personal",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 703.0,
+      "end": 704.08,
+      "text": "with Michelangelo's",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 704.08,
+      "end": 705.16,
+      "text": "statues called",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 705.16,
+      "end": 706.02,
+      "text": "the Prisoners,",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 706.16,
+      "end": 706.8,
+      "text": "or Slaves,",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 707.3,
+      "end": 708.4,
+      "text": "which line the hall",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 708.4,
+      "end": 709.64,
+      "text": "leading up to David.",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 710.78,
+      "end": 711.8,
+      "text": "Start with the two",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 711.8,
+      "end": 713.3,
+      "text": "large unfinished statues",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 713.3,
+      "end": 714.76,
+      "text": "near the Volterra bust",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 714.76,
+      "end": 716.16,
+      "text": "at the end of the hall",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 716.16,
+      "end": 717.64,
+      "text": "farthest from David.",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 725.64,
+      "end": 726.8,
+      "text": "The Prisoners,",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 726.88,
+      "end": 728.1,
+      "text": "from about 1516",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 728.1,
+      "end": 729.32,
+      "text": "to 1534.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 729.32,
+      "end": 732.42,
+      "text": "These unfinished figures",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 732.42,
+      "end": 733.26,
+      "text": "seemed to be fighting",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 733.26,
+      "end": 734.08,
+      "text": "to free themselves",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 734.08,
+      "end": 734.88,
+      "text": "from the stone.",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 736.02,
+      "end": 736.9,
+      "text": "Michelangelo believed",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 736.9,
+      "end": 737.52,
+      "text": "the sculptor",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 737.52,
+      "end": 738.64,
+      "text": "was a tool of God,",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 738.96,
+      "end": 739.62,
+      "text": "not creating,",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 740.0,
+      "end": 741.22,
+      "text": "but simply revealing",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 741.22,
+      "end": 741.92,
+      "text": "the powerful",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 741.92,
+      "end": 743.04,
+      "text": "and beautiful figures",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 743.04,
+      "end": 744.26,
+      "text": "God put into the marble.",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 745.66,
+      "end": 746.42,
+      "text": "Michelangelo's job",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 746.42,
+      "end": 747.62,
+      "text": "was just to chip away",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 747.62,
+      "end": 748.28,
+      "text": "the excess,",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 748.6,
+      "end": 749.18,
+      "text": "to reveal.",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 750.2,
+      "end": 751.32,
+      "text": "He needed to be in tune",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 751.32,
+      "end": 752.14,
+      "text": "with God's will.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 752.72,
+      "end": 753.7,
+      "text": "And whenever the Spirit",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 753.7,
+      "end": 754.5,
+      "text": "came upon him,",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 754.7,
+      "end": 755.6,
+      "text": "Michelangelo worked",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 755.6,
+      "end": 756.3,
+      "text": "in a frenzy,",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 756.6,
+      "end": 757.94,
+      "text": "often for days on end",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 757.94,
+      "end": 758.72,
+      "text": "without sleep.",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 760.08,
+      "end": 761.08,
+      "text": "Start with the statue",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 761.08,
+      "end": 761.74,
+      "text": "to your left",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 761.74,
+      "end": 762.6,
+      "text": "as you face David.",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 763.4,
+      "end": 764.2,
+      "text": "The so-called",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 764.2,
+      "end": 765.4,
+      "text": "awakening prisoner",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 765.4,
+      "end": 766.88,
+      "text": "seems to be stretching",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 766.88,
+      "end": 768.14,
+      "text": "after a long nap,",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 768.56,
+      "end": 769.3,
+      "text": "still tangled",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 769.3,
+      "end": 770.36,
+      "text": "in the bedsheets",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 770.36,
+      "end": 771.42,
+      "text": "of uncarved rock.",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 772.28,
+      "end": 773.48,
+      "text": "He's the least finished",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 773.48,
+      "end": 774.14,
+      "text": "of the prisoners,",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 774.52,
+      "end": 775.3,
+      "text": "more block",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 775.3,
+      "end": 776.12,
+      "text": "than statue.",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 777.56,
+      "end": 778.58,
+      "text": "On the right,",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 779.04,
+      "end": 779.88,
+      "text": "the young prisoner",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 779.88,
+      "end": 781.48,
+      "text": "is more clearly defined.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 782.42,
+      "end": 783.56,
+      "text": "He buries his face",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 783.56,
+      "end": 784.26,
+      "text": "in his forearm,",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 784.58,
+      "end": 785.34,
+      "text": "while his other arm",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 785.34,
+      "end": 786.82,
+      "text": "is chained behind him.",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 787.78,
+      "end": 788.36,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 788.62,
+      "end": 789.66,
+      "text": "the names of these statues",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 789.66,
+      "end": 790.96,
+      "text": "are given by art scholars,",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 791.38,
+      "end": 792.28,
+      "text": "not Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 793.44,
+      "end": 794.28,
+      "text": "The prisoners",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 794.28,
+      "end": 795.08,
+      "text": "give us a glimpse",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 795.08,
+      "end": 796.06,
+      "text": "of Michelangelo's",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 796.06,
+      "end": 797.52,
+      "text": "fitful sculpting process,",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 797.94,
+      "end": 799.24,
+      "text": "showing the restless energy",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 799.24,
+      "end": 800.54,
+      "text": "of someone possessed.",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 801.7,
+      "end": 802.64,
+      "text": "Get as close",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 802.64,
+      "end": 803.28,
+      "text": "to the statues",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 803.28,
+      "end": 804.1,
+      "text": "as you can,",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 804.42,
+      "end": 805.66,
+      "text": "where you can really see",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 805.66,
+      "end": 806.54,
+      "text": "the rough surface",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 806.54,
+      "end": 807.28,
+      "text": "of the stone.",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 808.68,
+      "end": 809.16,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 809.16,
+      "end": 810.04,
+      "text": "had to battle",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 810.04,
+      "end": 810.9,
+      "text": "the hard marble",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 810.9,
+      "end": 812.1,
+      "text": "to create the image",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 812.1,
+      "end": 812.58,
+      "text": "he saw",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 812.58,
+      "end": 813.6,
+      "text": "in his mind's eye.",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 813.6,
+      "end": 815.38,
+      "text": "You can still see",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 815.38,
+      "end": 815.94,
+      "text": "the grooves",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 815.94,
+      "end": 816.66,
+      "text": "from the chisel,",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 816.98,
+      "end": 817.8,
+      "text": "and you can picture",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 817.8,
+      "end": 819.3,
+      "text": "Michelangelo hacking away",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 819.3,
+      "end": 820.58,
+      "text": "in a cloud of dust.",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 822.02,
+      "end": 823.08,
+      "text": "Unlike most sculptors",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 823.08,
+      "end": 824.0,
+      "text": "who built a model",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 824.0,
+      "end": 824.82,
+      "text": "and then marked up",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 824.82,
+      "end": 825.66,
+      "text": "their block of marble",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 825.66,
+      "end": 826.86,
+      "text": "to know just where to chip,",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 827.36,
+      "end": 827.96,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 827.96,
+      "end": 829.48,
+      "text": "always worked freehand,",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 830.0,
+      "end": 830.88,
+      "text": "starting from the front",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 830.88,
+      "end": 832.24,
+      "text": "and working back.",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 833.6,
+      "end": 834.48,
+      "text": "These figures",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 834.48,
+      "end": 835.8,
+      "text": "emerge from the stone,",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 836.44,
+      "end": 837.1,
+      "text": "as his colleague",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 837.1,
+      "end": 837.94,
+      "text": "Vasari put it,",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 838.28,
+      "end": 839.32,
+      "text": "as though surfacing",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 839.32,
+      "end": 840.62,
+      "text": "from a pool of water.",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 840.62,
+      "end": 843.12,
+      "text": "Continue walking up",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 843.12,
+      "end": 844.22,
+      "text": "the nave toward David.",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 845.02,
+      "end": 846.04,
+      "text": "After a few steps,",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 846.24,
+      "end": 846.66,
+      "text": "you'll reach",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 846.66,
+      "end": 847.6,
+      "text": "Michelangelo's",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 847.6,
+      "end": 848.34,
+      "text": "St. Matthew",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 848.34,
+      "end": 849.74,
+      "text": "from 1503.",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 850.62,
+      "end": 851.36,
+      "text": "Though not one",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 851.36,
+      "end": 852.58,
+      "text": "of the Prisoners series,",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 853.14,
+      "end": 854.52,
+      "text": "he is also unfinished,",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 855.06,
+      "end": 856.2,
+      "text": "perfectly illustrating",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 856.2,
+      "end": 856.94,
+      "text": "Vasari's",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 856.94,
+      "end": 858.22,
+      "text": "surfacing description.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 859.36,
+      "end": 860.56,
+      "text": "Keep going now",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 860.56,
+      "end": 861.8,
+      "text": "to the next prisoner,",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 862.28,
+      "end": 862.96,
+      "text": "on the right.",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 864.08,
+      "end": 865.06,
+      "text": "The prisoners",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 865.06,
+      "end": 865.68,
+      "text": "were designed",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 865.68,
+      "end": 866.7,
+      "text": "for the never-completed",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 866.7,
+      "end": 868.3,
+      "text": "tomb of Pope Julius II.",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 868.3,
+      "end": 870.14,
+      "text": "Julius also commissioned",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 870.14,
+      "end": 871.46,
+      "text": "the Sistine Chapel ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 872.66,
+      "end": 873.14,
+      "text": "Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 873.14,
+      "end": 874.06,
+      "text": "may have abandoned them",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 874.06,
+      "end": 874.84,
+      "text": "simply because",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 874.84,
+      "end": 875.88,
+      "text": "the project itself",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 875.88,
+      "end": 876.56,
+      "text": "petered out,",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 876.98,
+      "end": 877.86,
+      "text": "but he may have",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 877.86,
+      "end": 878.72,
+      "text": "deliberately left",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 878.72,
+      "end": 879.36,
+      "text": "them unfinished.",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 880.66,
+      "end": 881.92,
+      "text": "Perhaps he was satisfied",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 881.92,
+      "end": 882.72,
+      "text": "that he'd accomplished",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 882.72,
+      "end": 883.82,
+      "text": "what he'd set out to do.",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 884.48,
+      "end": 884.8,
+      "text": "Then,",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 885.02,
+      "end": 885.66,
+      "text": "seeing no point",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 885.66,
+      "end": 886.48,
+      "text": "in polishing them",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 886.48,
+      "end": 887.08,
+      "text": "to their shiny,",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 887.28,
+      "end": 887.9,
+      "text": "finished state,",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 888.24,
+      "end": 889.0,
+      "text": "he lost interest",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 889.0,
+      "end": 889.54,
+      "text": "and went on",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 889.54,
+      "end": 890.42,
+      "text": "to a new project.",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 891.68,
+      "end": 892.96,
+      "text": "The next statue",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 892.96,
+      "end": 893.62,
+      "text": "on the right,",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 893.82,
+      "end": 894.76,
+      "text": "the bearded prisoner,",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 895.14,
+      "end": 896.08,
+      "text": "is the most finished",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 896.08,
+      "end": 896.68,
+      "text": "of the four,",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 897.02,
+      "end": 898.04,
+      "text": "with all four limbs,",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 898.04,
+      "end": 899.0,
+      "text": "a bushy face,",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 899.36,
+      "end": 899.98,
+      "text": "and even a hint",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 899.98,
+      "end": 900.46,
+      "text": "of daylight",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 900.46,
+      "end": 901.24,
+      "text": "between his arm",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 901.24,
+      "end": 901.7,
+      "text": "and body.",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 903.38,
+      "end": 904.12,
+      "text": "Across the nave",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 904.12,
+      "end": 904.64,
+      "text": "on the left,",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 904.96,
+      "end": 905.92,
+      "text": "the Atlas prisoner",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 905.92,
+      "end": 907.78,
+      "text": "carries the unfinished marble",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 907.78,
+      "end": 909.18,
+      "text": "on his stooped shoulders,",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 909.7,
+      "end": 911.24,
+      "text": "his head still encased",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 911.24,
+      "end": 911.8,
+      "text": "in the block.",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 913.26,
+      "end": 914.0,
+      "text": "As you study",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 914.0,
+      "end": 914.74,
+      "text": "these prisoners,",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 915.24,
+      "end": 916.32,
+      "text": "notice Michelangelo's",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 916.32,
+      "end": 917.34,
+      "text": "love and understanding",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 917.34,
+      "end": 918.46,
+      "text": "for the human body.",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 919.44,
+      "end": 920.4,
+      "text": "His greatest days",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 920.4,
+      "end": 921.42,
+      "text": "were spent sketching",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 921.42,
+      "end": 922.0,
+      "text": "the muscular,",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 922.26,
+      "end": 922.58,
+      "text": "tanned,",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 922.66,
+      "end": 923.54,
+      "text": "and sweating bodies",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 923.54,
+      "end": 924.36,
+      "text": "of the workers",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 924.36,
+      "end": 926.02,
+      "text": "in the Carrara marble quarries",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 926.02,
+      "end": 926.86,
+      "text": "west of Florence",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 926.86,
+      "end": 927.74,
+      "text": "near the Cinco Terra.",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 928.04,
+      "end": 929.66,
+      "text": "The prisoners' heads",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 929.66,
+      "end": 930.16,
+      "text": "and faces",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 930.16,
+      "end": 931.58,
+      "text": "are the least developed part.",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 932.06,
+      "end": 933.12,
+      "text": "The statues speak",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 933.12,
+      "end": 934.12,
+      "text": "with their poses.",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 935.62,
+      "end": 936.56,
+      "text": "Comparing the restless,",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 936.8,
+      "end": 937.8,
+      "text": "claustrophobic prisoners",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 937.8,
+      "end": 938.96,
+      "text": "with the serene",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 938.96,
+      "end": 939.94,
+      "text": "and confident David",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 939.94,
+      "end": 941.06,
+      "text": "gives us an idea",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 941.06,
+      "end": 942.7,
+      "text": "of the sheer emotional range",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 942.7,
+      "end": 943.84,
+      "text": "in Michelangelo's work.",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 944.88,
+      "end": 945.74,
+      "text": "The chisel grooves",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 945.74,
+      "end": 946.78,
+      "text": "and the rough marble",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 946.78,
+      "end": 947.34,
+      "text": "are reminders",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 947.34,
+      "end": 948.68,
+      "text": "of how difficult it is",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 948.68,
+      "end": 949.68,
+      "text": "to conceive a form,",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 950.18,
+      "end": 951.4,
+      "text": "hew it out of solid marble,",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 951.64,
+      "end": 952.88,
+      "text": "and then polish it",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 952.88,
+      "end": 953.46,
+      "text": "to completion.",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 953.46,
+      "end": 955.74,
+      "text": "Look at the prisoners,",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 956.08,
+      "end": 957.68,
+      "text": "then turn and look at David.",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 958.48,
+      "end": 960.24,
+      "text": "Comparing the unfinished prisoners",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 960.24,
+      "end": 961.32,
+      "text": "with the polished",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 961.32,
+      "end": 962.38,
+      "text": "and perfect David,",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 962.72,
+      "end": 963.68,
+      "text": "we can appreciate",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 963.68,
+      "end": 964.42,
+      "text": "the agony",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 964.42,
+      "end": 965.92,
+      "text": "of the artistic process",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 965.92,
+      "end": 967.58,
+      "text": "and the ecstasy",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 967.58,
+      "end": 968.74,
+      "text": "of the result.",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 970.74,
+      "end": 971.66,
+      "text": "Michelangelo's statues",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 971.66,
+      "end": 972.98,
+      "text": "are far and away",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 972.98,
+      "end": 973.92,
+      "text": "the highlight here,",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 974.3,
+      "end": 975.0,
+      "text": "but the rest",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 975.0,
+      "end": 975.96,
+      "text": "of this small museum,",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 976.14,
+      "end": 977.46,
+      "text": "housed in a former convent,",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 977.46,
+      "end": 978.64,
+      "text": "has a few bonuses.",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 979.58,
+      "end": 980.6,
+      "text": "Let Rick point out",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 980.6,
+      "end": 981.44,
+      "text": "a few from here,",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 981.64,
+      "end": 982.42,
+      "text": "starting with",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 982.42,
+      "end": 983.4,
+      "text": "the statue group",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 983.4,
+      "end": 984.44,
+      "text": "called the Pietà,",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 984.94,
+      "end": 985.66,
+      "text": "in the nave",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 985.66,
+      "end": 986.94,
+      "text": "leading up to David.",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 995.24,
+      "end": 996.84,
+      "text": "Lesser Sights Near David",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 996.84,
+      "end": 1000.24,
+      "text": "This unfinished Pietà",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1000.24,
+      "end": 1001.38,
+      "text": "might conceivably",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1001.38,
+      "end": 1002.5,
+      "text": "be by Michelangelo,",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1002.7,
+      "end": 1003.66,
+      "text": "but it's more likely",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1003.66,
+      "end": 1004.56,
+      "text": "by his followers.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1005.12,
+      "end": 1005.84,
+      "text": "It is done",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1005.84,
+      "end": 1006.94,
+      "text": "in the Master's style.",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1007.46,
+      "end": 1008.48,
+      "text": "It captures the moment",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1008.48,
+      "end": 1009.1,
+      "text": "when Jesus,",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1009.26,
+      "end": 1010.12,
+      "text": "who's been crucified,",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1010.12,
+      "end": 1011.62,
+      "text": "is being brought down",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1011.62,
+      "end": 1012.28,
+      "text": "from the cross",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1012.28,
+      "end": 1013.42,
+      "text": "by his loved ones.",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1014.06,
+      "end": 1015.76,
+      "text": "They struggle to hold up",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1015.76,
+      "end": 1017.32,
+      "text": "the sagging body of Christ.",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1018.06,
+      "end": 1019.2,
+      "text": "It's clear the artist",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1019.2,
+      "end": 1020.06,
+      "text": "took some liberties",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1020.06,
+      "end": 1020.9,
+      "text": "with realism",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1020.9,
+      "end": 1021.86,
+      "text": "to emphasize",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1021.86,
+      "end": 1023.4,
+      "text": "the emotional impact.",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1024.08,
+      "end": 1025.72,
+      "text": "Look at Christ's massive arm.",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1025.78,
+      "end": 1027.02,
+      "text": "It's almost the same size",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1027.02,
+      "end": 1027.74,
+      "text": "as his legs,",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1027.86,
+      "end": 1029.18,
+      "text": "which are now bent and broken.",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1030.18,
+      "end": 1031.34,
+      "text": "This makes the statue",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1031.34,
+      "end": 1032.08,
+      "text": "top-heavy,",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1032.26,
+      "end": 1033.68,
+      "text": "exaggerating the dead weight",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1033.68,
+      "end": 1035.56,
+      "text": "of Christ's now lifeless body.",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1035.98,
+      "end": 1037.3,
+      "text": "And the figure of Jesus",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1037.3,
+      "end": 1038.22,
+      "text": "is oversized.",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1038.62,
+      "end": 1039.34,
+      "text": "If he stood up,",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1039.34,
+      "end": 1041.16,
+      "text": "he'd be over seven feet tall.",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1041.56,
+      "end": 1043.26,
+      "text": "It all serves to drive home",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1043.26,
+      "end": 1044.46,
+      "text": "the point that Christ,",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1044.62,
+      "end": 1045.34,
+      "text": "while divine,",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1045.94,
+      "end": 1047.88,
+      "text": "suffered a very human death.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1048.88,
+      "end": 1050.68,
+      "text": "There are a few other sites",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1050.68,
+      "end": 1051.78,
+      "text": "that we won't visit,",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1052.08,
+      "end": 1053.72,
+      "text": "but you may want to check them out",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1053.72,
+      "end": 1055.52,
+      "text": "after our tour is over.",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1056.2,
+      "end": 1057.2,
+      "text": "For example,",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1057.42,
+      "end": 1058.7,
+      "text": "the museum has a pleasant,",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1058.92,
+      "end": 1059.76,
+      "text": "if underwhelming,",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1059.86,
+      "end": 1060.86,
+      "text": "collection of paintings.",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1060.86,
+      "end": 1062.44,
+      "text": "You'll see some of them",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1062.44,
+      "end": 1063.5,
+      "text": "to the left of David.",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1064.62,
+      "end": 1065.9,
+      "text": "At the end of the hall",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1065.9,
+      "end": 1066.94,
+      "text": "to the left of David",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1066.94,
+      "end": 1069.5,
+      "text": "is the Salone del Ottocento,",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1070.14,
+      "end": 1071.34,
+      "text": "a long room crammed",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1071.34,
+      "end": 1072.52,
+      "text": "with plaster statues",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1072.52,
+      "end": 1073.3,
+      "text": "and busts.",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1074.02,
+      "end": 1074.82,
+      "text": "These works were",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1074.82,
+      "end": 1075.94,
+      "text": "the Academy art students'",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1076.2,
+      "end": 1077.0,
+      "text": "final exams.",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1078.0,
+      "end": 1079.32,
+      "text": "An art school has been attached",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1079.32,
+      "end": 1080.14,
+      "text": "to the museum here",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1080.14,
+      "end": 1080.86,
+      "text": "for centuries.",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1081.34,
+      "end": 1082.3,
+      "text": "And who knows,",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1082.5,
+      "end": 1083.9,
+      "text": "you may see the next Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1083.9,
+      "end": 1085.1,
+      "text": "wandering the streets nearby.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1085.1,
+      "end": 1087.96,
+      "text": "Our tour is moving on.",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1088.5,
+      "end": 1090.1,
+      "text": "Start backtracking once again",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1090.1,
+      "end": 1090.86,
+      "text": "down the nave",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1090.86,
+      "end": 1091.92,
+      "text": "toward the entrance.",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1092.48,
+      "end": 1093.68,
+      "text": "As you pass the prisoners",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1093.68,
+      "end": 1094.74,
+      "text": "one last time,",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1094.96,
+      "end": 1095.54,
+      "text": "let's review.",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1096.18,
+      "end": 1097.0,
+      "text": "On the right,",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1097.28,
+      "end": 1098.86,
+      "text": "there's the Atlas prisoner.",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1099.4,
+      "end": 1099.78,
+      "text": "Atlas?",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1100.36,
+      "end": 1101.1,
+      "text": "You mean blockhead.",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1102.14,
+      "end": 1102.78,
+      "text": "Rick!",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1103.1,
+      "end": 1104.44,
+      "text": "And across from him?",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1104.72,
+      "end": 1106.26,
+      "text": "You mean the bearded prisoner?",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1106.78,
+      "end": 1108.64,
+      "text": "More like droopy drawers,",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1109.02,
+      "end": 1110.48,
+      "text": "or DD for short.",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1110.72,
+      "end": 1112.08,
+      "text": "That's just juvenile.",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1112.08,
+      "end": 1113.88,
+      "text": "And Matthew?",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1114.16,
+      "end": 1115.4,
+      "text": "He looks more like Moses",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1115.4,
+      "end": 1116.6,
+      "text": "with a stiff neck.",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1117.14,
+      "end": 1118.26,
+      "text": "Then the guy",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1118.26,
+      "end": 1119.74,
+      "text": "in the far right corner,",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1120.04,
+      "end": 1120.62,
+      "text": "over there.",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1121.04,
+      "end": 1121.66,
+      "text": "The awakening?",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1122.32,
+      "end": 1123.0,
+      "text": "Awakening?",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1123.28,
+      "end": 1123.48,
+      "text": "Ha!",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1123.76,
+      "end": 1124.9,
+      "text": "He's falling asleep",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1124.9,
+      "end": 1125.76,
+      "text": "in the hot tub.",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1126.3,
+      "end": 1128.7,
+      "text": "And last but not least...",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1128.7,
+      "end": 1129.56,
+      "text": "The young prisoner?",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1129.82,
+      "end": 1131.12,
+      "text": "I can't wait.",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1131.26,
+      "end": 1133.86,
+      "text": "That's Mr. Underarm Deodorant,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1133.9,
+      "end": 1135.36,
+      "text": "or Senior B.O.",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1135.82,
+      "end": 1137.02,
+      "text": "Let's roll on.",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1137.7,
+      "end": 1138.82,
+      "text": "Thank you, Rick,",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1138.86,
+      "end": 1140.78,
+      "text": "for that enlightening commentary.",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1140.78,
+      "end": 1142.72,
+      "text": "At the end of the hall,",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1142.88,
+      "end": 1144.96,
+      "text": "turn left into a room of paintings",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1144.96,
+      "end": 1146.52,
+      "text": "dominated by a large,",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1146.7,
+      "end": 1147.6,
+      "text": "twisting statue.",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1164.06,
+      "end": 1166.34,
+      "text": "Jim Bologna's Rape of the Sabines",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1166.34,
+      "end": 1167.6,
+      "text": "from 1582.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1167.6,
+      "end": 1170.36,
+      "text": "The Rape of the Sabines",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1170.36,
+      "end": 1172.24,
+      "text": "is the full-sized plaster model",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1172.24,
+      "end": 1173.22,
+      "text": "of the finished version",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1173.22,
+      "end": 1173.86,
+      "text": "you may have seen",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1173.86,
+      "end": 1174.82,
+      "text": "in the outdoor loggia",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1174.82,
+      "end": 1176.16,
+      "text": "next to the Platz of Ecchio.",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1177.0,
+      "end": 1179.18,
+      "text": "This model guided Jim Bologna's assistance",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1179.18,
+      "end": 1180.84,
+      "text": "as they carved the final product",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1180.84,
+      "end": 1181.48,
+      "text": "in marble.",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1182.94,
+      "end": 1184.46,
+      "text": "Walk slowly around the statue",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1184.46,
+      "end": 1185.5,
+      "text": "and watch",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1185.5,
+      "end": 1187.28,
+      "text": "as the mythological story",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1187.28,
+      "end": 1188.22,
+      "text": "comes to life.",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1189.38,
+      "end": 1190.62,
+      "text": "It shows the legend",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1190.62,
+      "end": 1191.72,
+      "text": "of when the ancient Romans",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1191.72,
+      "end": 1193.46,
+      "text": "stole women from a neighboring tribe",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1193.46,
+      "end": 1195.16,
+      "text": "to propagate their growing empire.",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1195.16,
+      "end": 1197.74,
+      "text": "Here, a Roman warrior",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1197.74,
+      "end": 1199.16,
+      "text": "tramples a Sabine husband",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1199.16,
+      "end": 1200.94,
+      "text": "as he carries off the man's wife.",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1201.84,
+      "end": 1203.14,
+      "text": "Husband and wife exchange",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1203.14,
+      "end": 1205.04,
+      "text": "one final, anguished glance.",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1206.18,
+      "end": 1207.72,
+      "text": "As you circle the statue,",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1208.18,
+      "end": 1209.92,
+      "text": "watch it spiral around its axis.",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1211.1,
+      "end": 1212.6,
+      "text": "This twisting pose",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1212.6,
+      "end": 1214.16,
+      "text": "was clearly based on works",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1214.16,
+      "end": 1215.14,
+      "text": "by Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1216.14,
+      "end": 1217.76,
+      "text": "Giambologna patterned this work",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1217.76,
+      "end": 1218.86,
+      "text": "after Michelangelo's",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1218.86,
+      "end": 1220.16,
+      "text": "groundbreaking victory,",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1220.58,
+      "end": 1221.28,
+      "text": "which you can see",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1221.28,
+      "end": 1222.48,
+      "text": "in the Palazzo Vecchio.",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1222.48,
+      "end": 1225.26,
+      "text": "Michelangelo established",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1225.26,
+      "end": 1226.52,
+      "text": "two common themes,",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1227.06,
+      "end": 1228.54,
+      "text": "triumphing over a fallen enemy",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1228.54,
+      "end": 1230.5,
+      "text": "and a spiral-shaped composition.",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1231.66,
+      "end": 1232.58,
+      "text": "Time and time again",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1232.58,
+      "end": 1233.38,
+      "text": "in European art,",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1233.5,
+      "end": 1234.38,
+      "text": "with these motifs,",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1234.7,
+      "end": 1236.78,
+      "text": "we see the hand of Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1238.06,
+      "end": 1239.98,
+      "text": "Let's head for our final stop.",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1240.48,
+      "end": 1242.12,
+      "text": "Exit the Giambologna room",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1242.12,
+      "end": 1243.98,
+      "text": "through a doorway on the far side.",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1244.58,
+      "end": 1245.5,
+      "text": "Head down the hallway.",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1246.58,
+      "end": 1247.94,
+      "text": "Though Florence is best known",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1247.94,
+      "end": 1249.28,
+      "text": "for Renaissance statues",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1249.28,
+      "end": 1250.1,
+      "text": "and paintings,",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1250.1,
+      "end": 1251.48,
+      "text": "this last exhibit",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1251.48,
+      "end": 1252.12,
+      "text": "is a reminder",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1252.12,
+      "end": 1253.64,
+      "text": "of another enlightened aspect",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1253.64,
+      "end": 1255.38,
+      "text": "of the city's cultural heritage,",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1255.9,
+      "end": 1256.32,
+      "text": "music.",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1256.72,
+      "end": 1258.44,
+      "text": "And the city's musical legacy",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1258.44,
+      "end": 1259.86,
+      "text": "remained a cultural force",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1259.86,
+      "end": 1261.6,
+      "text": "long after Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1262.3,
+      "end": 1263.82,
+      "text": "The hallway leads",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1263.82,
+      "end": 1264.84,
+      "text": "to a couple of rooms",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1264.84,
+      "end": 1265.7,
+      "text": "on the history",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1265.7,
+      "end": 1267.02,
+      "text": "of Florentine music.",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1267.02,
+      "end": 1280.2,
+      "text": "The Museum of Musical Instruments",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1280.2,
+      "end": 1283.58,
+      "text": "Between 1400 and 1700,",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1284.08,
+      "end": 1285.1,
+      "text": "Florence was one of Europe's",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1285.1,
+      "end": 1286.48,
+      "text": "most sophisticated cities,",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1286.9,
+      "end": 1287.92,
+      "text": "and the Medici rulers",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1287.92,
+      "end": 1289.12,
+      "text": "were trendsetters.",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1290.18,
+      "end": 1291.3,
+      "text": "17th-century musicians",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1291.3,
+      "end": 1292.74,
+      "text": "like Scarlatti and Handel",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1292.74,
+      "end": 1293.96,
+      "text": "flocked to Florence",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1293.96,
+      "end": 1294.52,
+      "text": "in the court",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1294.52,
+      "end": 1296.66,
+      "text": "of Prince Ferdinando de' Medici.",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1297.02,
+      "end": 1298.6,
+      "text": "Look for the two paintings",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1298.6,
+      "end": 1299.24,
+      "text": "of the prince.",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1299.72,
+      "end": 1300.82,
+      "text": "He's the second from the right",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1300.82,
+      "end": 1301.58,
+      "text": "in both paintings.",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1302.6,
+      "end": 1303.72,
+      "text": "They show Ferdinando",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1303.72,
+      "end": 1304.36,
+      "text": "hanging out",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1304.36,
+      "end": 1305.6,
+      "text": "with his musician friends.",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1306.8,
+      "end": 1307.72,
+      "text": "The gay prince",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1307.72,
+      "end": 1309.02,
+      "text": "played a mean harpsichord,",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1309.4,
+      "end": 1310.62,
+      "text": "and he helped pioneer",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1310.62,
+      "end": 1311.36,
+      "text": "new variations",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1311.36,
+      "end": 1312.22,
+      "text": "of the instrument.",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1313.36,
+      "end": 1314.52,
+      "text": "Take a few steps",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1314.52,
+      "end": 1315.58,
+      "text": "further down the room.",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1316.16,
+      "end": 1316.84,
+      "text": "Here you'll find",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1316.84,
+      "end": 1318.32,
+      "text": "a small but choice selection",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1318.32,
+      "end": 1319.92,
+      "text": "of late Renaissance instruments.",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1320.86,
+      "end": 1321.76,
+      "text": "Some are familiar,",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1322.3,
+      "end": 1323.48,
+      "text": "cellos, dulcimers,",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1323.66,
+      "end": 1324.44,
+      "text": "and violins.",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1324.44,
+      "end": 1326.22,
+      "text": "Others, like some",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1326.22,
+      "end": 1327.24,
+      "text": "of the woodwind instruments,",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1327.4,
+      "end": 1329.02,
+      "text": "are weird and now obsolete.",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1330.14,
+      "end": 1331.06,
+      "text": "Step into the small",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1331.06,
+      "end": 1331.9,
+      "text": "adjoining room",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1331.9,
+      "end": 1333.3,
+      "text": "for the collection's highlight.",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1334.26,
+      "end": 1335.84,
+      "text": "Florence was on the cutting edge",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1335.84,
+      "end": 1336.7,
+      "text": "of technology",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1336.7,
+      "end": 1337.52,
+      "text": "that invented",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1337.52,
+      "end": 1338.7,
+      "text": "the modern piano.",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1339.94,
+      "end": 1340.66,
+      "text": "Here you'll see",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1340.66,
+      "end": 1342.22,
+      "text": "several experimental keyboards,",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1342.44,
+      "end": 1343.28,
+      "text": "both harpsichords",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1343.28,
+      "end": 1344.84,
+      "text": "and early pianos.",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1345.48,
+      "end": 1346.76,
+      "text": "Some are by Florence's",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1346.76,
+      "end": 1347.86,
+      "text": "keyboard pioneer,",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1348.4,
+      "end": 1350.08,
+      "text": "Bartolomeo Cristofori.",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1350.08,
+      "end": 1352.64,
+      "text": "As the exhibits point out,",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1352.96,
+      "end": 1353.44,
+      "text": "the breakthrough",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1353.44,
+      "end": 1354.76,
+      "text": "in keyboard technology",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1354.76,
+      "end": 1355.94,
+      "text": "was about how to make",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1355.94,
+      "end": 1357.06,
+      "text": "the string ring.",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1358.38,
+      "end": 1359.2,
+      "text": "The harpsichord",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1359.2,
+      "end": 1360.48,
+      "text": "plucked the string,",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1360.92,
+      "end": 1361.54,
+      "text": "like this.",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1365.36,
+      "end": 1366.54,
+      "text": "The new piano",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1366.54,
+      "end": 1368.46,
+      "text": "hit it with a padded hammer.",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1372.3,
+      "end": 1373.4,
+      "text": "That meant you could",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1373.4,
+      "end": 1374.62,
+      "text": "strike it either soft,",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1374.74,
+      "end": 1376.0,
+      "text": "that's piano in Italian,",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1376.0,
+      "end": 1377.08,
+      "text": "or hard,",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1377.48,
+      "end": 1377.74,
+      "text": "forte.",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1378.4,
+      "end": 1379.48,
+      "text": "By 1700,",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1380.02,
+      "end": 1380.6,
+      "text": "they'd invented",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1380.6,
+      "end": 1381.2,
+      "text": "an instrument",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1381.2,
+      "end": 1382.04,
+      "text": "that could play",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1382.04,
+      "end": 1383.8,
+      "text": "both soft and loud.",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1384.36,
+      "end": 1385.0,
+      "text": "They called it",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1385.0,
+      "end": 1386.24,
+      "text": "the pianoforte,",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1386.92,
+      "end": 1388.04,
+      "text": "what we call simply",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1388.04,
+      "end": 1388.9,
+      "text": "the piano.",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1390.0,
+      "end": 1390.84,
+      "text": "Here in this room,",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1390.96,
+      "end": 1392.14,
+      "text": "find the tallest piano",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1392.14,
+      "end": 1392.84,
+      "text": "on display.",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1393.54,
+      "end": 1394.2,
+      "text": "That instrument,",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1394.36,
+      "end": 1395.0,
+      "text": "from 1739,",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1396.1,
+      "end": 1397.38,
+      "text": "is considered by some",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1397.38,
+      "end": 1398.34,
+      "text": "to be the world's",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1398.34,
+      "end": 1399.9,
+      "text": "first upright piano.",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1400.68,
+      "end": 1401.72,
+      "text": "From music,",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1401.88,
+      "end": 1402.4,
+      "text": "to sculpture,",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1402.58,
+      "end": 1403.12,
+      "text": "to painting,",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1403.22,
+      "end": 1403.58,
+      "text": "and more,",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1403.58,
+      "end": 1404.88,
+      "text": "the city of Florence",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1404.88,
+      "end": 1405.54,
+      "text": "was Europe's",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1405.54,
+      "end": 1406.38,
+      "text": "cultural center",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1406.38,
+      "end": 1407.58,
+      "text": "for three centuries.",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1408.38,
+      "end": 1409.44,
+      "text": "With Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1409.44,
+      "end": 1411.0,
+      "text": "as its chief ambassador,",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1411.6,
+      "end": 1412.64,
+      "text": "Florence exported",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1412.64,
+      "end": 1413.78,
+      "text": "Renaissance values",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1413.78,
+      "end": 1414.46,
+      "text": "to Europe",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1414.46,
+      "end": 1415.66,
+      "text": "and beyond.",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1417.54,
+      "end": 1418.84,
+      "text": "We hope you enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1418.84,
+      "end": 1419.54,
+      "text": "this walk through",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1419.54,
+      "end": 1420.58,
+      "text": "Florence's academia.",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1421.58,
+      "end": 1423.0,
+      "text": "Thanks to Jean Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1423.12,
+      "end": 1423.62,
+      "text": "the co-author",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1423.62,
+      "end": 1424.22,
+      "text": "of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1425.0,
+      "end": 1425.76,
+      "text": "If you're up",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1425.76,
+      "end": 1426.54,
+      "text": "for more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1426.84,
+      "end": 1427.74,
+      "text": "we have audio guides",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1427.74,
+      "end": 1428.76,
+      "text": "of the Uffizi Gallery",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1428.76,
+      "end": 1429.76,
+      "text": "and a walk",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1429.76,
+      "end": 1430.8,
+      "text": "through Renaissance Florence.",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1431.74,
+      "end": 1432.3,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1432.3,
+      "end": 1433.72,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1433.72,
+      "end": 1434.64,
+      "text": "from the Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1434.64,
+      "end": 1435.64,
+      "text": "Florence and Tuscany",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1435.64,
+      "end": 1436.18,
+      "text": "guidebook,",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1436.5,
+      "end": 1437.14,
+      "text": "co-authored with",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1437.14,
+      "end": 1437.86,
+      "text": "Jean Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1438.66,
+      "end": 1439.8,
+      "text": "For more details",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1439.8,
+      "end": 1440.34,
+      "text": "on eating,",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1440.52,
+      "end": 1440.78,
+      "text": "sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1440.94,
+      "end": 1441.4,
+      "text": "and sightseeing",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1441.4,
+      "end": 1441.86,
+      "text": "in Florence,",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1442.28,
+      "end": 1443.26,
+      "text": "refer to this year's",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1443.26,
+      "end": 1444.62,
+      "text": "edition of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1445.78,
+      "end": 1447.42,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1447.42,
+      "end": 1448.32,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1448.58,
+      "end": 1449.5,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1449.5,
+      "end": 1450.56,
+      "text": "about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1450.74,
+      "end": 1451.24,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1451.38,
+      "end": 1452.2,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1452.62,
+      "end": 1453.46,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1453.46,
+      "end": 1455.04,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1455.76,
+      "end": 1457.16,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1457.16,
+      "end": 1458.02,
+      "text": "by Cedar House",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1458.02,
+      "end": 1458.96,
+      "text": "Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1459.76,
+      "end": 1460.22,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1460.92,
+      "end": 1461.48,
+      "text": "Arrivederci.",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1461.48,
+      "end": 1462.82,
+      "text": "And bon viaggio.",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1462.82,
+      "end": 1463.12,
+      "text": "next next next next",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1463.12,
+      "end": 1487.52,
+      "text": "next",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 1487.52,
+      "end": 1487.52,
+      "text": "",
+      "chapter": null
+    }
+  ]
+}

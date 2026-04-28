@@ -1,0 +1,9507 @@
+{
+  "source": "pompeii-tour [pompeii-tour].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "pompeii-tour",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/pompeii-tour.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.08,
+      "text": "Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 3.5,
+      "end": 5.44,
+      "text": "Stopped in its tracks by the eruption",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 5.44,
+      "end": 8.3,
+      "text": "of Mount Vesuvius in 79 A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 8.3,
+      "end": 10.48,
+      "text": "Pompeii offers the best look anywhere",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 10.48,
+      "end": 12.54,
+      "text": "at what life in Rome must have been like",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 12.54,
+      "end": 13.82,
+      "text": "2,000 years ago.",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 14.78,
+      "end": 17.44,
+      "text": "An entire city of well-preserved ancient ruins",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 17.44,
+      "end": 19.1,
+      "text": "is yours to explore.",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 21.1,
+      "end": 22.68,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 23.0,
+      "end": 25.76,
+      "text": "Thanks for joining me on a walk through Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 26.24,
+      "end": 28.9,
+      "text": "We'll travel the same streets the ancients did.",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 28.9,
+      "end": 30.96,
+      "text": "See once-thriving businesses",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 30.96,
+      "end": 34.84,
+      "text": "and enter citizens' homes still covered with frescoes.",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 35.48,
+      "end": 37.78,
+      "text": "We'll even see the Pompeians themselves",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 37.78,
+      "end": 41.0,
+      "text": "in the plaster casts of hapless volcano victims",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 41.0,
+      "end": 42.92,
+      "text": "captured in their final moments.",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 43.94,
+      "end": 45.98,
+      "text": "Allow three hours to visit Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 45.98,
+      "end": 49.12,
+      "text": "and perhaps a little extra time to ponder the question",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 49.12,
+      "end": 51.16,
+      "text": "of whether these ancient people",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 51.16,
+      "end": 53.88,
+      "text": "were really that different from each of us.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 56.88,
+      "end": 58.82,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 58.9,
+      "end": 61.7,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 62.2,
+      "end": 62.96,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 63.4,
+      "end": 64.2,
+      "text": "Ciao, Ricardo.",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 64.84,
+      "end": 66.58,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 66.58,
+      "end": 68.68,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 69.08,
+      "end": 73.16,
+      "text": "And my first tip is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 73.64,
+      "end": 76.56,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 76.96,
+      "end": 79.02,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 79.02,
+      "end": 80.12,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 80.64,
+      "end": 82.84,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 82.84,
+      "end": 84.6,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 84.84,
+      "end": 88.2,
+      "text": "There's also tips on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 88.2,
+      "end": 89.84,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 90.46,
+      "end": 90.66,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 90.9,
+      "end": 92.82,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 92.82,
+      "end": 95.76,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 96.3,
+      "end": 96.8,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 97.0,
+      "end": 97.62,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 98.16,
+      "end": 100.5,
+      "text": "And now, let's step into our time machine,",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 100.84,
+      "end": 102.6,
+      "text": "set the dial for the first century,",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 102.6,
+      "end": 104.6,
+      "text": "and off we go to...",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 104.6,
+      "end": 108.3,
+      "text": "The Ancient City of Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 112.4,
+      "end": 113.86,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 114.18,
+      "end": 115.64,
+      "text": "The Porta Marina Entrance.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 117.14,
+      "end": 119.64,
+      "text": "Start at the Porta Marina Entrance,",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 119.86,
+      "end": 121.66,
+      "text": "which is the main entrance to the site.",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 121.66,
+      "end": 124.88,
+      "text": "It's a block from the Pompeii-Scavi train station.",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 125.62,
+      "end": 127.68,
+      "text": "At the site's tourist information window,",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 128.08,
+      "end": 130.2,
+      "text": "pick up the free map and information booklet.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 130.94,
+      "end": 133.74,
+      "text": "Now, buy your ticket and enter Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 134.44,
+      "end": 136.72,
+      "text": "After showing your ticket to the ticket taker,",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 137.22,
+      "end": 139.18,
+      "text": "start your approach up to the site,",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 139.44,
+      "end": 140.9,
+      "text": "there on the hill ahead of you.",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 141.62,
+      "end": 141.96,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 142.42,
+      "end": 143.26,
+      "text": "Thanks, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 143.9,
+      "end": 146.34,
+      "text": "The city of Pompeii was born on that hill,",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 146.56,
+      "end": 148.92,
+      "text": "and we're approaching the original town gate.",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 148.92,
+      "end": 152.96,
+      "text": "Founded around 600 B.C. from Greek and Etruscan roots,",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 153.36,
+      "end": 156.16,
+      "text": "Pompeii eventually became a booming Roman trading city.",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 156.74,
+      "end": 159.48,
+      "text": "Not rich, not poor, it was middle class,",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 159.84,
+      "end": 162.28,
+      "text": "a fine example of typical Roman life.",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 163.18,
+      "end": 165.08,
+      "text": "By the first century A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 165.08,
+      "end": 167.18,
+      "text": "Rome controlled the entire Mediterranean,",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 167.54,
+      "end": 169.26,
+      "text": "making it a kind of free-trade zone,",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 169.52,
+      "end": 171.7,
+      "text": "and Pompeii was a bustling port town.",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 172.64,
+      "end": 175.6,
+      "text": "In fact, before Vesuvius blew and changed the landscape,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 175.6,
+      "end": 177.7,
+      "text": "the sea came right up to the town.",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 177.7,
+      "end": 179.56,
+      "text": "Looking down to the left,",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 179.84,
+      "end": 181.02,
+      "text": "you can see the stone rings",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 181.02,
+      "end": 182.66,
+      "text": "where ships were tied to the dock",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 182.66,
+      "end": 184.2,
+      "text": "just outside the city wall.",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 185.5,
+      "end": 186.3,
+      "text": "Walk up the ramp",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 186.3,
+      "end": 188.54,
+      "text": "and approach the original entrance gate.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 189.48,
+      "end": 191.64,
+      "text": "Notice that the gate has two openings.",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 192.4,
+      "end": 194.94,
+      "text": "Both were left open by day to admit major traffic.",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 195.38,
+      "end": 197.32,
+      "text": "At night, the larger one was closed",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 197.32,
+      "end": 198.54,
+      "text": "for better security.",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 200.04,
+      "end": 201.92,
+      "text": "Pass through the Porta Marina.",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 202.46,
+      "end": 204.16,
+      "text": "When you emerge on the other side,",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 204.3,
+      "end": 205.42,
+      "text": "continue up the street.",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 205.42,
+      "end": 208.76,
+      "text": "Head for the three large stepping stones",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 208.76,
+      "end": 210.08,
+      "text": "in the middle of the road.",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 218.28,
+      "end": 219.38,
+      "text": "Pompeii's Streets",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 219.38,
+      "end": 223.36,
+      "text": "You're entering Pompeii on the same main street",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 223.36,
+      "end": 224.56,
+      "text": "the ancients used.",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 225.56,
+      "end": 228.36,
+      "text": "The basalt stones are the original Roman pavement.",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 229.36,
+      "end": 231.14,
+      "text": "The sidewalks, which were elevated",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 231.14,
+      "end": 232.34,
+      "text": "to hide plumbing underneath,",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 232.34,
+      "end": 234.74,
+      "text": "were paved with bits of broken pots.",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 234.74,
+      "end": 236.78,
+      "text": "It was an ancient form of recycling.",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 237.94,
+      "end": 238.92,
+      "text": "They were also studded",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 238.92,
+      "end": 240.78,
+      "text": "with bits of reflective white marble.",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 241.82,
+      "end": 243.58,
+      "text": "These so-called cat's eyes",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 243.58,
+      "end": 245.84,
+      "text": "helped people get around after dark,",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 246.04,
+      "end": 246.9,
+      "text": "either by moonlight",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 246.9,
+      "end": 248.74,
+      "text": "or with the help of lamps.",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 249.8,
+      "end": 251.52,
+      "text": "The three raised stones",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 251.52,
+      "end": 252.46,
+      "text": "in the middle of the road",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 252.46,
+      "end": 254.48,
+      "text": "were a kind of ancient crosswalk.",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 255.4,
+      "end": 257.58,
+      "text": "Every day, Pompeii's flooded the streets",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 257.58,
+      "end": 259.42,
+      "text": "with gushing water to clean them out.",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 259.42,
+      "end": 262.64,
+      "text": "These stepping stones let pedestrians cross",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 262.64,
+      "end": 264.48,
+      "text": "without getting their sandals wet.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 265.88,
+      "end": 267.48,
+      "text": "Chariots traveling in either direction",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 267.48,
+      "end": 268.62,
+      "text": "could straddle the stones.",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 269.36,
+      "end": 271.96,
+      "text": "Roman chariots all had standard-size axles.",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 273.12,
+      "end": 274.84,
+      "text": "A street with a single stepping stone",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 274.84,
+      "end": 277.2,
+      "text": "in a road meant it was a one-way street.",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 278.0,
+      "end": 279.48,
+      "text": "A pair of stones indicates",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 279.48,
+      "end": 280.98,
+      "text": "an ordinary two-way lane,",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 281.36,
+      "end": 283.22,
+      "text": "and three stones, like this,",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 283.54,
+      "end": 285.54,
+      "text": "signifies a major thoroughfare.",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 285.54,
+      "end": 288.4,
+      "text": "Continue straight ahead.",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 288.88,
+      "end": 290.32,
+      "text": "Don your mental toga.",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 290.82,
+      "end": 292.36,
+      "text": "Mine's purple with white trim.",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 292.78,
+      "end": 293.92,
+      "text": "And enter the city",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 293.92,
+      "end": 295.5,
+      "text": "as the Romans once did.",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 296.0,
+      "end": 297.4,
+      "text": "Roman, Roman, Roman.",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 298.1,
+      "end": 299.6,
+      "text": "The road opens up",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 299.6,
+      "end": 301.54,
+      "text": "into the spacious main square.",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 302.26,
+      "end": 303.58,
+      "text": "This is the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 304.36,
+      "end": 305.62,
+      "text": "Stand at the near end",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 305.62,
+      "end": 306.96,
+      "text": "of this rectangular space",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 306.96,
+      "end": 308.3,
+      "text": "and look north",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 308.3,
+      "end": 310.0,
+      "text": "toward Mount Vesuvius.",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 310.82,
+      "end": 311.84,
+      "text": "Take in the scene,",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 311.84,
+      "end": 313.56,
+      "text": "the open space,",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 314.06,
+      "end": 314.6,
+      "text": "the ruins,",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 315.2,
+      "end": 316.16,
+      "text": "and the volcano",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 316.16,
+      "end": 317.54,
+      "text": "in the distance.",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 330.18,
+      "end": 331.36,
+      "text": "The Forum",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 331.36,
+      "end": 334.24,
+      "text": "Pompeii's commercial,",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 334.46,
+      "end": 334.7,
+      "text": "religious,",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 334.88,
+      "end": 336.02,
+      "text": "and political center,",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 336.4,
+      "end": 337.26,
+      "text": "the Forum stands",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 337.26,
+      "end": 338.08,
+      "text": "at the intersection",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 338.08,
+      "end": 339.94,
+      "text": "of the city's two main streets.",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 339.94,
+      "end": 342.3,
+      "text": "While this main square",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 342.3,
+      "end": 344.12,
+      "text": "is the most ruined part of Pompeii,",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 344.5,
+      "end": 345.86,
+      "text": "it's grand nevertheless.",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 347.58,
+      "end": 348.38,
+      "text": "Picture Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 348.38,
+      "end": 349.92,
+      "text": "in its first-century heyday,",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 350.14,
+      "end": 351.62,
+      "text": "population 20,000.",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 352.66,
+      "end": 353.5,
+      "text": "Pompeii's citizens,",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 353.76,
+      "end": 355.06,
+      "text": "wearing togas and tunics,",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 355.46,
+      "end": 356.02,
+      "text": "gathered here",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 356.02,
+      "end": 356.8,
+      "text": "in the main square",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 356.8,
+      "end": 357.38,
+      "text": "to shop,",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 357.62,
+      "end": 358.16,
+      "text": "do business,",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 358.44,
+      "end": 359.72,
+      "text": "and socialize.",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 360.82,
+      "end": 362.36,
+      "text": "The piazza was surrounded",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 362.36,
+      "end": 363.64,
+      "text": "by two-story buildings",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 363.64,
+      "end": 364.64,
+      "text": "on all sides.",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 365.46,
+      "end": 366.2,
+      "text": "The pedestals",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 366.2,
+      "end": 366.98,
+      "text": "that lined the square",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 366.98,
+      "end": 368.0,
+      "text": "once held statues,",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 368.48,
+      "end": 369.5,
+      "text": "now safely displayed",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 369.5,
+      "end": 370.14,
+      "text": "in the museum",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 370.14,
+      "end": 370.92,
+      "text": "in Naples.",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 371.9,
+      "end": 372.78,
+      "text": "At the far end",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 372.78,
+      "end": 373.28,
+      "text": "of the square",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 373.28,
+      "end": 375.16,
+      "text": "stands the Temple of Jupiter,",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 375.44,
+      "end": 376.46,
+      "text": "King of all the gods.",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 377.24,
+      "end": 377.76,
+      "text": "It's marked",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 377.76,
+      "end": 378.74,
+      "text": "by a half-dozen",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 378.74,
+      "end": 379.52,
+      "text": "ruined columns",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 379.52,
+      "end": 380.98,
+      "text": "atop a stair-step base.",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 381.88,
+      "end": 382.68,
+      "text": "People came here",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 382.68,
+      "end": 383.46,
+      "text": "to make offerings.",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 384.22,
+      "end": 384.8,
+      "text": "You might be able",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 384.8,
+      "end": 385.38,
+      "text": "to make out",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 385.38,
+      "end": 387.12,
+      "text": "Jupiter's little white marble head",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 387.12,
+      "end": 388.02,
+      "text": "at the center rear",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 388.02,
+      "end": 388.74,
+      "text": "of the temple.",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 389.84,
+      "end": 390.8,
+      "text": "At the near end",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 390.8,
+      "end": 391.26,
+      "text": "of the square,",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 391.5,
+      "end": 392.04,
+      "text": "just behind",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 392.04,
+      "end": 392.72,
+      "text": "where you're standing,",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 392.98,
+      "end": 393.76,
+      "text": "is the Curia,",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 393.98,
+      "end": 394.74,
+      "text": "or City Hall.",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 395.58,
+      "end": 396.84,
+      "text": "Like many Roman buildings,",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 397.18,
+      "end": 397.84,
+      "text": "it was built",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 397.84,
+      "end": 398.7,
+      "text": "with brick and mortar,",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 399.02,
+      "end": 399.68,
+      "text": "then covered",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 399.68,
+      "end": 400.72,
+      "text": "with a marble veneer.",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 401.86,
+      "end": 402.58,
+      "text": "To your left,",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 402.68,
+      "end": 403.86,
+      "text": "as you face Vesuvius,",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 404.16,
+      "end": 405.34,
+      "text": "is the Basilica,",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 405.58,
+      "end": 406.36,
+      "text": "or courthouse.",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 406.82,
+      "end": 407.38,
+      "text": "It's filled",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 407.38,
+      "end": 408.42,
+      "text": "with stubby columns.",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 410.08,
+      "end": 410.76,
+      "text": "Since Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 410.76,
+      "end": 412.18,
+      "text": "was a typical Roman town,",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 412.4,
+      "end": 413.5,
+      "text": "it has the same layout",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 413.5,
+      "end": 414.22,
+      "text": "and components",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 414.22,
+      "end": 414.9,
+      "text": "that you'd find",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 414.9,
+      "end": 416.16,
+      "text": "in any Roman city.",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 416.72,
+      "end": 417.26,
+      "text": "Basilica,",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 417.5,
+      "end": 417.82,
+      "text": "Curia,",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 418.02,
+      "end": 418.32,
+      "text": "temples,",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 418.54,
+      "end": 418.82,
+      "text": "shops,",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 418.98,
+      "end": 419.84,
+      "text": "an axis of roads",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 419.84,
+      "end": 420.84,
+      "text": "and commercial buildings,",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 421.08,
+      "end": 421.72,
+      "text": "all centered",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 421.72,
+      "end": 423.0,
+      "text": "on its main square,",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 423.26,
+      "end": 423.82,
+      "text": "or forum.",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 424.88,
+      "end": 425.52,
+      "text": "Even the power",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 425.52,
+      "end": 426.06,
+      "text": "of the people",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 426.06,
+      "end": 427.26,
+      "text": "was expressed right here,",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 427.36,
+      "end": 428.02,
+      "text": "since this is where",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 428.02,
+      "end": 429.04,
+      "text": "they gathered to vote.",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 430.08,
+      "end": 431.08,
+      "text": "With 20,000",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 431.08,
+      "end": 432.1,
+      "text": "prosperous citizens",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 432.1,
+      "end": 433.56,
+      "text": "and brilliant white buildings",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 433.56,
+      "end": 434.88,
+      "text": "of ground marble stucco,",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 435.34,
+      "end": 436.94,
+      "text": "Pompeii was an impressive town",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 436.94,
+      "end": 438.1,
+      "text": "with a bright future.",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 439.2,
+      "end": 439.82,
+      "text": "At least,",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 439.94,
+      "end": 440.76,
+      "text": "so it seemed",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 440.76,
+      "end": 441.96,
+      "text": "as the sun rose",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 441.96,
+      "end": 443.36,
+      "text": "on August 24,",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 443.98,
+      "end": 445.88,
+      "text": "79 A.D.",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 446.44,
+      "end": 448.26,
+      "text": "He said ominously,",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 448.76,
+      "end": 449.88,
+      "text": "To appreciate",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 449.88,
+      "end": 451.38,
+      "text": "the catastrophic event",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 451.38,
+      "end": 452.48,
+      "text": "that buried Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 452.48,
+      "end": 453.2,
+      "text": "in an instant,",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 453.76,
+      "end": 454.52,
+      "text": "look beyond",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 454.52,
+      "end": 455.52,
+      "text": "the Temple of Jupiter",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 455.52,
+      "end": 457.2,
+      "text": "into the hazy distance",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 457.2,
+      "end": 459.12,
+      "text": "to Mount Vesuvius.",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 465.62,
+      "end": 466.98,
+      "text": "Mount Vesuvius",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 466.98,
+      "end": 469.58,
+      "text": "Five miles to the north",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 469.58,
+      "end": 470.24,
+      "text": "of Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 470.24,
+      "end": 471.36,
+      "text": "looms the ominous",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 471.36,
+      "end": 472.86,
+      "text": "backstory to this site,",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 473.34,
+      "end": 474.32,
+      "text": "Mount Vesuvius.",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 475.64,
+      "end": 476.82,
+      "text": "Mentally draw a triangle",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 476.82,
+      "end": 477.52,
+      "text": "up from the two",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 477.52,
+      "end": 478.34,
+      "text": "remaining peaks",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 478.34,
+      "end": 479.04,
+      "text": "to reconstruct",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 479.04,
+      "end": 480.5,
+      "text": "the original cone shape",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 480.5,
+      "end": 481.08,
+      "text": "of the mountain",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 481.08,
+      "end": 482.4,
+      "text": "before it literally",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 482.4,
+      "end": 483.38,
+      "text": "blew its top.",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 484.52,
+      "end": 485.3,
+      "text": "At about noon",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 485.3,
+      "end": 486.36,
+      "text": "on August 24,",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 486.68,
+      "end": 488.12,
+      "text": "79 A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 488.12,
+      "end": 489.54,
+      "text": "Mount Vesuvius erupted,",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 489.88,
+      "end": 491.08,
+      "text": "sending a mushroom cloud",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 491.08,
+      "end": 492.26,
+      "text": "of ash, dust,",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 492.46,
+      "end": 493.2,
+      "text": "cinders, and rocks",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 493.2,
+      "end": 494.12,
+      "text": "twelve miles",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 494.12,
+      "end": 494.96,
+      "text": "into the air.",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 496.28,
+      "end": 497.72,
+      "text": "Pompeians were astounded.",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 498.6,
+      "end": 499.54,
+      "text": "Despite the rumblings",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 499.54,
+      "end": 499.98,
+      "text": "they'd heard",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 499.98,
+      "end": 500.92,
+      "text": "for several days,",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 501.18,
+      "end": 502.02,
+      "text": "they had no idea",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 502.02,
+      "end": 502.5,
+      "text": "they were living",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 502.5,
+      "end": 503.3,
+      "text": "under a volcano,",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 503.66,
+      "end": 504.42,
+      "text": "since Vesuvius",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 504.42,
+      "end": 505.24,
+      "text": "hadn't erupted",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 505.24,
+      "end": 506.36,
+      "text": "for 1,200 years.",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 507.4,
+      "end": 508.34,
+      "text": "Imagine the wonder,",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 508.6,
+      "end": 509.34,
+      "text": "then the horror,",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 509.34,
+      "end": 510.72,
+      "text": "as the column of smoke",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 510.72,
+      "end": 511.6,
+      "text": "roared upward.",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 512.48,
+      "end": 513.28,
+      "text": "It spewed for",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 513.28,
+      "end": 514.88,
+      "text": "18 hours straight.",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 515.48,
+      "end": 516.24,
+      "text": "As winds blew",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 516.24,
+      "end": 517.34,
+      "text": "the clouds southward,",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 517.56,
+      "end": 518.54,
+      "text": "the white-gray ash",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 518.54,
+      "end": 519.36,
+      "text": "began to fall",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 519.36,
+      "end": 520.3,
+      "text": "over Pompeii,",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 520.86,
+      "end": 522.08,
+      "text": "some like hailstones,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 522.44,
+      "end": 523.18,
+      "text": "some like rain,",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 523.62,
+      "end": 524.88,
+      "text": "some falling softly",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 524.88,
+      "end": 525.76,
+      "text": "like snow.",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 527.14,
+      "end": 527.84,
+      "text": "As the debris",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 527.84,
+      "end": 528.52,
+      "text": "accumulated,",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 528.84,
+      "end": 529.74,
+      "text": "it collapsed roofs",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 529.74,
+      "end": 530.72,
+      "text": "and wooden floors,",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 530.86,
+      "end": 531.9,
+      "text": "but left the walls",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 531.9,
+      "end": 532.44,
+      "text": "standing.",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 533.42,
+      "end": 534.24,
+      "text": "In a few hours,",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 534.6,
+      "end": 535.48,
+      "text": "everything was buried",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 535.48,
+      "end": 536.54,
+      "text": "under a suffocating",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 536.54,
+      "end": 537.76,
+      "text": "blanket of fine powder.",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 537.76,
+      "end": 539.62,
+      "text": "Many Pompeians",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 539.62,
+      "end": 540.62,
+      "text": "escaped in time,",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 540.94,
+      "end": 541.48,
+      "text": "but the eruption",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 541.48,
+      "end": 542.66,
+      "text": "left 2,000",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 542.66,
+      "end": 543.28,
+      "text": "of the city's",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 543.28,
+      "end": 544.44,
+      "text": "20,000 residents",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 544.44,
+      "end": 545.26,
+      "text": "entombed.",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 546.18,
+      "end": 547.26,
+      "text": "The next morning,",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 547.36,
+      "end": 548.56,
+      "text": "Vesuvius struck again.",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 548.92,
+      "end": 549.82,
+      "text": "Its rising plume",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 549.82,
+      "end": 551.16,
+      "text": "became a deadly torrent,",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 551.3,
+      "end": 551.98,
+      "text": "falling to earth,",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 552.12,
+      "end": 552.86,
+      "text": "picking up speed",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 552.86,
+      "end": 553.4,
+      "text": "as it went,",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 553.52,
+      "end": 554.34,
+      "text": "creating a cloud",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 554.34,
+      "end": 554.82,
+      "text": "of ash,",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 554.96,
+      "end": 555.24,
+      "text": "pumice,",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 555.34,
+      "end": 556.04,
+      "text": "and gas.",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 556.98,
+      "end": 558.56,
+      "text": "The red-hot avalanche,",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 558.62,
+      "end": 559.94,
+      "text": "a pyroclastic flow,",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 560.16,
+      "end": 561.1,
+      "text": "sped down the side",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 561.1,
+      "end": 561.5,
+      "text": "of the mountain",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 561.5,
+      "end": 563.2,
+      "text": "at nearly 100 miles an hour.",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 564.2,
+      "end": 564.98,
+      "text": "While fortunately",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 564.98,
+      "end": 565.98,
+      "text": "it missed Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 565.98,
+      "end": 566.58,
+      "text": "this time,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 566.74,
+      "end": 567.38,
+      "text": "it engulfed",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 567.38,
+      "end": 568.68,
+      "text": "the city of Herculaneum",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 568.68,
+      "end": 569.7,
+      "text": "four miles away,",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 570.06,
+      "end": 570.6,
+      "text": "burying it",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 570.6,
+      "end": 571.64,
+      "text": "in nearly 60 feet",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 571.64,
+      "end": 572.34,
+      "text": "of hot mud",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 572.34,
+      "end": 572.94,
+      "text": "which cooled",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 572.94,
+      "end": 573.78,
+      "text": "into stone.",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 575.14,
+      "end": 576.14,
+      "text": "For archaeologists,",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 576.36,
+      "end": 576.8,
+      "text": "the eruption",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 576.8,
+      "end": 578.14,
+      "text": "was a shake-and-bake",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 578.14,
+      "end": 578.82,
+      "text": "windfall.",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 579.66,
+      "end": 580.66,
+      "text": "Pompeii lay buried",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 580.66,
+      "end": 581.28,
+      "text": "and forgotten",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 581.28,
+      "end": 582.54,
+      "text": "until it was rediscovered",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 582.54,
+      "end": 583.66,
+      "text": "in the 1600s.",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 584.7,
+      "end": 585.66,
+      "text": "Excavations began",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 585.66,
+      "end": 586.88,
+      "text": "in 1748,",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 587.26,
+      "end": 588.42,
+      "text": "unearthing a ghost town",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 588.42,
+      "end": 589.3,
+      "text": "unchanged",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 589.3,
+      "end": 590.32,
+      "text": "since that day",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 590.32,
+      "end": 591.76,
+      "text": "in August of 79,",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 592.54,
+      "end": 593.34,
+      "text": "when Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 593.34,
+      "end": 594.9,
+      "text": "was frozen in time.",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 594.9,
+      "end": 596.6,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 596.82,
+      "end": 597.6,
+      "text": "Mount Vesuvius",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 597.6,
+      "end": 599.38,
+      "text": "is still an active volcano",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 599.38,
+      "end": 600.58,
+      "text": "having last erupted",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 600.58,
+      "end": 601.72,
+      "text": "in 1944.",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 602.88,
+      "end": 604.2,
+      "text": "Now let's continue",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 604.2,
+      "end": 605.78,
+      "text": "looking at Pompeii's forum.",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 606.44,
+      "end": 607.94,
+      "text": "As you face Vesuvius,",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 608.3,
+      "end": 609.0,
+      "text": "the basilica",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 609.0,
+      "end": 610.08,
+      "text": "is to your left.",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 610.6,
+      "end": 612.24,
+      "text": "It's the rectangular space",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 612.24,
+      "end": 613.22,
+      "text": "lined with stumps",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 613.22,
+      "end": 613.84,
+      "text": "of columns.",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 614.66,
+      "end": 616.08,
+      "text": "Step inside the basilica",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 616.08,
+      "end": 617.22,
+      "text": "and see the layout.",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 617.22,
+      "end": 617.22,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 624.9,
+      "end": 626.26,
+      "text": "The basilica",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 626.26,
+      "end": 628.88,
+      "text": "Pompeii's basilica",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 628.88,
+      "end": 630.06,
+      "text": "was a first-century",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 630.06,
+      "end": 631.1,
+      "text": "palace of justice.",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 632.16,
+      "end": 633.16,
+      "text": "This ancient law court",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 633.16,
+      "end": 634.38,
+      "text": "has the same floor plan",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 634.38,
+      "end": 635.08,
+      "text": "later adopted",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 635.08,
+      "end": 636.4,
+      "text": "by many Christian churches,",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 636.7,
+      "end": 637.76,
+      "text": "which are also called",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 637.76,
+      "end": 638.56,
+      "text": "basilicas.",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 639.32,
+      "end": 640.82,
+      "text": "The big central hall,",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 641.02,
+      "end": 641.54,
+      "text": "or nave,",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 641.76,
+      "end": 643.3,
+      "text": "is flanked by rows of columns",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 643.3,
+      "end": 644.44,
+      "text": "marking off narrower",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 644.44,
+      "end": 645.36,
+      "text": "side aisles.",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 646.64,
+      "end": 648.02,
+      "text": "Notice that the column stumps",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 648.02,
+      "end": 649.64,
+      "text": "are all about the same height.",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 650.34,
+      "end": 651.44,
+      "text": "These were not ruined",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 651.44,
+      "end": 652.26,
+      "text": "by the volcano.",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 652.26,
+      "end": 652.82,
+      "text": "Rather,",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 653.14,
+      "end": 654.14,
+      "text": "they were left unfinished",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 654.14,
+      "end": 654.84,
+      "text": "at this height",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 654.84,
+      "end": 655.98,
+      "text": "when Vesuvius blew.",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 656.92,
+      "end": 658.0,
+      "text": "In 79 AD,",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 658.22,
+      "end": 658.76,
+      "text": "the basilica",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 658.76,
+      "end": 659.42,
+      "text": "was in the midst",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 659.42,
+      "end": 660.72,
+      "text": "of a rebuilding project,",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 660.9,
+      "end": 661.76,
+      "text": "having been damaged",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 661.76,
+      "end": 663.08,
+      "text": "17 years earlier",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 663.08,
+      "end": 664.4,
+      "text": "when Pompeii was rattled",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 664.4,
+      "end": 665.74,
+      "text": "by a severe earthquake.",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 666.42,
+      "end": 667.5,
+      "text": "The half-built columns",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 667.5,
+      "end": 668.78,
+      "text": "show off the technology",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 668.78,
+      "end": 669.42,
+      "text": "of the day.",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 670.34,
+      "end": 671.06,
+      "text": "Uniform bricks",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 671.06,
+      "end": 671.56,
+      "text": "were stacked",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 671.56,
+      "end": 673.02,
+      "text": "around a cylindrical core.",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 674.04,
+      "end": 674.7,
+      "text": "Once finished,",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 674.94,
+      "end": 675.82,
+      "text": "they would have been coated",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 675.82,
+      "end": 677.08,
+      "text": "not with pure marble,",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 677.46,
+      "end": 678.42,
+      "text": "but with stucco",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 678.42,
+      "end": 679.7,
+      "text": "made of marble dust,",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 680.04,
+      "end": 681.06,
+      "text": "designed to simulate",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 681.06,
+      "end": 682.0,
+      "text": "marble columns.",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 683.2,
+      "end": 684.72,
+      "text": "This was a cost-cutting method",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 684.72,
+      "end": 685.94,
+      "text": "found throughout Pompeii",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 685.94,
+      "end": 686.9,
+      "text": "and throughout",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 686.9,
+      "end": 687.66,
+      "text": "the Roman Empire.",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 688.64,
+      "end": 689.36,
+      "text": "On the other hand,",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 689.62,
+      "end": 690.86,
+      "text": "the basilica's sidewalls",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 690.86,
+      "end": 692.46,
+      "text": "did have real marble panels.",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 692.86,
+      "end": 693.6,
+      "text": "You can still see",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 693.6,
+      "end": 694.58,
+      "text": "some traces today.",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 695.94,
+      "end": 697.18,
+      "text": "Besides the earthquake",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 697.18,
+      "end": 697.88,
+      "text": "and the eruption,",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 698.28,
+      "end": 699.0,
+      "text": "Pompeii's buildings",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 699.0,
+      "end": 700.42,
+      "text": "have suffered other ravages",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 700.42,
+      "end": 701.34,
+      "text": "over the years.",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 702.14,
+      "end": 703.88,
+      "text": "There were Spanish plunderers",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 703.88,
+      "end": 704.64,
+      "text": "around 1800,",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 705.42,
+      "end": 707.04,
+      "text": "19th-century souvenir hunters,",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 707.84,
+      "end": 708.86,
+      "text": "World War II bombs,",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 709.66,
+      "end": 710.78,
+      "text": "destructive vegetation,",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 710.78,
+      "end": 712.22,
+      "text": "and another earthquake",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 712.22,
+      "end": 713.1,
+      "text": "in 1980.",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 714.1,
+      "end": 715.52,
+      "text": "The fact that the entire city",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 715.52,
+      "end": 716.52,
+      "text": "was covered by the eruption",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 716.52,
+      "end": 717.74,
+      "text": "of 79 A.D.",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 717.74,
+      "end": 719.52,
+      "text": "actually helped preserve it,",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 719.88,
+      "end": 721.36,
+      "text": "saving it from the 6th-century",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 721.36,
+      "end": 722.72,
+      "text": "barbarians who plundered",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 722.72,
+      "end": 723.96,
+      "text": "many other Roman towns",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 723.96,
+      "end": 725.7,
+      "text": "into literal oblivion.",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 727.16,
+      "end": 728.56,
+      "text": "Exit the basilica",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 728.56,
+      "end": 730.06,
+      "text": "and cross the square.",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 730.86,
+      "end": 732.06,
+      "text": "On the far side,",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 732.48,
+      "end": 734.4,
+      "text": "find where the city's main street",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 734.4,
+      "end": 735.38,
+      "text": "hits the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 735.38,
+      "end": 738.4,
+      "text": "Looking down via Apandanza,",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 738.72,
+      "end": 740.32,
+      "text": "which stretches into the distance,",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 740.86,
+      "end": 741.82,
+      "text": "you get a sense",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 741.82,
+      "end": 743.56,
+      "text": "of the extent of this city.",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 743.56,
+      "end": 767.1,
+      "text": "Via Abondanza",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 767.1,
+      "end": 770.08,
+      "text": "Pompeii's main street,",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 770.24,
+      "end": 770.98,
+      "text": "lined with shops,",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 771.2,
+      "end": 772.1,
+      "text": "bars, and restaurants,",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 772.38,
+      "end": 774.18,
+      "text": "was a lively pedestrian zone.",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 774.94,
+      "end": 775.94,
+      "text": "The streets were jammed",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 775.94,
+      "end": 776.56,
+      "text": "with customers",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 776.56,
+      "end": 778.1,
+      "text": "from sunup to sundown.",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 779.38,
+      "end": 780.24,
+      "text": "Pompeii was not",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 780.24,
+      "end": 781.42,
+      "text": "a quiet bedroom community.",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 781.78,
+      "end": 782.4,
+      "text": "It was a place",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 782.4,
+      "end": 783.62,
+      "text": "for action and shopping.",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 784.18,
+      "end": 785.44,
+      "text": "It was tacky and gritty.",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 785.94,
+      "end": 787.24,
+      "text": "There were no posh neighborhoods.",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 787.86,
+      "end": 789.22,
+      "text": "Rich and poor mixed it up",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 789.22,
+      "end": 790.78,
+      "text": "as elegant houses existed",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 790.78,
+      "end": 791.72,
+      "text": "side by side",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 791.72,
+      "end": 792.74,
+      "text": "with simple homes.",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 793.54,
+      "end": 794.58,
+      "text": "The city served",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 794.58,
+      "end": 795.72,
+      "text": "its 20,000 residents",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 795.72,
+      "end": 797.26,
+      "text": "with some 40 bakeries,",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 797.46,
+      "end": 798.3,
+      "text": "30 brothels,",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 798.4,
+      "end": 799.82,
+      "text": "and 130 bars,",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 800.0,
+      "end": 800.98,
+      "text": "restaurants, and hotels.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 802.14,
+      "end": 803.06,
+      "text": "At the point",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 803.06,
+      "end": 804.12,
+      "text": "where Via Abondanza",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 804.12,
+      "end": 804.94,
+      "text": "meets the Forum,",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 805.34,
+      "end": 806.44,
+      "text": "find three stones",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 806.44,
+      "end": 807.66,
+      "text": "jutting up from the pavement.",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 808.5,
+      "end": 809.96,
+      "text": "These beaver-teeth stones",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 809.96,
+      "end": 811.18,
+      "text": "are traffic barriers",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 811.18,
+      "end": 812.28,
+      "text": "that kept chariots",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 812.28,
+      "end": 812.8,
+      "text": "from entering",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 812.8,
+      "end": 814.16,
+      "text": "the pedestrian-only street.",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 815.3,
+      "end": 816.68,
+      "text": "On most of Pompeii's streets,",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 816.9,
+      "end": 818.18,
+      "text": "chariots vied with shoppers,",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 818.48,
+      "end": 819.56,
+      "text": "but here the emphasis",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 819.56,
+      "end": 821.3,
+      "text": "was on making a pedestrian mall",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 821.3,
+      "end": 822.74,
+      "text": "for shoppers and nightlife.",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 823.68,
+      "end": 824.34,
+      "text": "Ancient Romans,",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 824.34,
+      "end": 825.82,
+      "text": "like modern-day Italians,",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 825.98,
+      "end": 826.64,
+      "text": "knew the beauties",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 826.64,
+      "end": 827.74,
+      "text": "of making their towns",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 827.74,
+      "end": 828.88,
+      "text": "pedestrian-friendly.",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 830.0,
+      "end": 830.92,
+      "text": "On the square,",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 831.04,
+      "end": 831.68,
+      "text": "just to the left",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 831.68,
+      "end": 832.68,
+      "text": "of Via Abondanza,",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 833.04,
+      "end": 833.92,
+      "text": "take a close look",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 833.92,
+      "end": 834.5,
+      "text": "at the dark,",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 834.62,
+      "end": 835.6,
+      "text": "travertine column",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 835.6,
+      "end": 837.08,
+      "text": "standing next to a white one.",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 838.02,
+      "end": 839.3,
+      "text": "Notice that the marble drums",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 839.3,
+      "end": 840.22,
+      "text": "of the white column",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 840.22,
+      "end": 841.32,
+      "text": "are not chiseled",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 841.32,
+      "end": 842.42,
+      "text": "entirely round.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 843.1,
+      "end": 844.44,
+      "text": "Another construction project",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 844.44,
+      "end": 845.44,
+      "text": "left unfinished",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 845.44,
+      "end": 846.6,
+      "text": "when Vesuvius",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 846.6,
+      "end": 848.68,
+      "text": "messed up everyone's plans.",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 848.68,
+      "end": 850.88,
+      "text": "This tour will end",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 850.88,
+      "end": 851.44,
+      "text": "at the theater",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 851.44,
+      "end": 852.7,
+      "text": "a few blocks down",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 852.7,
+      "end": 853.92,
+      "text": "via Abondanza",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 853.92,
+      "end": 854.98,
+      "text": "after making",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 854.98,
+      "end": 855.94,
+      "text": "a big loop.",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 856.66,
+      "end": 857.48,
+      "text": "Now head toward",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 857.48,
+      "end": 858.46,
+      "text": "Mount Vesuvius,",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 858.72,
+      "end": 859.66,
+      "text": "cutting diagonally",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 859.66,
+      "end": 860.58,
+      "text": "across the Forum.",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 861.14,
+      "end": 861.8,
+      "text": "To the left",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 861.8,
+      "end": 862.86,
+      "text": "of the Temple of Jupiter",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 862.86,
+      "end": 863.96,
+      "text": "is the granary.",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 863.96,
+      "end": 870.44,
+      "text": "The Forum Granary",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 870.44,
+      "end": 872.96,
+      "text": "A substantial stretch",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 872.96,
+      "end": 873.58,
+      "text": "of the west side",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 873.58,
+      "end": 874.06,
+      "text": "of the Forum",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 874.06,
+      "end": 874.9,
+      "text": "was the granary",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 874.9,
+      "end": 876.34,
+      "text": "and ancient produce market.",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 877.02,
+      "end": 877.3,
+      "text": "Today,",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 877.48,
+      "end": 878.18,
+      "text": "this warehouses",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 878.18,
+      "end": 879.5,
+      "text": "thousands of artifacts",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 879.5,
+      "end": 881.12,
+      "text": "excavated from Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 881.64,
+      "end": 883.0,
+      "text": "You'll see lots of crockery,",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 883.26,
+      "end": 883.58,
+      "text": "pots,",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 883.78,
+      "end": 884.14,
+      "text": "pans,",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 884.32,
+      "end": 884.76,
+      "text": "jugs,",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 884.9,
+      "end": 885.72,
+      "text": "containers used",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 885.72,
+      "end": 886.8,
+      "text": "for transporting oil",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 886.8,
+      "end": 887.32,
+      "text": "and wine.",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 887.82,
+      "end": 888.6,
+      "text": "You'll also see",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 888.6,
+      "end": 889.4,
+      "text": "a couple casts",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 889.4,
+      "end": 890.18,
+      "text": "of victims,",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 890.42,
+      "end": 891.26,
+      "text": "including a dog,",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 891.52,
+      "end": 892.28,
+      "text": "of the eruption.",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 892.28,
+      "end": 893.72,
+      "text": "These casts",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 893.72,
+      "end": 894.82,
+      "text": "show Pompeians",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 894.82,
+      "end": 895.88,
+      "text": "eerily captured",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 895.88,
+      "end": 897.18,
+      "text": "in their last moments,",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 897.66,
+      "end": 898.74,
+      "text": "in fetal position,",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 899.24,
+      "end": 900.54,
+      "text": "hands covering their mouths",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 900.54,
+      "end": 902.02,
+      "text": "as they gasped for air.",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 902.66,
+      "end": 904.08,
+      "text": "They were quickly suffocated",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 904.08,
+      "end": 905.8,
+      "text": "by a superheated avalanche",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 905.8,
+      "end": 907.02,
+      "text": "of gas and ash,",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 907.22,
+      "end": 907.84,
+      "text": "and their bodies",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 907.84,
+      "end": 908.54,
+      "text": "were encased",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 908.54,
+      "end": 909.78,
+      "text": "in volcanic debris.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 910.52,
+      "end": 911.52,
+      "text": "While excavating,",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 911.86,
+      "end": 912.9,
+      "text": "modern archaeologists",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 912.9,
+      "end": 914.46,
+      "text": "detected hollow spaces",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 914.46,
+      "end": 915.2,
+      "text": "underfoot,",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 915.32,
+      "end": 916.26,
+      "text": "created when the victims'",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 916.26,
+      "end": 917.64,
+      "text": "bodies decomposed.",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 918.26,
+      "end": 919.24,
+      "text": "By gently filling",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 919.24,
+      "end": 920.68,
+      "text": "these holes with plaster,",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 921.04,
+      "end": 921.82,
+      "text": "the archaeologists",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 921.82,
+      "end": 922.6,
+      "text": "were able to create",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 922.6,
+      "end": 924.16,
+      "text": "molds of the Pompeians",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 924.16,
+      "end": 924.78,
+      "text": "who were caught",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 924.78,
+      "end": 925.66,
+      "text": "in the disaster.",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 926.84,
+      "end": 927.5,
+      "text": "If you like,",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 927.72,
+      "end": 928.76,
+      "text": "pause your audio guide",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 928.76,
+      "end": 929.86,
+      "text": "for a closer look",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 929.86,
+      "end": 930.78,
+      "text": "at these molds",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 930.78,
+      "end": 932.12,
+      "text": "and of the artifacts.",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 933.18,
+      "end": 933.84,
+      "text": "A few steps",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 933.84,
+      "end": 934.38,
+      "text": "to the left",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 934.38,
+      "end": 935.0,
+      "text": "of the granary",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 935.0,
+      "end": 936.56,
+      "text": "is a tiny alcove.",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 936.68,
+      "end": 937.18,
+      "text": "It's called",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 937.18,
+      "end": 938.64,
+      "text": "the Mensa Ponderaria.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 939.2,
+      "end": 940.28,
+      "text": "It was a counter",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 940.28,
+      "end": 941.86,
+      "text": "with the standard units,",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 942.18,
+      "end": 942.94,
+      "text": "like a liter",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 942.94,
+      "end": 943.88,
+      "text": "or a gallon,",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 944.28,
+      "end": 944.92,
+      "text": "used to check",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 944.92,
+      "end": 945.98,
+      "text": "the quantities sold",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 945.98,
+      "end": 946.56,
+      "text": "of liquid",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 946.56,
+      "end": 947.9,
+      "text": "and solid food",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 947.9,
+      "end": 949.28,
+      "text": "here in the forum.",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 949.28,
+      "end": 950.98,
+      "text": "And just to the right",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 950.98,
+      "end": 951.56,
+      "text": "of the granary",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 951.56,
+      "end": 952.7,
+      "text": "is the remains",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 952.7,
+      "end": 954.1,
+      "text": "of a public toilet.",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 955.26,
+      "end": 956.04,
+      "text": "Peeking into this",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 956.04,
+      "end": 956.6,
+      "text": "little room,",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 956.72,
+      "end": 957.42,
+      "text": "you can imagine",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 957.42,
+      "end": 958.42,
+      "text": "the many seats,",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 958.72,
+      "end": 959.52,
+      "text": "lack of privacy,",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 959.96,
+      "end": 960.72,
+      "text": "and constant",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 960.72,
+      "end": 961.6,
+      "text": "flushing stream",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 961.6,
+      "end": 962.78,
+      "text": "running through the room.",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 963.62,
+      "end": 964.6,
+      "text": "Exit the forum",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 964.6,
+      "end": 966.36,
+      "text": "by walking across it again",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 966.36,
+      "end": 967.4,
+      "text": "in front of the Temple",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 967.4,
+      "end": 967.9,
+      "text": "of Jupiter.",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 968.76,
+      "end": 969.56,
+      "text": "Turn left",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 969.56,
+      "end": 970.94,
+      "text": "to go under the arch",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 970.94,
+      "end": 972.12,
+      "text": "and leave the square.",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 972.94,
+      "end": 973.66,
+      "text": "In the road",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 973.66,
+      "end": 974.74,
+      "text": "are more of those",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 974.74,
+      "end": 975.74,
+      "text": "beaver-teeth",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 975.74,
+      "end": 976.7,
+      "text": "traffic blocks.",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 976.7,
+      "end": 977.98,
+      "text": "On the pillar",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 977.98,
+      "end": 978.7,
+      "text": "to the right,",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 979.12,
+      "end": 979.82,
+      "text": "look for the",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 979.82,
+      "end": 981.16,
+      "text": "pedestrian-only",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 981.16,
+      "end": 982.02,
+      "text": "road sign.",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 982.68,
+      "end": 983.74,
+      "text": "It shows two guys",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 983.74,
+      "end": 984.8,
+      "text": "carrying an amphora",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 984.8,
+      "end": 986.02,
+      "text": "or ancient jug.",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 986.72,
+      "end": 987.68,
+      "text": "Keep going past",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 987.68,
+      "end": 988.74,
+      "text": "the modern cafeteria",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 988.74,
+      "end": 989.66,
+      "text": "straight ahead.",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 990.22,
+      "end": 991.48,
+      "text": "It's the only eatery",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 991.48,
+      "end": 993.16,
+      "text": "inside the archaeological site.",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 993.78,
+      "end": 994.8,
+      "text": "It has a coffee bar,",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 995.02,
+      "end": 995.66,
+      "text": "a WC,",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 995.92,
+      "end": 996.86,
+      "text": "and welcomes",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 996.86,
+      "end": 997.42,
+      "text": "picnickers",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 997.42,
+      "end": 998.28,
+      "text": "who buy a drink.",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 999.0,
+      "end": 999.7,
+      "text": "Twenty yards",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 999.7,
+      "end": 1000.78,
+      "text": "past the cafeteria,",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1001.2,
+      "end": 1002.42,
+      "text": "on the left-hand side",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1002.42,
+      "end": 1003.44,
+      "text": "at number 24,",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1003.44,
+      "end": 1004.54,
+      "text": "is the entrance",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1004.54,
+      "end": 1005.64,
+      "text": "to the baths",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1005.64,
+      "end": 1006.34,
+      "text": "of the forum.",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1006.7,
+      "end": 1014.38,
+      "text": "The Baths of the Forum",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1014.38,
+      "end": 1017.82,
+      "text": "Pompeii had six public baths,",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1017.9,
+      "end": 1018.72,
+      "text": "each with a men's",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1018.72,
+      "end": 1019.6,
+      "text": "and a women's section.",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1020.52,
+      "end": 1021.24,
+      "text": "Stepping inside,",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1021.5,
+      "end": 1022.64,
+      "text": "you're in the men's zone.",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1023.26,
+      "end": 1024.16,
+      "text": "The leafy courtyard",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1024.16,
+      "end": 1024.78,
+      "text": "at the entrance",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1024.78,
+      "end": 1025.8,
+      "text": "was the gymnasium.",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1026.6,
+      "end": 1027.38,
+      "text": "After working out,",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1027.48,
+      "end": 1028.42,
+      "text": "clients could relax",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1028.42,
+      "end": 1029.3,
+      "text": "with a hot bath,",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1029.52,
+      "end": 1030.16,
+      "text": "the calderium,",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1030.54,
+      "end": 1031.08,
+      "text": "warm bath,",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1031.38,
+      "end": 1031.9,
+      "text": "tepidarium,",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1031.9,
+      "end": 1033.52,
+      "text": "or cold plunge,",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1033.9,
+      "end": 1034.5,
+      "text": "frigidarium.",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1034.5,
+      "end": 1036.7,
+      "text": "After the courtyard,",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1037.18,
+      "end": 1037.96,
+      "text": "the first big",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1037.96,
+      "end": 1038.92,
+      "text": "plain room you enter",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1038.92,
+      "end": 1040.34,
+      "text": "served as the dressing room.",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1041.42,
+      "end": 1042.3,
+      "text": "Holes on the walls",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1042.3,
+      "end": 1043.06,
+      "text": "were for pegs",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1043.06,
+      "end": 1043.78,
+      "text": "to hang clothing.",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1044.9,
+      "end": 1045.4,
+      "text": "The window,",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1045.56,
+      "end": 1046.34,
+      "text": "with Neptune underneath,",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1046.52,
+      "end": 1047.38,
+      "text": "was originally covered",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1047.38,
+      "end": 1048.52,
+      "text": "with a less translucent",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1048.52,
+      "end": 1049.54,
+      "text": "Roman glass.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1050.6,
+      "end": 1052.44,
+      "text": "Walk over the non-slip mosaics",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1052.44,
+      "end": 1053.58,
+      "text": "into the next room.",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1054.96,
+      "end": 1056.66,
+      "text": "This was the tepidarium.",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1057.3,
+      "end": 1058.78,
+      "text": "It's ringed by many statues",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1058.78,
+      "end": 1059.86,
+      "text": "of male figures",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1059.86,
+      "end": 1061.3,
+      "text": "used as supporting pillars.",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1061.96,
+      "end": 1063.26,
+      "text": "These divided the lockers.",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1064.54,
+      "end": 1065.82,
+      "text": "Clients would warm up here,",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1065.96,
+      "end": 1066.96,
+      "text": "perhaps stretching out",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1066.96,
+      "end": 1068.16,
+      "text": "on one of the bronze benches",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1068.16,
+      "end": 1069.06,
+      "text": "near the bronze heater",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1069.06,
+      "end": 1069.8,
+      "text": "for a massage.",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1070.86,
+      "end": 1071.82,
+      "text": "Look up at the ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1072.08,
+      "end": 1072.82,
+      "text": "It's half crushed",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1072.82,
+      "end": 1073.42,
+      "text": "by the eruption",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1073.42,
+      "end": 1074.46,
+      "text": "and half intact.",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1075.34,
+      "end": 1076.08,
+      "text": "Notice the fine",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1076.08,
+      "end": 1077.36,
+      "text": "blue-and-white stucco work.",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1078.52,
+      "end": 1080.38,
+      "text": "Now, head into the next room,",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1080.48,
+      "end": 1081.36,
+      "text": "the steam bathroom,",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1081.64,
+      "end": 1082.7,
+      "text": "or calderium.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1083.56,
+      "end": 1084.76,
+      "text": "Admire the engineering.",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1085.72,
+      "end": 1086.34,
+      "text": "The double floor",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1086.34,
+      "end": 1087.46,
+      "text": "was heated from below,",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1087.46,
+      "end": 1089.32,
+      "text": "so nice with bare feet.",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1090.32,
+      "end": 1091.56,
+      "text": "If you look through the grate,",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1091.74,
+      "end": 1093.32,
+      "text": "you can see the brick support towers",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1093.32,
+      "end": 1094.28,
+      "text": "of the double floor.",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1095.48,
+      "end": 1096.6,
+      "text": "The double walls,",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1096.74,
+      "end": 1098.08,
+      "text": "with their terracotta tiles,",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1098.24,
+      "end": 1098.86,
+      "text": "held the heat.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1099.82,
+      "end": 1101.54,
+      "text": "Roman soaked in the big tub,",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1101.58,
+      "end": 1102.94,
+      "text": "which was filled with hot water.",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1104.02,
+      "end": 1105.14,
+      "text": "Opposite the big tub",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1105.14,
+      "end": 1105.92,
+      "text": "is a fountain.",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1106.48,
+      "end": 1107.36,
+      "text": "It spilled water",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1107.36,
+      "end": 1108.38,
+      "text": "onto the hot floor,",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1108.52,
+      "end": 1109.4,
+      "text": "creating steam.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1110.72,
+      "end": 1111.6,
+      "text": "Lettering on the fountain",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1111.6,
+      "end": 1113.2,
+      "text": "reminded those enjoying the room",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1113.2,
+      "end": 1114.88,
+      "text": "which politicians paid for it.",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1115.38,
+      "end": 1116.48,
+      "text": "You can actually read",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1116.48,
+      "end": 1117.44,
+      "text": "how much they paid.",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1117.46,
+      "end": 1120.84,
+      "text": "5,250 sestertiae.",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1121.84,
+      "end": 1123.04,
+      "text": "Look up at the ceiling",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1123.04,
+      "end": 1124.24,
+      "text": "and notice the grooves.",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1125.24,
+      "end": 1126.28,
+      "text": "To keep condensation",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1126.28,
+      "end": 1127.56,
+      "text": "from dripping annoyingly",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1127.56,
+      "end": 1128.16,
+      "text": "on patrons,",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1128.58,
+      "end": 1129.46,
+      "text": "fluting or ribbing",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1129.46,
+      "end": 1130.68,
+      "text": "was added to carry water",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1130.68,
+      "end": 1131.56,
+      "text": "down the walls.",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1133.14,
+      "end": 1134.32,
+      "text": "Exit the baths.",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1134.88,
+      "end": 1136.46,
+      "text": "Immediately across the street",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1136.46,
+      "end": 1138.14,
+      "text": "is a series of rectangular",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1138.14,
+      "end": 1139.16,
+      "text": "marble counters.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1139.16,
+      "end": 1146.04,
+      "text": "A fast food joint.",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1147.34,
+      "end": 1148.2,
+      "text": "After a bath,",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1148.26,
+      "end": 1149.04,
+      "text": "it was only natural",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1149.04,
+      "end": 1150.36,
+      "text": "to want a little snack.",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1150.98,
+      "end": 1152.2,
+      "text": "So just across the street",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1152.2,
+      "end": 1153.6,
+      "text": "is a fast food joint",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1153.6,
+      "end": 1154.64,
+      "text": "marked by a series",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1154.64,
+      "end": 1156.32,
+      "text": "of rectangular marble counters.",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1156.32,
+      "end": 1158.7,
+      "text": "Most ancient Romans",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1158.7,
+      "end": 1160.02,
+      "text": "didn't cook for themselves",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1160.02,
+      "end": 1161.1,
+      "text": "in their tiny apartments,",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1161.1,
+      "end": 1163.16,
+      "text": "so to-go places like this",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1163.16,
+      "end": 1163.82,
+      "text": "were common.",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1164.6,
+      "end": 1165.26,
+      "text": "Places like",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1165.26,
+      "end": 1166.28,
+      "text": "Julius in the Box,",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1166.74,
+      "end": 1167.34,
+      "text": "McCaesars,",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1167.7,
+      "end": 1168.7,
+      "text": "and Burger Imp.",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1169.44,
+      "end": 1170.9,
+      "text": "The holes in the counters",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1170.9,
+      "end": 1171.78,
+      "text": "held pots",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1171.78,
+      "end": 1172.7,
+      "text": "filled with food.",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1173.44,
+      "end": 1174.06,
+      "text": "Each container",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1174.06,
+      "end": 1175.16,
+      "text": "was like a thermos,",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1175.62,
+      "end": 1176.46,
+      "text": "with a wooden lid",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1176.46,
+      "end": 1177.64,
+      "text": "to keep the soup hot,",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1178.1,
+      "end": 1178.94,
+      "text": "the wine cool,",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1178.94,
+      "end": 1180.26,
+      "text": "and the rodents",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1180.26,
+      "end": 1181.66,
+      "text": "out of Caesars McNuggets.",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1183.14,
+      "end": 1184.68,
+      "text": "Notice the front doorstep.",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1185.18,
+      "end": 1186.12,
+      "text": "The groove you see",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1186.12,
+      "end": 1187.22,
+      "text": "was for the shop's",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1187.22,
+      "end": 1189.1,
+      "text": "folding accordion-style doors.",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1190.32,
+      "end": 1191.22,
+      "text": "Out on the curb,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1191.52,
+      "end": 1192.52,
+      "text": "look for little holes.",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1193.1,
+      "end": 1194.3,
+      "text": "These likely accommodated",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1194.3,
+      "end": 1195.28,
+      "text": "cords for stretching",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1195.28,
+      "end": 1196.74,
+      "text": "awnings over the sidewalk",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1196.74,
+      "end": 1198.22,
+      "text": "to shield the clientele",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1198.22,
+      "end": 1199.18,
+      "text": "from the hot sun.",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1200.1,
+      "end": 1201.1,
+      "text": "In the street,",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1201.44,
+      "end": 1202.34,
+      "text": "look at the wheel grooves",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1202.34,
+      "end": 1202.96,
+      "text": "in the pavement",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1202.96,
+      "end": 1204.52,
+      "text": "worn down through centuries",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1204.52,
+      "end": 1205.62,
+      "text": "of chariot traffic.",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1206.66,
+      "end": 1207.5,
+      "text": "You'll also see",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1207.5,
+      "end": 1208.1,
+      "text": "more of those",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1208.1,
+      "end": 1208.9,
+      "text": "stepping stones",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1208.9,
+      "end": 1209.88,
+      "text": "pedestrians use",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1209.88,
+      "end": 1210.6,
+      "text": "to hopscotch",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1210.6,
+      "end": 1211.94,
+      "text": "across flooded streets.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1213.12,
+      "end": 1214.62,
+      "text": "Just a few steps",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1214.62,
+      "end": 1215.54,
+      "text": "uphill from the",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1215.54,
+      "end": 1216.5,
+      "text": "fast food joint",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1216.5,
+      "end": 1217.74,
+      "text": "is the House",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1217.74,
+      "end": 1219.24,
+      "text": "of the Tragic Poet.",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1226.58,
+      "end": 1227.68,
+      "text": "The House",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1227.68,
+      "end": 1229.16,
+      "text": "of the Tragic Poet",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1229.16,
+      "end": 1231.42,
+      "text": "This house has",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1231.42,
+      "end": 1232.98,
+      "text": "a typical Roman floor plan.",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1233.68,
+      "end": 1234.82,
+      "text": "The entry is flanked",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1234.82,
+      "end": 1236.76,
+      "text": "by two family-owned shops.",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1237.76,
+      "end": 1238.88,
+      "text": "Notice that each shop",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1238.88,
+      "end": 1240.2,
+      "text": "has one of those tracks",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1240.2,
+      "end": 1240.94,
+      "text": "for a collapsing",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1240.94,
+      "end": 1242.22,
+      "text": "accordion-style door.",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1243.52,
+      "end": 1244.28,
+      "text": "In the entryway",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1244.28,
+      "end": 1245.42,
+      "text": "is the famous mosaic",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1245.42,
+      "end": 1245.88,
+      "text": "reading,",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1246.24,
+      "end": 1246.96,
+      "text": "Cave Canem,",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1247.26,
+      "end": 1248.54,
+      "text": "Beware of the Dog.",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1249.78,
+      "end": 1250.94,
+      "text": "From the entryway,",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1251.0,
+      "end": 1251.9,
+      "text": "you'd find the rooms",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1251.9,
+      "end": 1252.72,
+      "text": "in a line.",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1253.12,
+      "end": 1254.18,
+      "text": "First, the atrium,",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1254.38,
+      "end": 1255.12,
+      "text": "with a skylight",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1255.12,
+      "end": 1255.7,
+      "text": "and a pool",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1255.7,
+      "end": 1256.56,
+      "text": "to catch the rain.",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1257.24,
+      "end": 1258.38,
+      "text": "Next came the den,",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1258.56,
+      "end": 1259.32,
+      "text": "where the shopkeeper",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1259.32,
+      "end": 1259.98,
+      "text": "struck deals",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1259.98,
+      "end": 1260.78,
+      "text": "with his customers.",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1261.66,
+      "end": 1262.5,
+      "text": "Then the garden,",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1262.86,
+      "end": 1264.14,
+      "text": "with various domestic rooms",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1264.14,
+      "end": 1265.0,
+      "text": "facing onto it,",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1265.0,
+      "end": 1266.42,
+      "text": "and a shrine to remember",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1266.42,
+      "end": 1267.28,
+      "text": "both the gods",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1267.28,
+      "end": 1268.8,
+      "text": "and family ancestors.",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1270.4,
+      "end": 1271.18,
+      "text": "Today's visitors",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1271.18,
+      "end": 1272.04,
+      "text": "enter the home",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1272.04,
+      "end": 1272.98,
+      "text": "through the back door.",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1273.48,
+      "end": 1274.04,
+      "text": "If it's open,",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1274.48,
+      "end": 1275.4,
+      "text": "circle around the building",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1275.4,
+      "end": 1276.0,
+      "text": "to the left",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1276.0,
+      "end": 1276.86,
+      "text": "and go in.",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1277.72,
+      "end": 1278.52,
+      "text": "Once inside,",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1278.88,
+      "end": 1280.1,
+      "text": "find the marble wellhead.",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1280.64,
+      "end": 1281.74,
+      "text": "The grooves on its lip",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1281.74,
+      "end": 1283.12,
+      "text": "were formed by generations",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1283.12,
+      "end": 1284.48,
+      "text": "of dragging the bucket",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1284.48,
+      "end": 1285.46,
+      "text": "up by rope.",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1285.46,
+      "end": 1287.94,
+      "text": "The richly frescoed",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1287.94,
+      "end": 1288.42,
+      "text": "dining room",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1288.42,
+      "end": 1289.54,
+      "text": "is just off the garden.",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1290.36,
+      "end": 1291.18,
+      "text": "Diners lounged",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1291.18,
+      "end": 1292.04,
+      "text": "on their couches,",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1292.24,
+      "end": 1292.96,
+      "text": "the Roman custom,",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1293.2,
+      "end": 1294.32,
+      "text": "and enjoyed frescoes",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1294.32,
+      "end": 1295.24,
+      "text": "with fake windows",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1295.24,
+      "end": 1296.28,
+      "text": "giving them the illusion",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1296.28,
+      "end": 1297.92,
+      "text": "of a bigger and airier room.",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1298.9,
+      "end": 1299.6,
+      "text": "Just to the right",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1299.6,
+      "end": 1300.26,
+      "text": "is a humble",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1300.26,
+      "end": 1301.38,
+      "text": "barbecue-style kitchen",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1301.38,
+      "end": 1302.38,
+      "text": "with a little closet",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1302.38,
+      "end": 1303.04,
+      "text": "for the toilet.",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1304.04,
+      "end": 1305.18,
+      "text": "As the kitchen and bathroom",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1305.18,
+      "end": 1306.14,
+      "text": "shared the same plumbing,",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1306.6,
+      "end": 1307.28,
+      "text": "they were typically",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1307.28,
+      "end": 1308.26,
+      "text": "side by side.",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1309.38,
+      "end": 1310.34,
+      "text": "When you're ready",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1310.34,
+      "end": 1311.1,
+      "text": "to move on,",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1311.44,
+      "end": 1312.18,
+      "text": "return to the",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1312.18,
+      "end": 1313.2,
+      "text": "fast food place.",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1313.76,
+      "end": 1314.3,
+      "text": "From there,",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1314.48,
+      "end": 1315.24,
+      "text": "continue about",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1315.24,
+      "end": 1316.6,
+      "text": "10 yards downhill",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1316.6,
+      "end": 1318.02,
+      "text": "to the big intersection.",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1318.92,
+      "end": 1319.62,
+      "text": "From the center",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1319.62,
+      "end": 1320.48,
+      "text": "of the intersection,",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1320.9,
+      "end": 1321.62,
+      "text": "look left",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1321.62,
+      "end": 1323.2,
+      "text": "to see a giant arch.",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1323.92,
+      "end": 1325.94,
+      "text": "It frames a postcard view",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1325.94,
+      "end": 1327.16,
+      "text": "of Mount Vesuvius.",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1345.24,
+      "end": 1350.26,
+      "text": "Aqueduct Arch,",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1350.86,
+      "end": 1351.62,
+      "text": "Ancient Plumbing.",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1353.12,
+      "end": 1354.18,
+      "text": "Water was critical",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1354.18,
+      "end": 1355.66,
+      "text": "for this city of 20,000,",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1355.86,
+      "end": 1356.58,
+      "text": "and this arch",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1356.58,
+      "end": 1357.68,
+      "text": "was part of Pompeii's",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1357.68,
+      "end": 1358.78,
+      "text": "water delivery system.",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1359.96,
+      "end": 1360.82,
+      "text": "A long aqueduct",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1360.82,
+      "end": 1361.8,
+      "text": "carried fresh water",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1361.8,
+      "end": 1362.96,
+      "text": "down from the hillsides",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1362.96,
+      "end": 1364.12,
+      "text": "to a big reservoir",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1364.12,
+      "end": 1365.44,
+      "text": "perched at the highest point",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1365.44,
+      "end": 1366.3,
+      "text": "of the city wall.",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1367.12,
+      "end": 1368.62,
+      "text": "Since overall water pressure",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1368.62,
+      "end": 1369.5,
+      "text": "was disappointing,",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1369.86,
+      "end": 1370.98,
+      "text": "Pompeians built arches",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1370.98,
+      "end": 1371.68,
+      "text": "like this one",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1371.68,
+      "end": 1372.68,
+      "text": "as substations.",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1372.68,
+      "end": 1374.62,
+      "text": "This brick arch,",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1374.78,
+      "end": 1375.44,
+      "text": "originally covered",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1375.44,
+      "end": 1375.9,
+      "text": "in marble,",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1376.14,
+      "end": 1376.98,
+      "text": "had a water tank",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1376.98,
+      "end": 1377.88,
+      "text": "hidden at the top.",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1378.56,
+      "end": 1379.7,
+      "text": "Water from the main reservoir",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1379.7,
+      "end": 1380.56,
+      "text": "flowed downhill",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1380.56,
+      "end": 1381.84,
+      "text": "into the arch's tank,",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1382.08,
+      "end": 1382.72,
+      "text": "which in turn",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1382.72,
+      "end": 1383.64,
+      "text": "provided the neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1383.64,
+      "end": 1385.34,
+      "text": "with reliable water pressure.",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1386.94,
+      "end": 1388.52,
+      "text": "Continue straight downhill,",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1388.84,
+      "end": 1389.28,
+      "text": "that is,",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1389.4,
+      "end": 1390.2,
+      "text": "headed east.",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1391.0,
+      "end": 1392.02,
+      "text": "Go one block,",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1392.3,
+      "end": 1393.34,
+      "text": "about 50 yards.",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1394.22,
+      "end": 1395.38,
+      "text": "On the left-hand side",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1395.38,
+      "end": 1396.0,
+      "text": "of the street,",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1396.3,
+      "end": 1397.66,
+      "text": "find number two,",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1398.2,
+      "end": 1399.82,
+      "text": "the House of the Faun.",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1399.82,
+      "end": 1411.48,
+      "text": "The House of the Faun",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1411.48,
+      "end": 1414.32,
+      "text": "Before going inside,",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1414.6,
+      "end": 1415.68,
+      "text": "stand across the street.",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1416.28,
+      "end": 1417.46,
+      "text": "Marvel at the grand entry",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1417.46,
+      "end": 1418.6,
+      "text": "with its welcome reading",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1418.6,
+      "end": 1419.08,
+      "text": "Have.",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1419.64,
+      "end": 1420.8,
+      "text": "That's Latin for hail",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1420.8,
+      "end": 1421.58,
+      "text": "or be well.",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1422.74,
+      "end": 1423.82,
+      "text": "Now go on in.",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1424.7,
+      "end": 1425.86,
+      "text": "Notice the two shrines",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1425.86,
+      "end": 1426.84,
+      "text": "above the entryway.",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1427.18,
+      "end": 1427.9,
+      "text": "One is dedicated",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1427.9,
+      "end": 1428.62,
+      "text": "to the gods.",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1428.62,
+      "end": 1429.5,
+      "text": "The other,",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1429.84,
+      "end": 1431.0,
+      "text": "to this wealthy family's",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1431.0,
+      "end": 1431.6,
+      "text": "ancestors.",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1432.78,
+      "end": 1433.74,
+      "text": "You're standing",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1433.74,
+      "end": 1435.42,
+      "text": "in Pompeii's largest home.",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1436.02,
+      "end": 1436.84,
+      "text": "With 40 rooms",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1436.84,
+      "end": 1438.8,
+      "text": "and 27,000 square feet,",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1438.94,
+      "end": 1440.74,
+      "text": "it covers an entire city block.",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1441.86,
+      "end": 1442.5,
+      "text": "In the courtyard",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1442.5,
+      "end": 1443.62,
+      "text": "stands the delightful,",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1443.9,
+      "end": 1444.46,
+      "text": "if small,",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1444.74,
+      "end": 1446.34,
+      "text": "Statue of the Dancing Faun.",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1447.08,
+      "end": 1447.98,
+      "text": "The bronze statue",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1447.98,
+      "end": 1448.48,
+      "text": "is famous",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1448.48,
+      "end": 1449.74,
+      "text": "for its realistic movement",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1449.74,
+      "end": 1450.86,
+      "text": "and fine proportion,",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1451.34,
+      "end": 1452.5,
+      "text": "but this is only a copy.",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1452.98,
+      "end": 1453.58,
+      "text": "The original",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1453.58,
+      "end": 1455.68,
+      "text": "is in Naples Archaeological Museum,",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1455.68,
+      "end": 1456.94,
+      "text": "as are so many",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1456.94,
+      "end": 1458.18,
+      "text": "of Pompeii's statues,",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1458.64,
+      "end": 1459.18,
+      "text": "frescoes,",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1459.36,
+      "end": 1460.22,
+      "text": "and mosaics.",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1461.6,
+      "end": 1462.62,
+      "text": "Continue further",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1462.62,
+      "end": 1463.5,
+      "text": "into the house.",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1464.66,
+      "end": 1465.74,
+      "text": "The next floor mosaic",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1465.74,
+      "end": 1466.5,
+      "text": "with an intricate",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1466.5,
+      "end": 1467.68,
+      "text": "diamond-like design",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1467.68,
+      "end": 1468.46,
+      "text": "decorates the",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1468.46,
+      "end": 1469.42,
+      "text": "homeowner's office.",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1470.56,
+      "end": 1471.16,
+      "text": "Beyond that",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1471.16,
+      "end": 1472.06,
+      "text": "is the famous",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1472.06,
+      "end": 1472.78,
+      "text": "floor mosaic",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1472.78,
+      "end": 1474.62,
+      "text": "of the Battle of Alexander.",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1475.58,
+      "end": 1476.08,
+      "text": "Once again,",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1476.28,
+      "end": 1477.3,
+      "text": "the original of this",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1477.3,
+      "end": 1478.2,
+      "text": "is in the museum",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1478.2,
+      "end": 1479.0,
+      "text": "in Naples.",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1480.2,
+      "end": 1481.26,
+      "text": "Study the mosaic.",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1481.88,
+      "end": 1483.82,
+      "text": "It's 333 B.C.,",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1483.82,
+      "end": 1484.58,
+      "text": "and the great",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1484.58,
+      "end": 1485.52,
+      "text": "Greek conqueror",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1485.52,
+      "end": 1486.38,
+      "text": "Alexander the Great",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1486.38,
+      "end": 1487.42,
+      "text": "is facing off",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1487.42,
+      "end": 1488.26,
+      "text": "against Darius",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1488.26,
+      "end": 1489.22,
+      "text": "and the Persians.",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1490.22,
+      "end": 1491.04,
+      "text": "Alexander is on",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1491.04,
+      "end": 1491.58,
+      "text": "the left side",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1491.58,
+      "end": 1492.16,
+      "text": "of the scene,",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1492.38,
+      "end": 1493.38,
+      "text": "the one with curly hair",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1493.38,
+      "end": 1494.38,
+      "text": "and sideburns.",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1495.38,
+      "end": 1496.48,
+      "text": "Darius is in the center,",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1496.68,
+      "end": 1497.3,
+      "text": "in a chariot,",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1497.42,
+      "end": 1498.16,
+      "text": "wearing a turban",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1498.16,
+      "end": 1498.68,
+      "text": "and a beard.",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1500.04,
+      "end": 1501.02,
+      "text": "Notice that Alexander",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1501.02,
+      "end": 1501.92,
+      "text": "is the only one",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1501.92,
+      "end": 1502.58,
+      "text": "without a helmet.",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1503.16,
+      "end": 1504.14,
+      "text": "He's the confident",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1504.14,
+      "end": 1505.32,
+      "text": "master of the battlefield,",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1505.7,
+      "end": 1506.4,
+      "text": "while everyone else",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1506.4,
+      "end": 1507.56,
+      "text": "is fighting for their lives,",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1507.66,
+      "end": 1508.96,
+      "text": "eyes bulging with fear.",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1510.12,
+      "end": 1511.06,
+      "text": "Alexander defeated",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1511.06,
+      "end": 1512.04,
+      "text": "Darius in this",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1512.04,
+      "end": 1512.82,
+      "text": "pivotal battle,",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1513.06,
+      "end": 1513.8,
+      "text": "establishing the",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1513.8,
+      "end": 1515.04,
+      "text": "great Greek empire",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1515.04,
+      "end": 1515.78,
+      "text": "that the Romans",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1515.78,
+      "end": 1516.68,
+      "text": "would later inherit.",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1517.86,
+      "end": 1518.74,
+      "text": "Educated Romans",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1518.74,
+      "end": 1519.76,
+      "text": "decorated their homes",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1519.76,
+      "end": 1520.92,
+      "text": "with Greek motifs.",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1521.84,
+      "end": 1523.04,
+      "text": "This historic mosaic",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1523.04,
+      "end": 1524.68,
+      "text": "and the dancing fawn statue",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1524.68,
+      "end": 1525.32,
+      "text": "show that,",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1525.56,
+      "end": 1526.7,
+      "text": "while most of Pompeii's",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1526.7,
+      "end": 1527.38,
+      "text": "nouveau riche",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1527.38,
+      "end": 1528.04,
+      "text": "may have had",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1528.04,
+      "end": 1529.32,
+      "text": "notoriously bad taste,",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1529.6,
+      "end": 1530.68,
+      "text": "the owner of this house",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1530.68,
+      "end": 1531.82,
+      "text": "had class.",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1532.88,
+      "end": 1534.54,
+      "text": "The house's back courtyard",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1534.54,
+      "end": 1535.44,
+      "text": "leads to an exit",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1535.44,
+      "end": 1536.84,
+      "text": "in the far right-hand corner.",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1537.56,
+      "end": 1538.82,
+      "text": "As you head for that exit,",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1539.22,
+      "end": 1540.16,
+      "text": "notice that the courtyard",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1540.16,
+      "end": 1541.32,
+      "text": "is lined with pillars",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1541.32,
+      "end": 1543.96,
+      "text": "rebuilt after the 62 A.D. earthquake.",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1544.88,
+      "end": 1545.86,
+      "text": "Take a close look",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1545.86,
+      "end": 1546.34,
+      "text": "at the brick,",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1546.5,
+      "end": 1546.7,
+      "text": "mortar,",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1546.88,
+      "end": 1547.64,
+      "text": "and fake marble",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1547.64,
+      "end": 1548.48,
+      "text": "stucco veneer.",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1549.98,
+      "end": 1551.56,
+      "text": "Exit the house of the fawn",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1551.56,
+      "end": 1552.68,
+      "text": "through its back door",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1552.68,
+      "end": 1554.12,
+      "text": "in the far right corner.",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1554.92,
+      "end": 1555.96,
+      "text": "Pass through the door",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1555.96,
+      "end": 1556.96,
+      "text": "and turn right",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1556.96,
+      "end": 1557.88,
+      "text": "onto the street",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1557.88,
+      "end": 1558.74,
+      "text": "behind the house.",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1559.3,
+      "end": 1561.04,
+      "text": "If this exit is closed,",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1561.22,
+      "end": 1562.24,
+      "text": "you can reach the street",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1562.24,
+      "end": 1563.0,
+      "text": "by returning",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1563.0,
+      "end": 1563.82,
+      "text": "to the entrance",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1563.82,
+      "end": 1565.7,
+      "text": "and making a U-turn left",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1565.7,
+      "end": 1566.64,
+      "text": "around to the back",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1566.64,
+      "end": 1567.2,
+      "text": "of the house.",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1567.2,
+      "end": 1568.98,
+      "text": "However you get",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1568.98,
+      "end": 1569.5,
+      "text": "to the street",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1569.5,
+      "end": 1570.3,
+      "text": "behind the house",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1570.3,
+      "end": 1570.9,
+      "text": "of the fawn,",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1571.4,
+      "end": 1572.72,
+      "text": "find the metal cages",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1572.72,
+      "end": 1574.06,
+      "text": "along the right-hand",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1574.06,
+      "end": 1575.04,
+      "text": "side of the street.",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1575.74,
+      "end": 1576.66,
+      "text": "These protect",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1576.66,
+      "end": 1578.22,
+      "text": "some ancient pipes.",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 1584.22,
+      "end": 1586.02,
+      "text": "Original lead pipes.",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 1587.42,
+      "end": 1589.18,
+      "text": "These 2,000-year-old pipes",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 1589.18,
+      "end": 1590.06,
+      "text": "were part of the city's",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 1590.06,
+      "end": 1591.3,
+      "text": "elaborate water system.",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 1592.08,
+      "end": 1592.9,
+      "text": "They're made of lead",
+      "chapter": null
+    },
+    {
+      "id": 1016,
+      "start": 1592.9,
+      "end": 1594.26,
+      "text": "imported from Britannia,",
+      "chapter": null
+    },
+    {
+      "id": 1017,
+      "start": 1594.26,
+      "end": 1595.28,
+      "text": "or Roman Britain.",
+      "chapter": null
+    },
+    {
+      "id": 1018,
+      "start": 1596.1,
+      "end": 1597.78,
+      "text": "The aqueduct-fed water tank",
+      "chapter": null
+    },
+    {
+      "id": 1019,
+      "start": 1597.78,
+      "end": 1598.66,
+      "text": "at the high end of town",
+      "chapter": null
+    },
+    {
+      "id": 1020,
+      "start": 1598.66,
+      "end": 1599.96,
+      "text": "fed water to three",
+      "chapter": null
+    },
+    {
+      "id": 1021,
+      "start": 1599.96,
+      "end": 1601.1,
+      "text": "independent systems.",
+      "chapter": null
+    },
+    {
+      "id": 1022,
+      "start": 1601.74,
+      "end": 1602.92,
+      "text": "One was for the bathhouses,",
+      "chapter": null
+    },
+    {
+      "id": 1023,
+      "start": 1603.58,
+      "end": 1604.98,
+      "text": "one was for private homes",
+      "chapter": null
+    },
+    {
+      "id": 1024,
+      "start": 1604.98,
+      "end": 1605.58,
+      "text": "of the wealthy,",
+      "chapter": null
+    },
+    {
+      "id": 1025,
+      "start": 1606.12,
+      "end": 1608.02,
+      "text": "and one for neighborhood wells.",
+      "chapter": null
+    },
+    {
+      "id": 1026,
+      "start": 1608.88,
+      "end": 1610.32,
+      "text": "If there was a water shortage,",
+      "chapter": null
+    },
+    {
+      "id": 1027,
+      "start": 1610.6,
+      "end": 1612.06,
+      "text": "democratic priorities prevailed.",
+      "chapter": null
+    },
+    {
+      "id": 1028,
+      "start": 1612.58,
+      "end": 1614.02,
+      "text": "First, the baths were cut off,",
+      "chapter": null
+    },
+    {
+      "id": 1029,
+      "start": 1614.44,
+      "end": 1615.56,
+      "text": "then the private homes.",
+      "chapter": null
+    },
+    {
+      "id": 1030,
+      "start": 1616.12,
+      "end": 1617.46,
+      "text": "The last water supply to go",
+      "chapter": null
+    },
+    {
+      "id": 1031,
+      "start": 1617.46,
+      "end": 1618.64,
+      "text": "was the public fountains",
+      "chapter": null
+    },
+    {
+      "id": 1032,
+      "start": 1618.64,
+      "end": 1619.6,
+      "text": "where all citizens",
+      "chapter": null
+    },
+    {
+      "id": 1033,
+      "start": 1619.6,
+      "end": 1620.44,
+      "text": "could get water",
+      "chapter": null
+    },
+    {
+      "id": 1034,
+      "start": 1620.44,
+      "end": 1621.42,
+      "text": "for cooking and drinking.",
+      "chapter": null
+    },
+    {
+      "id": 1035,
+      "start": 1621.42,
+      "end": 1625.0,
+      "text": "Continue east along the street.",
+      "chapter": null
+    },
+    {
+      "id": 1036,
+      "start": 1625.72,
+      "end": 1626.8,
+      "text": "Take your first left",
+      "chapter": null
+    },
+    {
+      "id": 1037,
+      "start": 1626.8,
+      "end": 1627.84,
+      "text": "on the street called",
+      "chapter": null
+    },
+    {
+      "id": 1038,
+      "start": 1627.84,
+      "end": 1629.16,
+      "text": "Vicolo dei Vetti.",
+      "chapter": null
+    },
+    {
+      "id": 1039,
+      "start": 1630.06,
+      "end": 1631.44,
+      "text": "Walk about 20 yards",
+      "chapter": null
+    },
+    {
+      "id": 1040,
+      "start": 1631.44,
+      "end": 1632.8,
+      "text": "and find the entrance,",
+      "chapter": null
+    },
+    {
+      "id": 1041,
+      "start": 1633.06,
+      "end": 1633.64,
+      "text": "on the left,",
+      "chapter": null
+    },
+    {
+      "id": 1042,
+      "start": 1634.02,
+      "end": 1635.24,
+      "text": "to the house of the Vetti.",
+      "chapter": null
+    },
+    {
+      "id": 1043,
+      "start": 1636.08,
+      "end": 1637.6,
+      "text": "If it's closed for restoration,",
+      "chapter": null
+    },
+    {
+      "id": 1044,
+      "start": 1637.9,
+      "end": 1638.5,
+      "text": "you can at least",
+      "chapter": null
+    },
+    {
+      "id": 1045,
+      "start": 1638.5,
+      "end": 1639.36,
+      "text": "look through the door.",
+      "chapter": null
+    },
+    {
+      "id": 1046,
+      "start": 1639.36,
+      "end": 1653.76,
+      "text": "The house of the Vetti.",
+      "chapter": null
+    },
+    {
+      "id": 1047,
+      "start": 1655.02,
+      "end": 1656.3,
+      "text": "This is Pompeii's",
+      "chapter": null
+    },
+    {
+      "id": 1048,
+      "start": 1656.3,
+      "end": 1657.5,
+      "text": "best-preserved home,",
+      "chapter": null
+    },
+    {
+      "id": 1049,
+      "start": 1657.64,
+      "end": 1658.52,
+      "text": "retaining many of its",
+      "chapter": null
+    },
+    {
+      "id": 1050,
+      "start": 1658.52,
+      "end": 1659.84,
+      "text": "mosaics and frescoes.",
+      "chapter": null
+    },
+    {
+      "id": 1051,
+      "start": 1660.64,
+      "end": 1661.54,
+      "text": "The house of the Vetti",
+      "chapter": null
+    },
+    {
+      "id": 1052,
+      "start": 1661.54,
+      "end": 1662.66,
+      "text": "was the bachelor pad",
+      "chapter": null
+    },
+    {
+      "id": 1053,
+      "start": 1662.66,
+      "end": 1664.32,
+      "text": "of two wealthy merchant brothers.",
+      "chapter": null
+    },
+    {
+      "id": 1054,
+      "start": 1665.54,
+      "end": 1666.36,
+      "text": "In the entryway,",
+      "chapter": null
+    },
+    {
+      "id": 1055,
+      "start": 1666.7,
+      "end": 1668.26,
+      "text": "spot the huge erection.",
+      "chapter": null
+    },
+    {
+      "id": 1056,
+      "start": 1668.26,
+      "end": 1670.36,
+      "text": "This is not pornography.",
+      "chapter": null
+    },
+    {
+      "id": 1057,
+      "start": 1670.84,
+      "end": 1671.84,
+      "text": "There's a meaning here.",
+      "chapter": null
+    },
+    {
+      "id": 1058,
+      "start": 1672.9,
+      "end": 1674.54,
+      "text": "The penis and the sack of money",
+      "chapter": null
+    },
+    {
+      "id": 1059,
+      "start": 1674.54,
+      "end": 1675.58,
+      "text": "balance each other",
+      "chapter": null
+    },
+    {
+      "id": 1060,
+      "start": 1675.58,
+      "end": 1676.9,
+      "text": "on the goldsmith scale",
+      "chapter": null
+    },
+    {
+      "id": 1061,
+      "start": 1676.9,
+      "end": 1678.6,
+      "text": "above a fine bowl of fruit.",
+      "chapter": null
+    },
+    {
+      "id": 1062,
+      "start": 1679.26,
+      "end": 1679.8,
+      "text": "Translation?",
+      "chapter": null
+    },
+    {
+      "id": 1063,
+      "start": 1680.46,
+      "end": 1682.1,
+      "text": "Only with a balance of fertility,",
+      "chapter": null
+    },
+    {
+      "id": 1064,
+      "start": 1682.6,
+      "end": 1683.12,
+      "text": "the erection,",
+      "chapter": null
+    },
+    {
+      "id": 1065,
+      "start": 1683.38,
+      "end": 1684.68,
+      "text": "and money, the gold,",
+      "chapter": null
+    },
+    {
+      "id": 1066,
+      "start": 1685.0,
+      "end": 1686.9,
+      "text": "can you enjoy true abundance,",
+      "chapter": null
+    },
+    {
+      "id": 1067,
+      "start": 1687.34,
+      "end": 1687.88,
+      "text": "the fruit.",
+      "chapter": null
+    },
+    {
+      "id": 1068,
+      "start": 1689.02,
+      "end": 1689.98,
+      "text": "If it's open,",
+      "chapter": null
+    },
+    {
+      "id": 1069,
+      "start": 1690.28,
+      "end": 1691.3,
+      "text": "step into the atrium,",
+      "chapter": null
+    },
+    {
+      "id": 1070,
+      "start": 1691.56,
+      "end": 1693.16,
+      "text": "with its ceiling open to the sky",
+      "chapter": null
+    },
+    {
+      "id": 1071,
+      "start": 1693.16,
+      "end": 1694.78,
+      "text": "to collect light and rainwater.",
+      "chapter": null
+    },
+    {
+      "id": 1072,
+      "start": 1695.58,
+      "end": 1696.38,
+      "text": "The pool,",
+      "chapter": null
+    },
+    {
+      "id": 1073,
+      "start": 1696.6,
+      "end": 1697.34,
+      "text": "while nice-looking,",
+      "chapter": null
+    },
+    {
+      "id": 1074,
+      "start": 1697.34,
+      "end": 1699.48,
+      "text": "was a functional water supply tank.",
+      "chapter": null
+    },
+    {
+      "id": 1075,
+      "start": 1700.16,
+      "end": 1702.06,
+      "text": "It's flanked by large money boxes",
+      "chapter": null
+    },
+    {
+      "id": 1076,
+      "start": 1702.06,
+      "end": 1703.26,
+      "text": "anchored to the floor.",
+      "chapter": null
+    },
+    {
+      "id": 1077,
+      "start": 1704.04,
+      "end": 1705.18,
+      "text": "The brothers were certainly",
+      "chapter": null
+    },
+    {
+      "id": 1078,
+      "start": 1705.18,
+      "end": 1706.22,
+      "text": "successful merchants",
+      "chapter": null
+    },
+    {
+      "id": 1079,
+      "start": 1706.22,
+      "end": 1708.3,
+      "text": "and possibly moneylenders, too.",
+      "chapter": null
+    },
+    {
+      "id": 1080,
+      "start": 1709.66,
+      "end": 1711.24,
+      "text": "Exit the atrium on the right.",
+      "chapter": null
+    },
+    {
+      "id": 1081,
+      "start": 1711.9,
+      "end": 1713.6,
+      "text": "This leads you through several rooms.",
+      "chapter": null
+    },
+    {
+      "id": 1082,
+      "start": 1714.18,
+      "end": 1716.1,
+      "text": "First comes the tight servant quarters.",
+      "chapter": null
+    },
+    {
+      "id": 1083,
+      "start": 1717.34,
+      "end": 1718.16,
+      "text": "Passing through here,",
+      "chapter": null
+    },
+    {
+      "id": 1084,
+      "start": 1718.48,
+      "end": 1719.76,
+      "text": "you spill into the kitchen",
+      "chapter": null
+    },
+    {
+      "id": 1085,
+      "start": 1719.76,
+      "end": 1721.52,
+      "text": "with its bronze cooking pots.",
+      "chapter": null
+    },
+    {
+      "id": 1086,
+      "start": 1722.52,
+      "end": 1723.24,
+      "text": "In the kitchen,",
+      "chapter": null
+    },
+    {
+      "id": 1087,
+      "start": 1723.44,
+      "end": 1724.92,
+      "text": "you'll also see an exposed,",
+      "chapter": null
+    },
+    {
+      "id": 1088,
+      "start": 1724.92,
+      "end": 1727.0,
+      "text": "original lead pipe on the back wall.",
+      "chapter": null
+    },
+    {
+      "id": 1089,
+      "start": 1727.74,
+      "end": 1729.34,
+      "text": "The passage dead ends",
+      "chapter": null
+    },
+    {
+      "id": 1090,
+      "start": 1729.34,
+      "end": 1730.66,
+      "text": "in the little Venus room,",
+      "chapter": null
+    },
+    {
+      "id": 1091,
+      "start": 1730.9,
+      "end": 1732.7,
+      "text": "which features erotic frescoes",
+      "chapter": null
+    },
+    {
+      "id": 1092,
+      "start": 1732.7,
+      "end": 1733.78,
+      "text": "behind glass.",
+      "chapter": null
+    },
+    {
+      "id": 1093,
+      "start": 1735.32,
+      "end": 1736.64,
+      "text": "Return to the atrium.",
+      "chapter": null
+    },
+    {
+      "id": 1094,
+      "start": 1737.34,
+      "end": 1737.74,
+      "text": "From there,",
+      "chapter": null
+    },
+    {
+      "id": 1095,
+      "start": 1738.02,
+      "end": 1738.88,
+      "text": "pass into the big,",
+      "chapter": null
+    },
+    {
+      "id": 1096,
+      "start": 1739.02,
+      "end": 1739.88,
+      "text": "colonnaded garden.",
+      "chapter": null
+    },
+    {
+      "id": 1097,
+      "start": 1740.58,
+      "end": 1742.38,
+      "text": "It was replanted in modern times",
+      "chapter": null
+    },
+    {
+      "id": 1098,
+      "start": 1742.38,
+      "end": 1743.48,
+      "text": "with the same plants",
+      "chapter": null
+    },
+    {
+      "id": 1099,
+      "start": 1743.48,
+      "end": 1745.24,
+      "text": "archaeologists found evidence of",
+      "chapter": null
+    },
+    {
+      "id": 1100,
+      "start": 1745.24,
+      "end": 1746.54,
+      "text": "in the volcanic ash.",
+      "chapter": null
+    },
+    {
+      "id": 1101,
+      "start": 1747.54,
+      "end": 1748.52,
+      "text": "Ringing the courtyard",
+      "chapter": null
+    },
+    {
+      "id": 1102,
+      "start": 1748.52,
+      "end": 1750.14,
+      "text": "are rooms the brothers used",
+      "chapter": null
+    },
+    {
+      "id": 1103,
+      "start": 1750.14,
+      "end": 1751.0,
+      "text": "for entertaining.",
+      "chapter": null
+    },
+    {
+      "id": 1104,
+      "start": 1751.7,
+      "end": 1752.82,
+      "text": "Circle counterclockwise",
+      "chapter": null
+    },
+    {
+      "id": 1105,
+      "start": 1752.82,
+      "end": 1755.2,
+      "text": "and see how each is decorated.",
+      "chapter": null
+    },
+    {
+      "id": 1106,
+      "start": 1756.3,
+      "end": 1758.18,
+      "text": "The dining room is frescoed",
+      "chapter": null
+    },
+    {
+      "id": 1107,
+      "start": 1758.18,
+      "end": 1759.14,
+      "text": "in black and red,",
+      "chapter": null
+    },
+    {
+      "id": 1108,
+      "start": 1759.36,
+      "end": 1760.26,
+      "text": "the distinctive color",
+      "chapter": null
+    },
+    {
+      "id": 1109,
+      "start": 1760.26,
+      "end": 1761.7,
+      "text": "known as Pompeian red,",
+      "chapter": null
+    },
+    {
+      "id": 1110,
+      "start": 1762.16,
+      "end": 1764.06,
+      "text": "made from iron rust pigments.",
+      "chapter": null
+    },
+    {
+      "id": 1111,
+      "start": 1765.14,
+      "end": 1766.06,
+      "text": "Study the detail.",
+      "chapter": null
+    },
+    {
+      "id": 1112,
+      "start": 1767.14,
+      "end": 1768.42,
+      "text": "Between the wall and the floor,",
+      "chapter": null
+    },
+    {
+      "id": 1113,
+      "start": 1768.88,
+      "end": 1770.66,
+      "text": "notice the lead humidity seal",
+      "chapter": null
+    },
+    {
+      "id": 1114,
+      "start": 1770.66,
+      "end": 1771.64,
+      "text": "designed to keep",
+      "chapter": null
+    },
+    {
+      "id": 1115,
+      "start": 1771.64,
+      "end": 1773.72,
+      "text": "the moisture-sensitive frescoes dry.",
+      "chapter": null
+    },
+    {
+      "id": 1116,
+      "start": 1773.72,
+      "end": 1775.88,
+      "text": "Had Leonardo da Vinci",
+      "chapter": null
+    },
+    {
+      "id": 1117,
+      "start": 1775.88,
+      "end": 1777.14,
+      "text": "taken this clever step,",
+      "chapter": null
+    },
+    {
+      "id": 1118,
+      "start": 1777.48,
+      "end": 1779.48,
+      "text": "his Last Supper in Milan",
+      "chapter": null
+    },
+    {
+      "id": 1119,
+      "start": 1779.48,
+      "end": 1781.5,
+      "text": "might be in better shape today.",
+      "chapter": null
+    },
+    {
+      "id": 1120,
+      "start": 1782.28,
+      "end": 1782.72,
+      "text": "That's right.",
+      "chapter": null
+    },
+    {
+      "id": 1121,
+      "start": 1783.64,
+      "end": 1784.86,
+      "text": "Continuing around the courtyard,",
+      "chapter": null
+    },
+    {
+      "id": 1122,
+      "start": 1785.4,
+      "end": 1787.1,
+      "text": "notice the square white stones",
+      "chapter": null
+    },
+    {
+      "id": 1123,
+      "start": 1787.1,
+      "end": 1788.2,
+      "text": "inlaid in the floor.",
+      "chapter": null
+    },
+    {
+      "id": 1124,
+      "start": 1789.26,
+      "end": 1791.06,
+      "text": "These are more of those cat's eyes.",
+      "chapter": null
+    },
+    {
+      "id": 1125,
+      "start": 1791.86,
+      "end": 1793.08,
+      "text": "Imagine these reflecting",
+      "chapter": null
+    },
+    {
+      "id": 1126,
+      "start": 1793.08,
+      "end": 1794.06,
+      "text": "like little eyes",
+      "chapter": null
+    },
+    {
+      "id": 1127,
+      "start": 1794.06,
+      "end": 1795.3,
+      "text": "as the brothers and their friends",
+      "chapter": null
+    },
+    {
+      "id": 1128,
+      "start": 1795.3,
+      "end": 1796.94,
+      "text": "wandered around by oil lamp",
+      "chapter": null
+    },
+    {
+      "id": 1129,
+      "start": 1796.94,
+      "end": 1797.76,
+      "text": "late at night.",
+      "chapter": null
+    },
+    {
+      "id": 1130,
+      "start": 1798.14,
+      "end": 1799.66,
+      "text": "With their sacks of gold,",
+      "chapter": null
+    },
+    {
+      "id": 1131,
+      "start": 1799.9,
+      "end": 1800.6,
+      "text": "bowls of fruit,",
+      "chapter": null
+    },
+    {
+      "id": 1132,
+      "start": 1800.86,
+      "end": 1801.72,
+      "text": "an enormous...",
+      "chapter": null
+    },
+    {
+      "id": 1133,
+      "start": 1801.72,
+      "end": 1802.56,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 1134,
+      "start": 1803.4,
+      "end": 1804.48,
+      "text": "Enormous egos.",
+      "chapter": null
+    },
+    {
+      "id": 1135,
+      "start": 1805.74,
+      "end": 1806.58,
+      "text": "In the yellow room,",
+      "chapter": null
+    },
+    {
+      "id": 1136,
+      "start": 1807.02,
+      "end": 1807.6,
+      "text": "near the exit,",
+      "chapter": null
+    },
+    {
+      "id": 1137,
+      "start": 1807.92,
+      "end": 1809.24,
+      "text": "more frescoes show off",
+      "chapter": null
+    },
+    {
+      "id": 1138,
+      "start": 1809.24,
+      "end": 1810.18,
+      "text": "ancient Rome's",
+      "chapter": null
+    },
+    {
+      "id": 1139,
+      "start": 1810.18,
+      "end": 1811.28,
+      "text": "mastery of perspective,",
+      "chapter": null
+    },
+    {
+      "id": 1140,
+      "start": 1811.7,
+      "end": 1812.9,
+      "text": "which would not be matched",
+      "chapter": null
+    },
+    {
+      "id": 1141,
+      "start": 1812.9,
+      "end": 1813.9,
+      "text": "elsewhere in Europe",
+      "chapter": null
+    },
+    {
+      "id": 1142,
+      "start": 1813.9,
+      "end": 1815.98,
+      "text": "for nearly 1,500 years.",
+      "chapter": null
+    },
+    {
+      "id": 1143,
+      "start": 1817.18,
+      "end": 1818.88,
+      "text": "Our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 1144,
+      "start": 1819.18,
+      "end": 1819.68,
+      "text": "the bakery,",
+      "chapter": null
+    },
+    {
+      "id": 1145,
+      "start": 1820.06,
+      "end": 1821.28,
+      "text": "is located about",
+      "chapter": null
+    },
+    {
+      "id": 1146,
+      "start": 1821.28,
+      "end": 1823.06,
+      "text": "150 yards south,",
+      "chapter": null
+    },
+    {
+      "id": 1147,
+      "start": 1823.2,
+      "end": 1823.86,
+      "text": "or downhill,",
+      "chapter": null
+    },
+    {
+      "id": 1148,
+      "start": 1824.36,
+      "end": 1825.48,
+      "text": "from the house of the Vetti.",
+      "chapter": null
+    },
+    {
+      "id": 1149,
+      "start": 1826.1,
+      "end": 1826.84,
+      "text": "To get there,",
+      "chapter": null
+    },
+    {
+      "id": 1150,
+      "start": 1827.04,
+      "end": 1828.12,
+      "text": "return to the street",
+      "chapter": null
+    },
+    {
+      "id": 1151,
+      "start": 1828.12,
+      "end": 1829.3,
+      "text": "in front of the house.",
+      "chapter": null
+    },
+    {
+      "id": 1152,
+      "start": 1830.12,
+      "end": 1831.22,
+      "text": "Facing the entrance",
+      "chapter": null
+    },
+    {
+      "id": 1153,
+      "start": 1831.22,
+      "end": 1832.52,
+      "text": "to the house of the Vetti,",
+      "chapter": null
+    },
+    {
+      "id": 1154,
+      "start": 1833.1,
+      "end": 1834.0,
+      "text": "turn left",
+      "chapter": null
+    },
+    {
+      "id": 1155,
+      "start": 1834.0,
+      "end": 1835.3,
+      "text": "and walk downhill",
+      "chapter": null
+    },
+    {
+      "id": 1156,
+      "start": 1835.3,
+      "end": 1837.12,
+      "text": "along Vicolo de Vetti.",
+      "chapter": null
+    },
+    {
+      "id": 1157,
+      "start": 1838.14,
+      "end": 1839.1,
+      "text": "Go one block",
+      "chapter": null
+    },
+    {
+      "id": 1158,
+      "start": 1839.1,
+      "end": 1840.3,
+      "text": "to where you dead end",
+      "chapter": null
+    },
+    {
+      "id": 1159,
+      "start": 1840.3,
+      "end": 1841.42,
+      "text": "at a T intersection",
+      "chapter": null
+    },
+    {
+      "id": 1160,
+      "start": 1841.42,
+      "end": 1843.44,
+      "text": "with Via della Fortuna.",
+      "chapter": null
+    },
+    {
+      "id": 1161,
+      "start": 1844.44,
+      "end": 1845.28,
+      "text": "The intersection",
+      "chapter": null
+    },
+    {
+      "id": 1162,
+      "start": 1845.28,
+      "end": 1846.88,
+      "text": "is marked by a stone fountain",
+      "chapter": null
+    },
+    {
+      "id": 1163,
+      "start": 1846.88,
+      "end": 1847.92,
+      "text": "with a bull's head",
+      "chapter": null
+    },
+    {
+      "id": 1164,
+      "start": 1847.92,
+      "end": 1848.58,
+      "text": "for a spout.",
+      "chapter": null
+    },
+    {
+      "id": 1165,
+      "start": 1849.52,
+      "end": 1850.6,
+      "text": "Intersections like this",
+      "chapter": null
+    },
+    {
+      "id": 1166,
+      "start": 1850.6,
+      "end": 1852.06,
+      "text": "were busy neighborhood centers",
+      "chapter": null
+    },
+    {
+      "id": 1167,
+      "start": 1852.06,
+      "end": 1853.34,
+      "text": "where the rent was highest",
+      "chapter": null
+    },
+    {
+      "id": 1168,
+      "start": 1853.34,
+      "end": 1854.56,
+      "text": "and people gathered.",
+      "chapter": null
+    },
+    {
+      "id": 1169,
+      "start": 1855.56,
+      "end": 1857.04,
+      "text": "From the intersection,",
+      "chapter": null
+    },
+    {
+      "id": 1170,
+      "start": 1857.48,
+      "end": 1858.26,
+      "text": "find the road",
+      "chapter": null
+    },
+    {
+      "id": 1171,
+      "start": 1858.26,
+      "end": 1859.8,
+      "text": "that lets you continue south.",
+      "chapter": null
+    },
+    {
+      "id": 1172,
+      "start": 1859.8,
+      "end": 1861.44,
+      "text": "You'll need to go left",
+      "chapter": null
+    },
+    {
+      "id": 1173,
+      "start": 1861.44,
+      "end": 1862.14,
+      "text": "a few steps,",
+      "chapter": null
+    },
+    {
+      "id": 1174,
+      "start": 1862.28,
+      "end": 1863.48,
+      "text": "then immediately right.",
+      "chapter": null
+    },
+    {
+      "id": 1175,
+      "start": 1864.36,
+      "end": 1865.54,
+      "text": "When you find the road,",
+      "chapter": null
+    },
+    {
+      "id": 1176,
+      "start": 1866.0,
+      "end": 1866.96,
+      "text": "continue south",
+      "chapter": null
+    },
+    {
+      "id": 1177,
+      "start": 1866.96,
+      "end": 1869.14,
+      "text": "along this gently curving road.",
+      "chapter": null
+    },
+    {
+      "id": 1178,
+      "start": 1870.14,
+      "end": 1872.14,
+      "text": "Mmm, what's that I smell?",
+      "chapter": null
+    },
+    {
+      "id": 1179,
+      "start": 1872.56,
+      "end": 1874.04,
+      "text": "Is that rolls or pizza?",
+      "chapter": null
+    },
+    {
+      "id": 1180,
+      "start": 1874.46,
+      "end": 1874.9,
+      "text": "Or...",
+      "chapter": null
+    },
+    {
+      "id": 1181,
+      "start": 1874.9,
+      "end": 1876.68,
+      "text": "You'll find out soon enough.",
+      "chapter": null
+    },
+    {
+      "id": 1182,
+      "start": 1877.34,
+      "end": 1879.0,
+      "text": "On the left side of the street",
+      "chapter": null
+    },
+    {
+      "id": 1183,
+      "start": 1879.0,
+      "end": 1880.0,
+      "text": "at number 22,",
+      "chapter": null
+    },
+    {
+      "id": 1184,
+      "start": 1880.54,
+      "end": 1882.48,
+      "text": "find four big stone cylinders",
+      "chapter": null
+    },
+    {
+      "id": 1185,
+      "start": 1882.48,
+      "end": 1885.24,
+      "text": "that mark the bakery.",
+      "chapter": null
+    },
+    {
+      "id": 1186,
+      "start": 1897.24,
+      "end": 1899.36,
+      "text": "The bakery and mill.",
+      "chapter": null
+    },
+    {
+      "id": 1187,
+      "start": 1900.32,
+      "end": 1902.02,
+      "text": "The stubby stone towers",
+      "chapter": null
+    },
+    {
+      "id": 1188,
+      "start": 1902.02,
+      "end": 1903.52,
+      "text": "are flour grinders.",
+      "chapter": null
+    },
+    {
+      "id": 1189,
+      "start": 1904.24,
+      "end": 1905.88,
+      "text": "Grain was poured into the top,",
+      "chapter": null
+    },
+    {
+      "id": 1190,
+      "start": 1906.48,
+      "end": 1907.72,
+      "text": "and donkeys or slaves",
+      "chapter": null
+    },
+    {
+      "id": 1191,
+      "start": 1907.72,
+      "end": 1908.86,
+      "text": "tread in a circle,",
+      "chapter": null
+    },
+    {
+      "id": 1192,
+      "start": 1909.22,
+      "end": 1910.34,
+      "text": "pushing wooden bars",
+      "chapter": null
+    },
+    {
+      "id": 1193,
+      "start": 1910.34,
+      "end": 1911.66,
+      "text": "that turned the stones.",
+      "chapter": null
+    },
+    {
+      "id": 1194,
+      "start": 1912.76,
+      "end": 1914.04,
+      "text": "The powdered grain",
+      "chapter": null
+    },
+    {
+      "id": 1195,
+      "start": 1914.04,
+      "end": 1915.2,
+      "text": "dropped out of the bottom",
+      "chapter": null
+    },
+    {
+      "id": 1196,
+      "start": 1915.2,
+      "end": 1916.0,
+      "text": "as flour,",
+      "chapter": null
+    },
+    {
+      "id": 1197,
+      "start": 1916.3,
+      "end": 1917.92,
+      "text": "flavored with tiny bits of rock.",
+      "chapter": null
+    },
+    {
+      "id": 1198,
+      "start": 1919.18,
+      "end": 1919.64,
+      "text": "Nearby,",
+      "chapter": null
+    },
+    {
+      "id": 1199,
+      "start": 1919.74,
+      "end": 1920.56,
+      "text": "the thing that looks like",
+      "chapter": null
+    },
+    {
+      "id": 1200,
+      "start": 1920.56,
+      "end": 1921.98,
+      "text": "a modern-day pizza oven",
+      "chapter": null
+    },
+    {
+      "id": 1201,
+      "start": 1921.98,
+      "end": 1923.56,
+      "text": "was a brick oven.",
+      "chapter": null
+    },
+    {
+      "id": 1202,
+      "start": 1924.36,
+      "end": 1925.02,
+      "text": "Each neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 1203,
+      "start": 1925.02,
+      "end": 1925.82,
+      "text": "had a bakery",
+      "chapter": null
+    },
+    {
+      "id": 1204,
+      "start": 1925.82,
+      "end": 1926.9,
+      "text": "just like this.",
+      "chapter": null
+    },
+    {
+      "id": 1205,
+      "start": 1928.16,
+      "end": 1929.68,
+      "text": "Continue down the curving road",
+      "chapter": null
+    },
+    {
+      "id": 1206,
+      "start": 1929.68,
+      "end": 1931.08,
+      "text": "to the next intersection.",
+      "chapter": null
+    },
+    {
+      "id": 1207,
+      "start": 1931.68,
+      "end": 1933.44,
+      "text": "That's Via Della Agustale.",
+      "chapter": null
+    },
+    {
+      "id": 1208,
+      "start": 1934.38,
+      "end": 1935.4,
+      "text": "As you walk,",
+      "chapter": null
+    },
+    {
+      "id": 1209,
+      "start": 1935.72,
+      "end": 1937.04,
+      "text": "look at the destructive power",
+      "chapter": null
+    },
+    {
+      "id": 1210,
+      "start": 1937.04,
+      "end": 1938.38,
+      "text": "of all the plants and vines",
+      "chapter": null
+    },
+    {
+      "id": 1211,
+      "start": 1938.38,
+      "end": 1939.34,
+      "text": "that you see around you.",
+      "chapter": null
+    },
+    {
+      "id": 1212,
+      "start": 1940.28,
+      "end": 1940.64,
+      "text": "Also,",
+      "chapter": null
+    },
+    {
+      "id": 1213,
+      "start": 1941.0,
+      "end": 1941.84,
+      "text": "notice how deep",
+      "chapter": null
+    },
+    {
+      "id": 1214,
+      "start": 1941.84,
+      "end": 1942.76,
+      "text": "the chariot grooves",
+      "chapter": null
+    },
+    {
+      "id": 1215,
+      "start": 1942.76,
+      "end": 1944.34,
+      "text": "have worn into the pavement.",
+      "chapter": null
+    },
+    {
+      "id": 1216,
+      "start": 1945.4,
+      "end": 1946.54,
+      "text": "Deep grooves like these",
+      "chapter": null
+    },
+    {
+      "id": 1217,
+      "start": 1946.54,
+      "end": 1947.76,
+      "text": "could break wagon wheels.",
+      "chapter": null
+    },
+    {
+      "id": 1218,
+      "start": 1948.84,
+      "end": 1949.18,
+      "text": "Next,",
+      "chapter": null
+    },
+    {
+      "id": 1219,
+      "start": 1949.4,
+      "end": 1950.34,
+      "text": "you suddenly reach",
+      "chapter": null
+    },
+    {
+      "id": 1220,
+      "start": 1950.34,
+      "end": 1951.76,
+      "text": "an ungroovy stretch",
+      "chapter": null
+    },
+    {
+      "id": 1221,
+      "start": 1951.76,
+      "end": 1952.32,
+      "text": "of the street.",
+      "chapter": null
+    },
+    {
+      "id": 1222,
+      "start": 1953.18,
+      "end": 1954.5,
+      "text": "This road was in the process",
+      "chapter": null
+    },
+    {
+      "id": 1223,
+      "start": 1954.5,
+      "end": 1955.7,
+      "text": "of being repaved",
+      "chapter": null
+    },
+    {
+      "id": 1224,
+      "start": 1955.7,
+      "end": 1956.94,
+      "text": "when Vesuvius blew.",
+      "chapter": null
+    },
+    {
+      "id": 1225,
+      "start": 1957.8,
+      "end": 1959.42,
+      "text": "When the curvy road",
+      "chapter": null
+    },
+    {
+      "id": 1226,
+      "start": 1959.42,
+      "end": 1960.72,
+      "text": "reaches the intersection",
+      "chapter": null
+    },
+    {
+      "id": 1227,
+      "start": 1960.72,
+      "end": 1962.48,
+      "text": "with Via Della Agustale,",
+      "chapter": null
+    },
+    {
+      "id": 1228,
+      "start": 1962.94,
+      "end": 1963.7,
+      "text": "turn left,",
+      "chapter": null
+    },
+    {
+      "id": 1229,
+      "start": 1964.26,
+      "end": 1965.06,
+      "text": "head east,",
+      "chapter": null
+    },
+    {
+      "id": 1230,
+      "start": 1965.3,
+      "end": 1966.34,
+      "text": "about 50 yards",
+      "chapter": null
+    },
+    {
+      "id": 1231,
+      "start": 1966.34,
+      "end": 1967.32,
+      "text": "down this street",
+      "chapter": null
+    },
+    {
+      "id": 1232,
+      "start": 1967.32,
+      "end": 1968.6,
+      "text": "to number 44",
+      "chapter": null
+    },
+    {
+      "id": 1233,
+      "start": 1968.6,
+      "end": 1969.72,
+      "text": "on the left.",
+      "chapter": null
+    },
+    {
+      "id": 1234,
+      "start": 1970.66,
+      "end": 1971.34,
+      "text": "Here you'll find",
+      "chapter": null
+    },
+    {
+      "id": 1235,
+      "start": 1971.34,
+      "end": 1972.6,
+      "text": "the Taberna Hedones,",
+      "chapter": null
+    },
+    {
+      "id": 1236,
+      "start": 1972.86,
+      "end": 1973.86,
+      "text": "an ancient tavern.",
+      "chapter": null
+    },
+    {
+      "id": 1237,
+      "start": 1974.32,
+      "end": 1974.56,
+      "text": "Great.",
+      "chapter": null
+    },
+    {
+      "id": 1238,
+      "start": 1974.64,
+      "end": 1975.2,
+      "text": "I'm thirsty.",
+      "chapter": null
+    },
+    {
+      "id": 1239,
+      "start": 1975.68,
+      "end": 1976.6,
+      "text": "It's been closed",
+      "chapter": null
+    },
+    {
+      "id": 1240,
+      "start": 1976.6,
+      "end": 1977.82,
+      "text": "for 2,000 years.",
+      "chapter": null
+    },
+    {
+      "id": 1241,
+      "start": 1978.24,
+      "end": 1978.52,
+      "text": "Oh.",
+      "chapter": null
+    },
+    {
+      "id": 1242,
+      "start": 1979.04,
+      "end": 1980.14,
+      "text": "But its original floor",
+      "chapter": null
+    },
+    {
+      "id": 1243,
+      "start": 1980.14,
+      "end": 1981.16,
+      "text": "mosaic is intact.",
+      "chapter": null
+    },
+    {
+      "id": 1244,
+      "start": 1981.74,
+      "end": 1982.06,
+      "text": "Great.",
+      "chapter": null
+    },
+    {
+      "id": 1245,
+      "start": 1982.36,
+      "end": 1983.08,
+      "text": "Can I take a peek?",
+      "chapter": null
+    },
+    {
+      "id": 1246,
+      "start": 1983.42,
+      "end": 1983.74,
+      "text": "Sure.",
+      "chapter": null
+    },
+    {
+      "id": 1247,
+      "start": 1984.12,
+      "end": 1984.86,
+      "text": "When you're done,",
+      "chapter": null
+    },
+    {
+      "id": 1248,
+      "start": 1985.08,
+      "end": 1985.84,
+      "text": "continue on.",
+      "chapter": null
+    },
+    {
+      "id": 1249,
+      "start": 1986.7,
+      "end": 1988.0,
+      "text": "Just past the tavern,",
+      "chapter": null
+    },
+    {
+      "id": 1250,
+      "start": 1988.32,
+      "end": 1988.92,
+      "text": "turn right,",
+      "chapter": null
+    },
+    {
+      "id": 1251,
+      "start": 1989.04,
+      "end": 1989.9,
+      "text": "and walk downhill.",
+      "chapter": null
+    },
+    {
+      "id": 1252,
+      "start": 1990.88,
+      "end": 1992.22,
+      "text": "Find number 18",
+      "chapter": null
+    },
+    {
+      "id": 1253,
+      "start": 1992.22,
+      "end": 1993.76,
+      "text": "on the right-hand side",
+      "chapter": null
+    },
+    {
+      "id": 1254,
+      "start": 1993.76,
+      "end": 1994.32,
+      "text": "of the street.",
+      "chapter": null
+    },
+    {
+      "id": 1255,
+      "start": 1997.98,
+      "end": 2011.32,
+      "text": "The brothel or lupinare.",
+      "chapter": null
+    },
+    {
+      "id": 1256,
+      "start": 2012.76,
+      "end": 2014.3,
+      "text": "You'll find the biggest crowds",
+      "chapter": null
+    },
+    {
+      "id": 1257,
+      "start": 2014.3,
+      "end": 2015.54,
+      "text": "in Pompeii at a place",
+      "chapter": null
+    },
+    {
+      "id": 1258,
+      "start": 2015.54,
+      "end": 2016.72,
+      "text": "that was also popular",
+      "chapter": null
+    },
+    {
+      "id": 1259,
+      "start": 2016.72,
+      "end": 2017.96,
+      "text": "2,000 years ago,",
+      "chapter": null
+    },
+    {
+      "id": 1260,
+      "start": 2018.26,
+      "end": 2018.92,
+      "text": "the brothel.",
+      "chapter": null
+    },
+    {
+      "id": 1261,
+      "start": 2019.78,
+      "end": 2023.48,
+      "text": "Back then, a prostitute was nicknamed Lupa, or She-Wolf,",
+      "chapter": null
+    },
+    {
+      "id": 1262,
+      "start": 2024.26,
+      "end": 2027.44,
+      "text": "alluding to the call they made when trying to attract business.",
+      "chapter": null
+    },
+    {
+      "id": 1263,
+      "start": 2027.92,
+      "end": 2029.02,
+      "text": "Ow! Ow! Ow!",
+      "chapter": null
+    },
+    {
+      "id": 1264,
+      "start": 2031.24,
+      "end": 2034.7,
+      "text": "Stepping inside, you'll see that the brothel was a simple place",
+      "chapter": null
+    },
+    {
+      "id": 1265,
+      "start": 2034.7,
+      "end": 2039.46,
+      "text": "with a few cell-like bedrooms and beds and pillows made of stone.",
+      "chapter": null
+    },
+    {
+      "id": 1266,
+      "start": 2040.84,
+      "end": 2043.9,
+      "text": "Notice that the bed legs came with little disc-like barriers",
+      "chapter": null
+    },
+    {
+      "id": 1267,
+      "start": 2043.9,
+      "end": 2045.6,
+      "text": "to keep critters from crawling up.",
+      "chapter": null
+    },
+    {
+      "id": 1268,
+      "start": 2046.68,
+      "end": 2048.8,
+      "text": "The ancient graffiti on the walls includes",
+      "chapter": null
+    },
+    {
+      "id": 1269,
+      "start": 2048.8,
+      "end": 2051.18,
+      "text": "tallies and exotic names of the women,",
+      "chapter": null
+    },
+    {
+      "id": 1270,
+      "start": 2051.88,
+      "end": 2055.44,
+      "text": "indicating that prostitutes came from all corners of the Mediterranean.",
+      "chapter": null
+    },
+    {
+      "id": 1271,
+      "start": 2056.16,
+      "end": 2060.26,
+      "text": "The graffiti also served as feedback from satisfied customers.",
+      "chapter": null
+    },
+    {
+      "id": 1272,
+      "start": 2061.82,
+      "end": 2063.62,
+      "text": "The faded frescoes above the cells",
+      "chapter": null
+    },
+    {
+      "id": 1273,
+      "start": 2063.62,
+      "end": 2066.48,
+      "text": "may have been a kind of menu for services offered.",
+      "chapter": null
+    },
+    {
+      "id": 1274,
+      "start": 2067.8,
+      "end": 2069.98,
+      "text": "One woman is depicted wearing an early bra.",
+      "chapter": null
+    },
+    {
+      "id": 1275,
+      "start": 2071.38,
+      "end": 2075.22,
+      "text": "Note that the women are idealized, always shown with white skin,",
+      "chapter": null
+    },
+    {
+      "id": 1276,
+      "start": 2076.06,
+      "end": 2077.46,
+      "text": "which was considered beautiful",
+      "chapter": null
+    },
+    {
+      "id": 1277,
+      "start": 2077.46,
+      "end": 2081.3,
+      "text": "and contrasted with the darker skin of their horny customers.",
+      "chapter": null
+    },
+    {
+      "id": 1278,
+      "start": 2081.3,
+      "end": 2085.66,
+      "text": "We have one more stop, the theater.",
+      "chapter": null
+    },
+    {
+      "id": 1279,
+      "start": 2086.42,
+      "end": 2089.02,
+      "text": "When you're ready to continue, leave the brothel,",
+      "chapter": null
+    },
+    {
+      "id": 1280,
+      "start": 2089.38,
+      "end": 2091.88,
+      "text": "go right, then take the first left.",
+      "chapter": null
+    },
+    {
+      "id": 1281,
+      "start": 2092.4,
+      "end": 2093.68,
+      "text": "Continue going downhill.",
+      "chapter": null
+    },
+    {
+      "id": 1282,
+      "start": 2094.76,
+      "end": 2097.64,
+      "text": "After two blocks, you reach the intersection",
+      "chapter": null
+    },
+    {
+      "id": 1283,
+      "start": 2097.64,
+      "end": 2099.56,
+      "text": "with Pompeii's main drag,",
+      "chapter": null
+    },
+    {
+      "id": 1284,
+      "start": 2099.56,
+      "end": 2101.28,
+      "text": "Via Abundanza.",
+      "chapter": null
+    },
+    {
+      "id": 1285,
+      "start": 2101.28,
+      "end": 2105.42,
+      "text": "At this intersection, you're at the center of Pompeii's action.",
+      "chapter": null
+    },
+    {
+      "id": 1286,
+      "start": 2106.02,
+      "end": 2109.84,
+      "text": "To your right, Via Abundanza leads to the forum and to the exit.",
+      "chapter": null
+    },
+    {
+      "id": 1287,
+      "start": 2110.48,
+      "end": 2113.56,
+      "text": "To the left, the road takes you to the huge amphitheater,",
+      "chapter": null
+    },
+    {
+      "id": 1288,
+      "start": 2113.72,
+      "end": 2115.06,
+      "text": "a 10-minute walk east.",
+      "chapter": null
+    },
+    {
+      "id": 1289,
+      "start": 2115.6,
+      "end": 2118.76,
+      "text": "It's impressive, but we won't go there on this guided walk.",
+      "chapter": null
+    },
+    {
+      "id": 1290,
+      "start": 2118.76,
+      "end": 2122.42,
+      "text": "For now, turn left on Via Abundanza",
+      "chapter": null
+    },
+    {
+      "id": 1291,
+      "start": 2122.42,
+      "end": 2124.26,
+      "text": "in the direction of that amphitheater",
+      "chapter": null
+    },
+    {
+      "id": 1292,
+      "start": 2124.26,
+      "end": 2126.48,
+      "text": "and go about 150 yards.",
+      "chapter": null
+    },
+    {
+      "id": 1293,
+      "start": 2127.16,
+      "end": 2129.46,
+      "text": "Then turn right on Via Stabiana,",
+      "chapter": null
+    },
+    {
+      "id": 1294,
+      "start": 2129.82,
+      "end": 2132.86,
+      "text": "which leads downhill to the cute Teatro Piccolo,",
+      "chapter": null
+    },
+    {
+      "id": 1295,
+      "start": 2133.4,
+      "end": 2134.48,
+      "text": "or Little Theater.",
+      "chapter": null
+    },
+    {
+      "id": 1296,
+      "start": 2135.24,
+      "end": 2136.76,
+      "text": "Go inside and check it out.",
+      "chapter": null
+    },
+    {
+      "id": 1297,
+      "start": 2137.4,
+      "end": 2139.98,
+      "text": "From there, follow signs to the nearby",
+      "chapter": null
+    },
+    {
+      "id": 1298,
+      "start": 2139.98,
+      "end": 2141.84,
+      "text": "and much bigger main theater.",
+      "chapter": null
+    },
+    {
+      "id": 1299,
+      "start": 2141.84,
+      "end": 2154.34,
+      "text": "The Theater",
+      "chapter": null
+    },
+    {
+      "id": 1300,
+      "start": 2154.34,
+      "end": 2158.38,
+      "text": "Pompeii's theater is built in the Greek style,",
+      "chapter": null
+    },
+    {
+      "id": 1301,
+      "start": 2158.86,
+      "end": 2161.38,
+      "text": "that is, built into the curve of a hillside.",
+      "chapter": null
+    },
+    {
+      "id": 1302,
+      "start": 2162.14,
+      "end": 2164.98,
+      "text": "It's built that way because it actually was a Greek theater",
+      "chapter": null
+    },
+    {
+      "id": 1303,
+      "start": 2164.98,
+      "end": 2169.14,
+      "text": "back when Pompeii was a Greek port founded in 470 B.C.",
+      "chapter": null
+    },
+    {
+      "id": 1304,
+      "start": 2169.14,
+      "end": 2173.1,
+      "text": "By Roman times, the theater could seat 5,000 people",
+      "chapter": null
+    },
+    {
+      "id": 1305,
+      "start": 2173.1,
+      "end": 2176.12,
+      "text": "in three sets of seats, all with different prices.",
+      "chapter": null
+    },
+    {
+      "id": 1306,
+      "start": 2177.1,
+      "end": 2177.7,
+      "text": "Check them out.",
+      "chapter": null
+    },
+    {
+      "id": 1307,
+      "start": 2178.52,
+      "end": 2181.52,
+      "text": "Closest to the stage was the five marble terraces,",
+      "chapter": null
+    },
+    {
+      "id": 1308,
+      "start": 2182.0,
+      "end": 2184.56,
+      "text": "which were filled with romantic wooden seats for two.",
+      "chapter": null
+    },
+    {
+      "id": 1309,
+      "start": 2185.56,
+      "end": 2187.1,
+      "text": "Next was the main section.",
+      "chapter": null
+    },
+    {
+      "id": 1310,
+      "start": 2188.1,
+      "end": 2191.04,
+      "text": "And finally, notice the cheap nosebleed section,",
+      "chapter": null
+    },
+    {
+      "id": 1311,
+      "start": 2191.34,
+      "end": 2192.72,
+      "text": "surviving only up on the right.",
+      "chapter": null
+    },
+    {
+      "id": 1312,
+      "start": 2193.68,
+      "end": 2195.82,
+      "text": "The square stones above the cheap seats",
+      "chapter": null
+    },
+    {
+      "id": 1313,
+      "start": 2195.82,
+      "end": 2197.8,
+      "text": "once supported a canvas awning.",
+      "chapter": null
+    },
+    {
+      "id": 1314,
+      "start": 2197.8,
+      "end": 2202.02,
+      "text": "Take note of the high-profile box seats flanking the stage.",
+      "chapter": null
+    },
+    {
+      "id": 1315,
+      "start": 2202.24,
+      "end": 2203.7,
+      "text": "These were for guests of honor.",
+      "chapter": null
+    },
+    {
+      "id": 1316,
+      "start": 2205.18,
+      "end": 2207.32,
+      "text": "Also, from this perch in the upper part of the theater,",
+      "chapter": null
+    },
+    {
+      "id": 1317,
+      "start": 2207.64,
+      "end": 2208.94,
+      "text": "you can look beyond the theater",
+      "chapter": null
+    },
+    {
+      "id": 1318,
+      "start": 2208.94,
+      "end": 2210.84,
+      "text": "to see the colonnaded courtyard nearby",
+      "chapter": null
+    },
+    {
+      "id": 1319,
+      "start": 2210.84,
+      "end": 2212.82,
+      "text": "that housed the Gladiator Barracks.",
+      "chapter": null
+    },
+    {
+      "id": 1320,
+      "start": 2213.94,
+      "end": 2215.54,
+      "text": "Gladiators lived in tiny rooms,",
+      "chapter": null
+    },
+    {
+      "id": 1321,
+      "start": 2215.68,
+      "end": 2216.46,
+      "text": "trained in the courtyard,",
+      "chapter": null
+    },
+    {
+      "id": 1322,
+      "start": 2216.68,
+      "end": 2219.74,
+      "text": "and fought in the nearby amphitheater or Gladiator Arena.",
+      "chapter": null
+    },
+    {
+      "id": 1323,
+      "start": 2221.02,
+      "end": 2223.36,
+      "text": "There's so much more of Pompeii to explore,",
+      "chapter": null
+    },
+    {
+      "id": 1324,
+      "start": 2223.36,
+      "end": 2225.9,
+      "text": "but by now, you've seen the highlights,",
+      "chapter": null
+    },
+    {
+      "id": 1325,
+      "start": 2226.2,
+      "end": 2228.64,
+      "text": "the homes, shops, and temples of those people",
+      "chapter": null
+    },
+    {
+      "id": 1326,
+      "start": 2228.64,
+      "end": 2232.0,
+      "text": "whose busy lives were suddenly stopped and preserved forever",
+      "chapter": null
+    },
+    {
+      "id": 1327,
+      "start": 2232.0,
+      "end": 2235.76,
+      "text": "by the eruption of Mount Vesuvius 2,000 years ago.",
+      "chapter": null
+    },
+    {
+      "id": 1328,
+      "start": 2235.76,
+      "end": 2240.26,
+      "text": "We hope you've enjoyed this slice of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 1329,
+      "start": 2240.66,
+      "end": 2243.44,
+      "text": "Thanks to Gene Openshaw, the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 1330,
+      "start": 2244.14,
+      "end": 2245.64,
+      "text": "If you're planning more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 1331,
+      "start": 2245.9,
+      "end": 2248.44,
+      "text": "we have lots of audio tours available for Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1332,
+      "start": 2248.78,
+      "end": 2250.82,
+      "text": "including a walk through the heart of Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1333,
+      "start": 2251.24,
+      "end": 2253.02,
+      "text": "the Colosseum, the Roman Forum,",
+      "chapter": null
+    },
+    {
+      "id": 1334,
+      "start": 2253.34,
+      "end": 2255.04,
+      "text": "the Pantheon, St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 1335,
+      "start": 2255.24,
+      "end": 2257.22,
+      "text": "the Vatican Museums and Sistine Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 1336,
+      "start": 2257.54,
+      "end": 2259.48,
+      "text": "as well as walks through Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 1337,
+      "start": 2259.48,
+      "end": 2260.64,
+      "text": "the Jewish Ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 1338,
+      "start": 2260.94,
+      "end": 2263.48,
+      "text": "and the remains of Ostia and Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 1339,
+      "start": 2263.48,
+      "end": 2265.4,
+      "text": "In one day?",
+      "chapter": null
+    },
+    {
+      "id": 1340,
+      "start": 2265.64,
+      "end": 2266.1,
+      "text": "No.",
+      "chapter": null
+    },
+    {
+      "id": 1341,
+      "start": 2267.02,
+      "end": 2268.74,
+      "text": "Remember, this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 1342,
+      "start": 2268.74,
+      "end": 2270.44,
+      "text": "from the Rick Steves' Rome Guidebook",
+      "chapter": null
+    },
+    {
+      "id": 1343,
+      "start": 2270.44,
+      "end": 2272.6,
+      "text": "by Rick Steves and Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 1344,
+      "start": 2273.26,
+      "end": 2275.76,
+      "text": "For more details on eating, sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 1345,
+      "start": 2275.9,
+      "end": 2276.88,
+      "text": "and sightseeing in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1346,
+      "start": 2277.22,
+      "end": 2279.36,
+      "text": "refer to the latest edition of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1347,
+      "start": 2279.84,
+      "end": 2282.54,
+      "text": "For more free audio tours and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 1348,
+      "start": 2282.82,
+      "end": 2285.34,
+      "text": "and for information about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 1349,
+      "start": 2285.64,
+      "end": 2287.12,
+      "text": "bus tours, and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1350,
+      "start": 2287.12,
+      "end": 2290.34,
+      "text": "visit our website at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1351,
+      "start": 2291.34,
+      "end": 2292.62,
+      "text": "This tour was produced by",
+      "chapter": null
+    },
+    {
+      "id": 1352,
+      "start": 2292.62,
+      "end": 2294.4,
+      "text": "Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1353,
+      "start": 2294.96,
+      "end": 2295.36,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 1354,
+      "start": 2295.92,
+      "end": 2296.24,
+      "text": "Ciao.",
+      "chapter": null
+    },
+    {
+      "id": 1355,
+      "start": 2296.54,
+      "end": 2297.98,
+      "text": "And bon viaggio.",
+      "chapter": null
+    }
+  ]
+}

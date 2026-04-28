@@ -1,0 +1,7855 @@
+{
+  "source": "rome-trastevere [rome-trastevere].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "rome-trastevere",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/rome-trastevere.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.96,
+      "end": 2.6,
+      "text": "A Trastevere walk.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 4.24,
+      "end": 5.98,
+      "text": "Trastevere, the colorful neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 5.98,
+      "end": 7.62,
+      "text": "across the river from downtown Rome,",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 7.92,
+      "end": 9.76,
+      "text": "is the place to immerse yourself",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 9.76,
+      "end": 12.0,
+      "text": "in the crustier side of the eternal city.",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 12.62,
+      "end": 14.54,
+      "text": "You'll discover a secret hidden city",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 14.54,
+      "end": 16.18,
+      "text": "of heroic young martyrs,",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 16.48,
+      "end": 17.9,
+      "text": "lovers kissing on Vespas,",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 18.1,
+      "end": 19.92,
+      "text": "and feisty Trastevereini,",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 20.24,
+      "end": 21.6,
+      "text": "old-timers who pride themselves",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 21.6,
+      "end": 23.02,
+      "text": "on never-setting foot",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 23.02,
+      "end": 25.22,
+      "text": "on the opposite bank of the Tiber River.",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 27.36,
+      "end": 28.84,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 28.84,
+      "end": 31.18,
+      "text": "Thanks for joining me on this half-mile walk",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 31.18,
+      "end": 32.72,
+      "text": "from the island in the Tiber River",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 32.72,
+      "end": 35.38,
+      "text": "to the Church of Santa Maria in Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 36.04,
+      "end": 38.32,
+      "text": "This walk is designed to train your eye",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 38.32,
+      "end": 40.1,
+      "text": "to see Rome more intimately.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 41.12,
+      "end": 43.92,
+      "text": "Along with old churches, statues, and mosaics,",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 44.14,
+      "end": 46.14,
+      "text": "we'll see the Rome of today.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 46.98,
+      "end": 48.54,
+      "text": "Apartments with rooftop terraces,",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 49.12,
+      "end": 50.6,
+      "text": "kids playing soccer in the piazza,",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 50.84,
+      "end": 53.24,
+      "text": "and narrow lanes draped with drying laundry.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 54.32,
+      "end": 56.66,
+      "text": "The walk works well any time of day.",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 56.66,
+      "end": 58.22,
+      "text": "In the morning, it's cool,",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 58.22,
+      "end": 59.5,
+      "text": "and the churches are open.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 60.0,
+      "end": 62.18,
+      "text": "At dusk, it's especially atmospheric,",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 62.18,
+      "end": 63.88,
+      "text": "and you could top off your walk",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 63.88,
+      "end": 65.08,
+      "text": "with a memorable meal.",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 65.72,
+      "end": 66.56,
+      "text": "However you play it,",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 66.76,
+      "end": 68.12,
+      "text": "don't miss a chance to see",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 68.12,
+      "end": 69.86,
+      "text": "a slice of backdoor Rome",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 69.86,
+      "end": 71.64,
+      "text": "in the district across the river",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 71.64,
+      "end": 73.48,
+      "text": "known as Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 73.48,
+      "end": 79.86,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 80.22,
+      "end": 82.76,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 83.26,
+      "end": 84.0,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 84.54,
+      "end": 85.4,
+      "text": "Ciao, Ricardo.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 86.12,
+      "end": 87.84,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 87.84,
+      "end": 89.96,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 90.34,
+      "end": 92.78,
+      "text": "And my first tip is to be sure",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 92.78,
+      "end": 94.44,
+      "text": "you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 94.9,
+      "end": 97.84,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 98.22,
+      "end": 100.32,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 100.32,
+      "end": 101.4,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 101.92,
+      "end": 104.08,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 104.28,
+      "end": 105.88,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 106.42,
+      "end": 109.48,
+      "text": "There's also tips on how to use this audio tour,",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 109.6,
+      "end": 111.12,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 111.6,
+      "end": 114.1,
+      "text": "Yes, so pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 114.1,
+      "end": 117.02,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 117.1,
+      "end": 118.82,
+      "text": "It's okay. We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 119.44,
+      "end": 120.02,
+      "text": "And then...",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 120.86,
+      "end": 122.6,
+      "text": "Let the tour begin!",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 122.6,
+      "end": 125.6,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 125.92,
+      "end": 128.26,
+      "text": "Isola Tiburina and the Tiber River.",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 132.7,
+      "end": 134.98,
+      "text": "Start at Isola Tiburina,",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 135.36,
+      "end": 136.88,
+      "text": "the island in the Tiber River,",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 137.36,
+      "end": 139.72,
+      "text": "crossed by a bridge, Ponte Cestio.",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 140.44,
+      "end": 142.6,
+      "text": "This bridge has led from downtown Rome",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 142.6,
+      "end": 143.92,
+      "text": "to the Trastevere neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 143.92,
+      "end": 145.56,
+      "text": "since ancient times.",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 146.38,
+      "end": 149.12,
+      "text": "In fact, Trastevere literally means",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 149.12,
+      "end": 150.38,
+      "text": "across the Tiberi,",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 150.52,
+      "end": 152.28,
+      "text": "or the other side of the Tiber River.",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 153.46,
+      "end": 155.72,
+      "text": "Begin halfway across the Ponte Cestio",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 155.72,
+      "end": 157.14,
+      "text": "at the high point of the bridge.",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 157.7,
+      "end": 160.24,
+      "text": "Note that the bridge is also called Ponte Fabricio.",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 161.48,
+      "end": 163.56,
+      "text": "Enjoy the view of the river and the island",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 163.56,
+      "end": 165.0,
+      "text": "from the high point of the bridge",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 165.0,
+      "end": 166.92,
+      "text": "as Rick sets the scene.",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 168.38,
+      "end": 170.5,
+      "text": "Rome got its start 3,000 years ago",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 170.5,
+      "end": 172.66,
+      "text": "along the Tiber River, right about here.",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 173.5,
+      "end": 176.04,
+      "text": "This was as far upstream as big boats could sail,",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 176.04,
+      "end": 179.08,
+      "text": "and the first place the river could be crossed by bridge.",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 179.86,
+      "end": 181.12,
+      "text": "As a center of river trade,",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 181.12,
+      "end": 183.74,
+      "text": "Rome connected the interior of the Italian peninsula",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 183.74,
+      "end": 184.8,
+      "text": "with the Mediterranean.",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 186.12,
+      "end": 188.76,
+      "text": "The area below you would have been bustling in ancient times.",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 189.04,
+      "end": 190.96,
+      "text": "Look down and imagine a busy little port,",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 191.14,
+      "end": 192.68,
+      "text": "water mills, ramshackle boats,",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 192.8,
+      "end": 193.9,
+      "text": "and platforms for fishing.",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 194.96,
+      "end": 197.56,
+      "text": "The island itself was once the site of a temple",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 197.56,
+      "end": 200.64,
+      "text": "dedicated to Asclepius, the god of medicine.",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 201.66,
+      "end": 203.78,
+      "text": "Ancient Romans who were ill spent the night here",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 203.78,
+      "end": 206.56,
+      "text": "and left little statues of their healed body parts,",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 207.0,
+      "end": 210.06,
+      "text": "feet, livers, hearts, and so on, as thank-you notes.",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 211.24,
+      "end": 212.62,
+      "text": "This tradition survives.",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 213.06,
+      "end": 214.14,
+      "text": "Today, throughout Italy,",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 214.42,
+      "end": 217.44,
+      "text": "Catholic altars are often encrusted with votive offerings,",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 218.0,
+      "end": 220.2,
+      "text": "symbolizing gratitude for answered prayers.",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 221.4,
+      "end": 222.78,
+      "text": "During plagues and epidemics,",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 223.12,
+      "end": 224.82,
+      "text": "the sick were isolated on this island.",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 225.78,
+      "end": 227.62,
+      "text": "These days, the island's largest building",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 227.62,
+      "end": 229.3,
+      "text": "is the Fata Bene Fratelli,",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 229.3,
+      "end": 232.38,
+      "text": "the public hospital favored by Roman women for childbirth.",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 233.08,
+      "end": 235.78,
+      "text": "The island's reputation for medical care lives on.",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 236.88,
+      "end": 238.04,
+      "text": "The high point of the bridge,",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 238.2,
+      "end": 239.56,
+      "text": "which you're probably leaning on,",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 239.72,
+      "end": 241.78,
+      "text": "is an ancient stone with a faded inscription.",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 242.52,
+      "end": 244.98,
+      "text": "It dates from 370 A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 244.98,
+      "end": 245.8,
+      "text": "when this bridge,",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 246.08,
+      "end": 248.5,
+      "text": "which was already at that point 400 years old,",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 248.64,
+      "end": 249.36,
+      "text": "was rebuilt.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 250.08,
+      "end": 252.72,
+      "text": "The eroding plaque is stapled into the balustrade",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 252.72,
+      "end": 254.4,
+      "text": "like a piece of recycled scrap.",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 254.4,
+      "end": 257.52,
+      "text": "Look at the top line, just right of center,",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 257.82,
+      "end": 259.96,
+      "text": "and run your fingers over the word.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 260.6,
+      "end": 260.96,
+      "text": "Caesar.",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 262.36,
+      "end": 264.92,
+      "text": "This part of the Tiber River flooded frequently,",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 265.32,
+      "end": 267.88,
+      "text": "which unfortunately made the once miserable land",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 267.88,
+      "end": 269.9,
+      "text": "on the north bank the ideal location",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 269.9,
+      "end": 271.54,
+      "text": "for the medieval Jewish ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 272.76,
+      "end": 273.94,
+      "text": "In the 1870s,",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 274.0,
+      "end": 275.66,
+      "text": "the Romans removed the threat of flooding",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 275.66,
+      "end": 277.5,
+      "text": "by practically walling off the Tiber.",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 278.02,
+      "end": 280.24,
+      "text": "They built the tall, anonymous embankments",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 280.24,
+      "end": 283.2,
+      "text": "that continue to isolate the river from the city today.",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 283.2,
+      "end": 286.74,
+      "text": "Now, let's plunge into Trastebury.",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 287.48,
+      "end": 290.12,
+      "text": "Head south, away from the island in the Tiber.",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 291.04,
+      "end": 292.1,
+      "text": "Along the riverbank,",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 292.22,
+      "end": 295.3,
+      "text": "you'll pass the green kiosk called Sora Morella.",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 295.72,
+      "end": 296.38,
+      "text": "It's on the right.",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 297.14,
+      "end": 297.7,
+      "text": "In warm weather,",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 298.04,
+      "end": 299.4,
+      "text": "this is the most famous vendor",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 299.4,
+      "end": 302.32,
+      "text": "of the local summer refresher called Gratakeka,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 302.68,
+      "end": 305.7,
+      "text": "shaved ice with fruit-flavored syrup and chopped fruit.",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 306.08,
+      "end": 307.7,
+      "text": "It's similar to an American granita.",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 308.08,
+      "end": 308.52,
+      "text": "Mmm.",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 309.32,
+      "end": 310.66,
+      "text": "Cross the busy boulevard",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 310.66,
+      "end": 313.76,
+      "text": "and go down the steps into the car-filled square.",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 314.16,
+      "end": 316.44,
+      "text": "It's called Piazza in Piscinula.",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 317.14,
+      "end": 319.72,
+      "text": "I'll grab a Gratakeka and catch up later.",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 319.72,
+      "end": 345.76,
+      "text": "next next next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 345.76,
+      "end": 345.76,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 350.06,
+      "end": 351.38,
+      "text": "Piazza in Piscinula.",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 352.6,
+      "end": 355.3,
+      "text": "This square is famous for its church bell tower.",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 355.72,
+      "end": 358.14,
+      "text": "That's the cute little thing directly across from the bridge.",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 358.98,
+      "end": 360.22,
+      "text": "Dating from 1069,",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 360.72,
+      "end": 363.2,
+      "text": "it's the oldest working bell tower in the city.",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 364.12,
+      "end": 366.32,
+      "text": "Study the brown building on the riverside of the square",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 366.32,
+      "end": 368.96,
+      "text": "and spot the faint traces of Renaissance decoration.",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 369.88,
+      "end": 372.04,
+      "text": "The earth-toned shades of today's city",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 372.04,
+      "end": 374.32,
+      "text": "echo this original Roman brown.",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 375.44,
+      "end": 377.86,
+      "text": "Let's plunge deeper into Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 378.52,
+      "end": 381.86,
+      "text": "Facing the tower, exit the square from the far right corner,",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 382.28,
+      "end": 383.24,
+      "text": "opposite where you entered.",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 407.86,
+      "end": 416.08,
+      "text": "Now, from the corner of the square,",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 416.44,
+      "end": 419.24,
+      "text": "head uphill on Via dell'Arco dei Ptolemy,",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 419.74,
+      "end": 421.86,
+      "text": "while Rick describes sights along the way.",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 427.86,
+      "end": 429.18,
+      "text": "Trastevere's Back Lanes.",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 430.52,
+      "end": 433.1,
+      "text": "Look up and directly ahead to the top of the hill",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 433.1,
+      "end": 435.88,
+      "text": "to see the elegantly restored, freshly painted tower",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 435.88,
+      "end": 437.4,
+      "text": "sandwiched between apartments.",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 438.68,
+      "end": 442.44,
+      "text": "In medieval times, Rome's skyline had 300 of these towers.",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 442.86,
+      "end": 444.42,
+      "text": "Today, about 50 survive.",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 445.46,
+      "end": 447.88,
+      "text": "Each noble family competed for the tallest tower",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 447.88,
+      "end": 449.7,
+      "text": "until, in about 1250,",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 450.06,
+      "end": 453.08,
+      "text": "city authorities got fed up and had them all lopped off.",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 453.64,
+      "end": 456.6,
+      "text": "Later architects incorporated some of the remaining stumps",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 456.6,
+      "end": 457.64,
+      "text": "into newer buildings,",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 457.64,
+      "end": 460.56,
+      "text": "and you can still see these remnants of medieval Rome",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 460.56,
+      "end": 462.16,
+      "text": "all over the old center.",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 463.52,
+      "end": 465.78,
+      "text": "Incorporating old structures into new ones",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 465.78,
+      "end": 468.16,
+      "text": "was always considered more economical and practical",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 468.16,
+      "end": 470.72,
+      "text": "than demolishing and starting again from scratch.",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 471.3,
+      "end": 472.46,
+      "text": "In the Middle Ages,",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 472.84,
+      "end": 475.72,
+      "text": "Rome had regressed to being little more than a big village.",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 476.06,
+      "end": 478.64,
+      "text": "Any idea of town planning was lost for centuries.",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 480.1,
+      "end": 482.88,
+      "text": "Notice the plants spilling over the many rooftop terraces,",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 483.14,
+      "end": 485.04,
+      "text": "the Roman equivalent of a leafy backyard.",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 485.04,
+      "end": 489.08,
+      "text": "An Attico con terrazzo, penthouse with a terrace,",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 489.36,
+      "end": 490.84,
+      "text": "is every Roman's dream.",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 492.26,
+      "end": 494.6,
+      "text": "Continue on, walking under the low arch.",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 495.26,
+      "end": 497.08,
+      "text": "Lots of aristocratic buildings were connected",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 497.08,
+      "end": 498.46,
+      "text": "by these elevated passages.",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 499.5,
+      "end": 501.5,
+      "text": "Imagine herds of sheep shuffling through here",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 501.5,
+      "end": 502.32,
+      "text": "in medieval times",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 502.32,
+      "end": 504.5,
+      "text": "while smoke billowed from the windows and doors",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 504.5,
+      "end": 506.62,
+      "text": "of humble homes that lacked chimneys.",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 507.72,
+      "end": 510.14,
+      "text": "Keep going until you reach the intersection",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 510.14,
+      "end": 511.64,
+      "text": "with Via dei Salumi,",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 512.02,
+      "end": 513.5,
+      "text": "where we'll be turning left.",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 515.04,
+      "end": 541.08,
+      "text": "next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 541.08,
+      "end": 541.08,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 541.08,
+      "end": 549.08,
+      "text": "When you reach the intersection with Via de Salumi, turn left.",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 550.22,
+      "end": 553.38,
+      "text": "Via de Salumi, that's Salami or Cold Cut Street,",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 553.38,
+      "end": 556.62,
+      "text": "is one of many alleys here named for the local businesses",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 556.62,
+      "end": 558.28,
+      "text": "that once thrived in this neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 559.18,
+      "end": 560.78,
+      "text": "Because of its vicinity to the river,",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 561.16,
+      "end": 563.64,
+      "text": "Trastevery was always a commercial neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 564.22,
+      "end": 565.54,
+      "text": "The streets, rarely paved,",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 565.76,
+      "end": 568.22,
+      "text": "were clogged by a commotion of shop stalls.",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 569.22,
+      "end": 571.24,
+      "text": "The red-brown building on your right",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 571.24,
+      "end": 573.2,
+      "text": "is a school from the Mussolini era.",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 573.92,
+      "end": 576.38,
+      "text": "It's pretty ugly, unless you're a fascist.",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 576.94,
+      "end": 579.88,
+      "text": "The fascist leader believed in the classical motto",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 579.88,
+      "end": 582.46,
+      "text": "Men sana in copore sano,",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 583.02,
+      "end": 585.18,
+      "text": "a healthy mind in a healthy body.",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 585.96,
+      "end": 589.92,
+      "text": "Il Duce loved being seen fencing, boxing, swimming, and riding.",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 590.86,
+      "end": 593.88,
+      "text": "Schools built during his rule come with top-end gyms.",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 595.08,
+      "end": 597.54,
+      "text": "After passing the school, turn right again,",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 597.54,
+      "end": 600.08,
+      "text": "heading up Vicolo dell'Atleta.",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 601.08,
+      "end": 603.46,
+      "text": "Vicolo dell'Atleta.",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 603.98,
+      "end": 604.94,
+      "text": "Let me guess.",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 605.22,
+      "end": 608.0,
+      "text": "That would be the alley of the athlete.",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 608.56,
+      "end": 609.58,
+      "text": "Bravo, signore.",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 610.36,
+      "end": 612.3,
+      "text": "As you amble up the alleyway,",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 612.74,
+      "end": 615.66,
+      "text": "check out the latest fashions in underwear,",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 616.02,
+      "end": 617.04,
+      "text": "hanging out to dry.",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 617.58,
+      "end": 619.46,
+      "text": "Rick, what's up with all that laundry?",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 620.28,
+      "end": 623.2,
+      "text": "Well, apartments in Rome tend to be quite small,",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 623.2,
+      "end": 627.04,
+      "text": "and electricity is more expensive in Rome than in the U.S.,",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 627.04,
+      "end": 628.6,
+      "text": "and there's plenty of sun.",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 629.1,
+      "end": 631.62,
+      "text": "So lots of people don't have clothes dryers.",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 632.92,
+      "end": 634.36,
+      "text": "Strolling here, you'll understand",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 634.36,
+      "end": 637.0,
+      "text": "why the Italian language has no word for privacy.",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 637.56,
+      "end": 640.5,
+      "text": "They use our word and just roll the R.",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 640.5,
+      "end": 642.06,
+      "text": "Privacy.",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 642.6,
+      "end": 643.42,
+      "text": "Si, bene.",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 644.36,
+      "end": 647.12,
+      "text": "Simply reading a letter on the metro attracts the crowd.",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 647.62,
+      "end": 650.78,
+      "text": "If someone has a fight or a particularly good orgasm,",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 651.02,
+      "end": 652.48,
+      "text": "the entire neighborhood knows.",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 653.3,
+      "end": 654.88,
+      "text": "Young lovers with no place to go",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 654.88,
+      "end": 657.78,
+      "text": "are really good at riding Vespas while parked.",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 657.78,
+      "end": 659.44,
+      "text": "That's nice.",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 660.18,
+      "end": 663.14,
+      "text": "In a way, parts of trust Avery are like a timeless world,",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 663.66,
+      "end": 666.14,
+      "text": "people going about their everyday business",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 666.14,
+      "end": 669.48,
+      "text": "just as they have since the ancient Romans",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 669.48,
+      "end": 672.82,
+      "text": "settled the banks of the Tiber 3,000 years ago.",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 673.76,
+      "end": 677.06,
+      "text": "All around, ancient fragments are recycled ingloriously",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 677.06,
+      "end": 678.66,
+      "text": "into medieval buildings.",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 679.58,
+      "end": 681.88,
+      "text": "Halfway down the alley on the right is a restaurant",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 681.88,
+      "end": 684.62,
+      "text": "that 1,000 years ago was a synagogue.",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 684.62,
+      "end": 687.86,
+      "text": "Find the Hebrew letters faintly inscribed",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 687.86,
+      "end": 690.24,
+      "text": "on the base of the columns of the exposed brick.",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 691.26,
+      "end": 693.34,
+      "text": "A large part of Rome's Jewish community,",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 693.72,
+      "end": 695.82,
+      "text": "which was the most ancient outside Palestine,",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 696.28,
+      "end": 698.12,
+      "text": "lived right here in Trastevery.",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 698.96,
+      "end": 701.0,
+      "text": "They lived here until the popes moved them",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 701.0,
+      "end": 702.46,
+      "text": "over the bridge and into the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 702.46,
+      "end": 705.0,
+      "text": "on the other side of the river in the 1500s.",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 705.88,
+      "end": 709.6,
+      "text": "Our next stop is the Church of St. Cecilia,",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 710.04,
+      "end": 711.46,
+      "text": "or Santa Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 711.98,
+      "end": 714.2,
+      "text": "Keep going to the end of the alleyway.",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 714.62,
+      "end": 717.76,
+      "text": "When you reach Via di Genovese, turn left.",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 718.42,
+      "end": 721.42,
+      "text": "Left on Genovese. Got it.",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 721.96,
+      "end": 724.5,
+      "text": "After turning, go to the first intersection.",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 725.22,
+      "end": 727.34,
+      "text": "First intersection. Got it.",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 727.88,
+      "end": 729.74,
+      "text": "Man, I'm loving the ambience here.",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 729.86,
+      "end": 731.78,
+      "text": "When you reach the corner,",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 732.12,
+      "end": 734.36,
+      "text": "turn right on Via di Santa Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 735.2,
+      "end": 738.28,
+      "text": "Right on Santa Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 739.02,
+      "end": 741.46,
+      "text": "Lisa, I'm sure glad you're leading the way.",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 741.46,
+      "end": 742.6,
+      "text": "Of course.",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 743.16,
+      "end": 745.28,
+      "text": "Follow the street as it leads into",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 745.28,
+      "end": 747.42,
+      "text": "Piazza di Santa Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 748.26,
+      "end": 748.72,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 748.98,
+      "end": 751.7,
+      "text": "I can see the narrow alleyway opening up ahead.",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 751.92,
+      "end": 753.68,
+      "text": "And there it is, on the right.",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 753.94,
+      "end": 756.16,
+      "text": "The gateway to the Church's Courtyard.",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 757.02,
+      "end": 759.3,
+      "text": "Enter the Courtyard through the arched doorway.",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 759.94,
+      "end": 760.44,
+      "text": "Don't worry.",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 760.44,
+      "end": 762.82,
+      "text": "If it's open, you're welcome to go in.",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 763.4,
+      "end": 764.24,
+      "text": "Very nice.",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 764.9,
+      "end": 766.12,
+      "text": "Find a seat by the fountain,",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 766.48,
+      "end": 768.46,
+      "text": "and take a moment to enjoy the courtyard,",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 768.96,
+      "end": 769.96,
+      "text": "the church facade,",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 770.18,
+      "end": 772.08,
+      "text": "and the peace and quiet.",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 772.08,
+      "end": 798.12,
+      "text": "next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 798.12,
+      "end": 798.12,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 798.12,
+      "end": 807.5,
+      "text": "The Church of St. Cecilia, or Chiesa Santa Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 809.1,
+      "end": 811.5,
+      "text": "Trastevery has many early Christian churches",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 811.5,
+      "end": 812.58,
+      "text": "like St. Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 813.28,
+      "end": 815.7,
+      "text": "This is because in the 2nd and 3rd centuries,",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 816.02,
+      "end": 817.98,
+      "text": "a large community of foreigners lived here,",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 818.26,
+      "end": 820.84,
+      "text": "including early Christians from Greece and Judea.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 821.32,
+      "end": 823.56,
+      "text": "They introduced their cultures and religions",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 823.56,
+      "end": 824.44,
+      "text": "to the neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 824.44,
+      "end": 828.24,
+      "text": "Notice the church's eclectic exterior.",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 829.18,
+      "end": 832.14,
+      "text": "The mismatched columns were recycled from pagan temples.",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 833.14,
+      "end": 836.7,
+      "text": "The typical medieval bell tower sports an 18th-century facade.",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 837.96,
+      "end": 840.02,
+      "text": "Now go inside the church.",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 854.44,
+      "end": 873.6,
+      "text": "The church is dedicated to Cecilia,",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 874.02,
+      "end": 876.12,
+      "text": "patron saint of musicians and singers.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 876.8,
+      "end": 878.36,
+      "text": "That's why it's popular for weddings.",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 878.36,
+      "end": 881.4,
+      "text": "Of Rome's 40 medieval churches,",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 881.68,
+      "end": 884.36,
+      "text": "many have two-year waiting lists for weekend weddings.",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 885.32,
+      "end": 888.3,
+      "text": "Most young Roman couples favor the more sober elegance",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 888.3,
+      "end": 891.24,
+      "text": "of medieval churches over the fancy Baroque,",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 891.38,
+      "end": 894.74,
+      "text": "which are dismissed as tropo pesante, too heavy.",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 895.68,
+      "end": 896.8,
+      "text": "Regardless of the venue,",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 897.02,
+      "end": 900.42,
+      "text": "the typical Italian wedding gown is far from understated.",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 901.54,
+      "end": 903.88,
+      "text": "Once inside, head for the altar.",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 903.88,
+      "end": 933.88,
+      "text": "next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 933.88,
+      "end": 936.82,
+      "text": "In a case below the altar,",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 937.22,
+      "end": 939.2,
+      "text": "find the statue of St. Cecilia.",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 940.0,
+      "end": 943.8,
+      "text": "It was sculpted in 1600 by Stefano Moderno.",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 944.92,
+      "end": 947.48,
+      "text": "Cecilia was an ancient Roman from a wealthy family",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 947.48,
+      "end": 950.26,
+      "text": "who converted to the forbidden faith of Christianity.",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 951.32,
+      "end": 953.52,
+      "text": "She revealed her faith to her pagan husband",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 953.52,
+      "end": 954.64,
+      "text": "on their wedding night",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 954.64,
+      "end": 958.1,
+      "text": "and told him of her aspiration to remain chaste.",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 958.74,
+      "end": 959.24,
+      "text": "Uh-oh.",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 959.9,
+      "end": 962.04,
+      "text": "Lucky for Cecilia, an angel appeared",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 962.04,
+      "end": 963.6,
+      "text": "and managed to reason with",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 963.6,
+      "end": 965.9,
+      "text": "and then convert the frustrated groom.",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 966.94,
+      "end": 968.58,
+      "text": "Cecilia's husband devoted himself",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 968.58,
+      "end": 971.26,
+      "text": "to carrying out Christian burials in the catacombs",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 971.26,
+      "end": 973.36,
+      "text": "until he himself was martyred.",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 974.16,
+      "end": 976.36,
+      "text": "Cecilia was condemned as well.",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 977.24,
+      "end": 977.64,
+      "text": "Bummer.",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 978.56,
+      "end": 979.7,
+      "text": "Wait, it gets worse.",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 980.98,
+      "end": 983.46,
+      "text": "The Romans tried for three days to suffocate her",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 983.46,
+      "end": 985.66,
+      "text": "with steam from her bath to make it appear accidental.",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 986.32,
+      "end": 987.94,
+      "text": "Miraculously, she survived.",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 987.94,
+      "end": 989.5,
+      "text": "So they beheaded her.",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 990.36,
+      "end": 992.52,
+      "text": "Cecilia bequeathed her house to the neighborhood community",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 992.52,
+      "end": 995.22,
+      "text": "and this spot has been a place of worship ever since.",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 996.34,
+      "end": 998.54,
+      "text": "In the days when Christianity was illegal,",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 998.98,
+      "end": 1000.34,
+      "text": "wealthy converts like Cecilia",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 1000.34,
+      "end": 1002.84,
+      "text": "hosted mass for the local community in their homes.",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 1003.78,
+      "end": 1006.24,
+      "text": "When Christians were finally allowed to worship openly",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 1006.24,
+      "end": 1007.0,
+      "text": "and build churches,",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 1007.36,
+      "end": 1009.36,
+      "text": "they often built on the sites of these homes",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 1009.36,
+      "end": 1010.52,
+      "text": "for the sake of continuity.",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 1011.5,
+      "end": 1013.16,
+      "text": "While the Church of St. Cecilia",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 1013.16,
+      "end": 1014.64,
+      "text": "originated in the 3rd century,",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 1014.64,
+      "end": 1017.4,
+      "text": "what we see today was built in the 9th century",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 1017.4,
+      "end": 1020.44,
+      "text": "and extensively restored in the 18th century.",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 1021.8,
+      "end": 1023.84,
+      "text": "Viewing Moderno's statue of Cecilia,",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 1024.22,
+      "end": 1026.54,
+      "text": "remember that during the Catholic Counter-Reformation,",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 1027.1,
+      "end": 1029.46,
+      "text": "art was a propaganda tool for the Church.",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 1030.32,
+      "end": 1032.42,
+      "text": "It was charged with great emotional impact",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 1032.42,
+      "end": 1033.88,
+      "text": "in order to counter the Protestants",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 1033.88,
+      "end": 1035.76,
+      "text": "and enhance the Catholic faith.",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 1036.4,
+      "end": 1038.94,
+      "text": "The Counter-Reformation appetite for relics",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 1038.94,
+      "end": 1040.96,
+      "text": "led to a search for Cecilia's remains.",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 1042.14,
+      "end": 1043.14,
+      "text": "When her tomb was opened,",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 1043.42,
+      "end": 1044.9,
+      "text": "the sculptor, Moderno, was there.",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 1044.9,
+      "end": 1047.32,
+      "text": "He claimed, along with other bystanders,",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 1047.38,
+      "end": 1049.44,
+      "text": "to have seen her body perfectly preserved",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 1049.44,
+      "end": 1051.14,
+      "text": "for an unforgettable instant",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 1051.14,
+      "end": 1052.68,
+      "text": "before it turned to dust.",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 1053.82,
+      "end": 1055.38,
+      "text": "He created this touching statue",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 1055.38,
+      "end": 1057.18,
+      "text": "from his memory of that scene.",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 1057.98,
+      "end": 1060.1,
+      "text": "Cecilia lies with her face turned and hidden,",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 1060.48,
+      "end": 1062.1,
+      "text": "the violence of her death suggested",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 1062.1,
+      "end": 1063.86,
+      "text": "only by the gash in her neck.",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 1064.66,
+      "end": 1065.96,
+      "text": "The position of her fingers",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 1065.96,
+      "end": 1068.06,
+      "text": "indicates the oneness of the Trinity.",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 1068.98,
+      "end": 1069.98,
+      "text": "Like Italians today,",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 1070.38,
+      "end": 1072.34,
+      "text": "Cecilia counted, starting with her thumb.",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 1072.34,
+      "end": 1076.6,
+      "text": "The canopy above the altar dates from the 1200s.",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 1077.3,
+      "end": 1079.34,
+      "text": "It represents an innovative fusion",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 1079.34,
+      "end": 1082.32,
+      "text": "of Roman and French Gothic architecture and sculpture.",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 1083.52,
+      "end": 1084.28,
+      "text": "Looking at this,",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 1084.48,
+      "end": 1086.82,
+      "text": "it's clear the artist, Arnolfo de Cambio,",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 1087.16,
+      "end": 1089.86,
+      "text": "both knew his classics and had been to Paris.",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 1090.88,
+      "end": 1093.74,
+      "text": "The mosaic behind the altar, in the apse,",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 1093.98,
+      "end": 1095.32,
+      "text": "dates from the 9th century.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 1096.28,
+      "end": 1098.0,
+      "text": "Cecilia stands on the far right.",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 1098.0,
+      "end": 1100.84,
+      "text": "Pope Pascal, on the far left,",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 1101.02,
+      "end": 1102.7,
+      "text": "who built the church back in the 9th century,",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 1103.06,
+      "end": 1105.2,
+      "text": "holds a little model of it in his hands.",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 1106.26,
+      "end": 1109.06,
+      "text": "His square halo signifies he was alive",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 1109.06,
+      "end": 1110.18,
+      "text": "when the mosaic was made.",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 1110.9,
+      "end": 1114.14,
+      "text": "His small head suggests he was less important",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 1114.14,
+      "end": 1115.32,
+      "text": "than the others in the scene.",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 1116.32,
+      "end": 1118.48,
+      "text": "By the way, if you visit late in the morning,",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 1118.82,
+      "end": 1120.84,
+      "text": "you may be able to visit two parts of the church",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 1120.84,
+      "end": 1122.98,
+      "text": "that are only open a few hours each day.",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 1122.98,
+      "end": 1125.24,
+      "text": "Downstairs is the crypt,",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 1125.66,
+      "end": 1128.56,
+      "text": "which contains the ancient remains of Cecilia's house",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 1128.56,
+      "end": 1129.98,
+      "text": "where those neighborhood Christians",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 1129.98,
+      "end": 1132.2,
+      "text": "first worshipped back in ancient Roman times.",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 1132.94,
+      "end": 1133.9,
+      "text": "It's pretty bare,",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 1134.0,
+      "end": 1136.28,
+      "text": "but it does have some early Christian iconography,",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 1136.7,
+      "end": 1137.92,
+      "text": "original mosaic floors,",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 1138.3,
+      "end": 1139.62,
+      "text": "and storage bins for grain.",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 1141.12,
+      "end": 1142.14,
+      "text": "Upstairs, in the loft,",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 1142.22,
+      "end": 1144.52,
+      "text": "are some wonderful 700-year-old frescoes.",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 1145.06,
+      "end": 1147.02,
+      "text": "To get there, you'll need to ask the nuns",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 1147.02,
+      "end": 1149.02,
+      "text": "to open the door on the left side of the facade.",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 1150.0,
+      "end": 1151.88,
+      "text": "If you get in, you can climb to the loft,",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 1151.88,
+      "end": 1153.88,
+      "text": "where cloistered nuns would view the mass",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 1153.88,
+      "end": 1155.24,
+      "text": "while hidden behind a screen.",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 1155.72,
+      "end": 1158.56,
+      "text": "It contains extraordinary frescoes of angels.",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 1159.44,
+      "end": 1161.32,
+      "text": "They were painted in around 1300",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 1161.32,
+      "end": 1162.86,
+      "text": "by Pietro Cavallini,",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 1163.16,
+      "end": 1164.62,
+      "text": "a contemporary of Giotto.",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 1165.48,
+      "end": 1167.58,
+      "text": "Scholars debate who influenced whom,",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 1167.94,
+      "end": 1169.32,
+      "text": "Giotto or Cavallini.",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 1169.98,
+      "end": 1171.16,
+      "text": "But there's no debate at all",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 1171.16,
+      "end": 1172.9,
+      "text": "that the art here shows cutting-edge",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 1172.9,
+      "end": 1174.48,
+      "text": "proto-Renaissance realism",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 1174.48,
+      "end": 1176.48,
+      "text": "in the expressive faces of the angels",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 1176.48,
+      "end": 1178.48,
+      "text": "who sit, believably, in their chairs.",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 1179.62,
+      "end": 1180.74,
+      "text": "Let's move on.",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 1180.74,
+      "end": 1182.18,
+      "text": "Our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 1182.52,
+      "end": 1185.32,
+      "text": "a busy street called Viale di Trastevere,",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 1185.76,
+      "end": 1187.22,
+      "text": "is an eight-minute walk away.",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 1188.1,
+      "end": 1188.9,
+      "text": "And on the way,",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 1189.04,
+      "end": 1190.4,
+      "text": "you could make a quick detour",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 1190.4,
+      "end": 1193.16,
+      "text": "to a classic old biscotti ficcio,",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 1193.48,
+      "end": 1194.5,
+      "text": "a biscotti factory,",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 1194.86,
+      "end": 1197.0,
+      "text": "where Stefania would just love",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 1197.0,
+      "end": 1199.12,
+      "text": "to sell you some of her fresh-baked cookies.",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 1199.98,
+      "end": 1201.64,
+      "text": "So, here's the route.",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 1202.16,
+      "end": 1203.4,
+      "text": "When you leave the church,",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 1203.88,
+      "end": 1205.24,
+      "text": "backtrack to the left,",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 1205.62,
+      "end": 1208.2,
+      "text": "returning to Via di Genovese.",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 1208.2,
+      "end": 1210.32,
+      "text": "So, back the way we came.",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1210.82,
+      "end": 1212.28,
+      "text": "At Via di Genovese,",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1212.66,
+      "end": 1213.52,
+      "text": "turn left,",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1213.78,
+      "end": 1215.8,
+      "text": "and head straight west several blocks",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1215.8,
+      "end": 1218.28,
+      "text": "until it meets Viale di Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1218.76,
+      "end": 1220.48,
+      "text": "And for the cookie detour",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1220.48,
+      "end": 1222.92,
+      "text": "about 50 meters before you reach the big street,",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1223.32,
+      "end": 1225.8,
+      "text": "turn right on Via della Luce",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1225.8,
+      "end": 1228.04,
+      "text": "and go half a block to number 21.",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1228.84,
+      "end": 1229.82,
+      "text": "That's the route.",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1230.24,
+      "end": 1232.54,
+      "text": "So, review the directions if you need to,",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1233.02,
+      "end": 1234.74,
+      "text": "then pause the audio guide,",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1235.16,
+      "end": 1235.36,
+      "text": "and...",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1235.36,
+      "end": 1238.12,
+      "text": "We'll see you at the big and busy",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1238.12,
+      "end": 1239.74,
+      "text": "Via di Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1245.74,
+      "end": 1246.9,
+      "text": "Via di Trastevere",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1246.9,
+      "end": 1248.68,
+      "text": "to Piazza Santa Maria.",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1249.98,
+      "end": 1251.62,
+      "text": "The wide, modern boulevard",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1251.62,
+      "end": 1252.98,
+      "text": "called Via di Trastevere",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1252.98,
+      "end": 1255.0,
+      "text": "slices through the middle of Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1256.06,
+      "end": 1257.78,
+      "text": "Trastevere is so interesting today",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1257.78,
+      "end": 1258.7,
+      "text": "for good reason.",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1259.28,
+      "end": 1260.92,
+      "text": "Except for the building of this street,",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1261.12,
+      "end": 1262.14,
+      "text": "the neighborhood was spared",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1262.14,
+      "end": 1263.92,
+      "text": "the kind of demolishing and rebuilding",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1263.92,
+      "end": 1265.82,
+      "text": "that transformed and modernized",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1265.82,
+      "end": 1267.26,
+      "text": "other traditional neighborhoods",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1267.26,
+      "end": 1269.14,
+      "text": "back when Rome became the capital",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1269.14,
+      "end": 1271.26,
+      "text": "of a united Italy in 1870.",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1272.64,
+      "end": 1275.02,
+      "text": "Cross to the other side of Via di Trastevere.",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1275.72,
+      "end": 1277.48,
+      "text": "You may need to pause the audio guide",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1277.48,
+      "end": 1278.3,
+      "text": "until you get there.",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1278.58,
+      "end": 1279.06,
+      "text": "I'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1280.36,
+      "end": 1281.48,
+      "text": "Once on the other side,",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1281.92,
+      "end": 1282.46,
+      "text": "turn right,",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1282.8,
+      "end": 1283.7,
+      "text": "then left,",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1284.0,
+      "end": 1285.2,
+      "text": "into a little square called",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1285.2,
+      "end": 1287.62,
+      "text": "Largo San Giovanni di Mata.",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1288.9,
+      "end": 1291.14,
+      "text": "Pass by the tourist information kiosk",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1291.14,
+      "end": 1293.18,
+      "text": "and the textbook Baroque facade",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1293.18,
+      "end": 1294.92,
+      "text": "of the faded yellow church",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1294.92,
+      "end": 1297.74,
+      "text": "and continue to Via Lungareta.",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1298.98,
+      "end": 1300.32,
+      "text": "Follow Via Lungareta",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1300.32,
+      "end": 1302.1,
+      "text": "straight toward our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1302.52,
+      "end": 1303.82,
+      "text": "Piazza Santa Maria.",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1304.34,
+      "end": 1305.52,
+      "text": "It's several blocks away.",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1306.82,
+      "end": 1308.1,
+      "text": "Once on Via Lungareta,",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1308.48,
+      "end": 1310.6,
+      "text": "you'll notice a change in atmosphere.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1311.42,
+      "end": 1313.04,
+      "text": "The quiet, mystical charm",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1313.04,
+      "end": 1314.44,
+      "text": "of the first part of your walk",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1314.44,
+      "end": 1316.32,
+      "text": "has given way to livelier,",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1316.52,
+      "end": 1318.16,
+      "text": "more colorful, more touristy,",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1318.42,
+      "end": 1320.06,
+      "text": "and higher-rent surroundings.",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1320.06,
+      "end": 1321.44,
+      "text": "Look up.",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1321.94,
+      "end": 1323.14,
+      "text": "Now, along with underwear,",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1323.68,
+      "end": 1324.92,
+      "text": "you see modern art.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1325.84,
+      "end": 1328.06,
+      "text": "Just keep strolling down Via Lungareta.",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1329.16,
+      "end": 1330.74,
+      "text": "We'll be going several blocks",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1330.74,
+      "end": 1331.96,
+      "text": "to where the street emerges",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1331.96,
+      "end": 1334.38,
+      "text": "into a piazza with a big church.",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1334.9,
+      "end": 1335.18,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1335.92,
+      "end": 1337.88,
+      "text": "You know, Trastevere got its reputation",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1337.88,
+      "end": 1338.58,
+      "text": "with tourists",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1338.58,
+      "end": 1340.64,
+      "text": "as a colorful urban jungle",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1340.64,
+      "end": 1342.0,
+      "text": "about a generation ago.",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1342.72,
+      "end": 1344.18,
+      "text": "Travel writers, like me,",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1344.52,
+      "end": 1345.06,
+      "text": "enthused poetically",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1345.06,
+      "end": 1347.52,
+      "text": "about the simple and characteristic",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1347.52,
+      "end": 1348.96,
+      "text": "working-class charm",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1348.96,
+      "end": 1350.2,
+      "text": "of the people who lived here.",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1350.84,
+      "end": 1353.24,
+      "text": "Then, things started to change.",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1353.84,
+      "end": 1355.66,
+      "text": "As is so often the case,",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1356.02,
+      "end": 1357.94,
+      "text": "think the Ramblas in Barcelona.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1358.66,
+      "end": 1359.84,
+      "text": "Montmartre in Paris?",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1360.4,
+      "end": 1362.28,
+      "text": "Fill in the blank in your own hometown.",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1362.94,
+      "end": 1364.82,
+      "text": "Once this district became trendy",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1364.82,
+      "end": 1366.64,
+      "text": "for its colorful and rough edges,",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1367.02,
+      "end": 1368.32,
+      "text": "the neighborhood's popularity",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1368.32,
+      "end": 1369.72,
+      "text": "attracted people with money.",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1370.36,
+      "end": 1371.14,
+      "text": "Prices went up.",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1371.14,
+      "end": 1373.08,
+      "text": "The gang that made the neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1373.08,
+      "end": 1374.38,
+      "text": "so charming and fun",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1374.38,
+      "end": 1375.4,
+      "text": "was priced out,",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1375.74,
+      "end": 1376.78,
+      "text": "and they moved away.",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1377.96,
+      "end": 1380.18,
+      "text": "Today, Trastevere is still charming,",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1380.48,
+      "end": 1381.74,
+      "text": "but it's harder to afford,",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1381.92,
+      "end": 1383.06,
+      "text": "and rather than families",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1383.06,
+      "end": 1384.48,
+      "text": "and eccentric characters,",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1384.94,
+      "end": 1386.6,
+      "text": "you'll find more wealthy people",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1386.6,
+      "end": 1388.54,
+      "text": "and professional singles living here.",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1389.26,
+      "end": 1390.26,
+      "text": "Most of the amazing",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1390.26,
+      "end": 1391.28,
+      "text": "mom-and-pop-run",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1391.28,
+      "end": 1392.54,
+      "text": "hole-in-the-wall restaurants",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1392.54,
+      "end": 1393.4,
+      "text": "have been replaced",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1393.4,
+      "end": 1394.68,
+      "text": "as pricier places",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1394.68,
+      "end": 1396.14,
+      "text": "that are just faux-characteristic",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1396.7,
+      "end": 1397.94,
+      "text": "have flooded the market.",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1398.88,
+      "end": 1399.94,
+      "text": "Speaking of markets,",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1399.94,
+      "end": 1401.74,
+      "text": "the people who used to buy",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1401.74,
+      "end": 1403.32,
+      "text": "fava beans, gnocchi,",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1403.48,
+      "end": 1405.08,
+      "text": "and artichokes are rare now,",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1405.28,
+      "end": 1406.9,
+      "text": "and merchants make more money",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1406.9,
+      "end": 1408.18,
+      "text": "selling slushies,",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1408.6,
+      "end": 1409.38,
+      "text": "gifty edibles,",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1409.66,
+      "end": 1411.44,
+      "text": "and cute bags of potpourri",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1411.44,
+      "end": 1413.68,
+      "text": "to tourists like you and me.",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1414.86,
+      "end": 1416.5,
+      "text": "Short-term Airbnb-type",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1416.5,
+      "end": 1416.94,
+      "text": "rental opportunities",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1417.54,
+      "end": 1419.04,
+      "text": "resulted in landlords",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1419.04,
+      "end": 1420.32,
+      "text": "raising their rents,",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1420.38,
+      "end": 1422.54,
+      "text": "and the exodus of the old guard",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1422.54,
+      "end": 1423.64,
+      "text": "just accelerated.",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1424.34,
+      "end": 1426.38,
+      "text": "I still enjoy these neighborhoods,",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1427.14,
+      "end": 1429.26,
+      "text": "but I sure do miss the old days.",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1429.26,
+      "end": 1431.02,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1431.38,
+      "end": 1433.04,
+      "text": "strolling down Via Lungareta,",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1433.32,
+      "end": 1435.3,
+      "text": "be mindful that you are inflicting",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1435.3,
+      "end": 1436.54,
+      "text": "on yourself what I call",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1436.54,
+      "end": 1437.64,
+      "text": "street bias.",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1438.06,
+      "end": 1439.56,
+      "text": "The route you're walking along",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1439.56,
+      "end": 1441.04,
+      "text": "is the highest rent street",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1441.04,
+      "end": 1441.92,
+      "text": "in the neighborhood,",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1442.5,
+      "end": 1443.56,
+      "text": "and consequently,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1444.02,
+      "end": 1445.46,
+      "text": "you're only seeing the shops,",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1445.8,
+      "end": 1446.84,
+      "text": "cafes, and restaurants",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1446.84,
+      "end": 1448.08,
+      "text": "that can afford the rent.",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1448.64,
+      "end": 1449.86,
+      "text": "This tour finishes",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1449.86,
+      "end": 1451.38,
+      "text": "after the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1452.02,
+      "end": 1453.42,
+      "text": "Taking just a few minutes",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1453.42,
+      "end": 1455.0,
+      "text": "to get lost in the back lanes",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1455.0,
+      "end": 1456.54,
+      "text": "is the only remedy",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1456.54,
+      "end": 1458.22,
+      "text": "to the street bias",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1458.22,
+      "end": 1459.52,
+      "text": "you're now suffering.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1461.04,
+      "end": 1461.44,
+      "text": "Nevertheless,",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1462.16,
+      "end": 1463.46,
+      "text": "we're continuing on",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1463.46,
+      "end": 1464.44,
+      "text": "to our final stop.",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1465.14,
+      "end": 1466.24,
+      "text": "After several blocks,",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1466.5,
+      "end": 1467.5,
+      "text": "Via Lungareta",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1467.5,
+      "end": 1469.24,
+      "text": "spills into the spacious",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1469.24,
+      "end": 1470.56,
+      "text": "Piazza Santa Maria.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1471.42,
+      "end": 1472.44,
+      "text": "Dominating the square",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1472.44,
+      "end": 1474.42,
+      "text": "is the Church of Santa Maria",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1474.42,
+      "end": 1475.78,
+      "text": "in Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1476.32,
+      "end": 1477.82,
+      "text": "with its facade decorated",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1477.82,
+      "end": 1479.58,
+      "text": "with mosaics of palm trees.",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1480.3,
+      "end": 1482.0,
+      "text": "Take a seat on the fountain steps",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1482.0,
+      "end": 1483.38,
+      "text": "and take it all in.",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1495.38,
+      "end": 1497.46,
+      "text": "Santa Maria in Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1497.88,
+      "end": 1499.76,
+      "text": "the piazza and the church.",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1500.94,
+      "end": 1502.2,
+      "text": "You're in the heart",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1502.2,
+      "end": 1502.72,
+      "text": "of the neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1503.42,
+      "end": 1504.32,
+      "text": "Piazza Santa Maria",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1504.32,
+      "end": 1505.3,
+      "text": "is the district's",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1505.3,
+      "end": 1506.9,
+      "text": "most important meeting place.",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1507.74,
+      "end": 1509.04,
+      "text": "The 17th-century fountain",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1509.04,
+      "end": 1510.26,
+      "text": "was actually designed",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1510.26,
+      "end": 1512.18,
+      "text": "to be the sofa of the neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1512.18,
+      "end": 1513.34,
+      "text": "with its broad",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1513.34,
+      "end": 1514.46,
+      "text": "and inviting steps.",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1515.72,
+      "end": 1517.16,
+      "text": "During major soccer games,",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1517.34,
+      "end": 1518.14,
+      "text": "a large screen",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1518.14,
+      "end": 1518.86,
+      "text": "is set up here",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1518.86,
+      "end": 1519.56,
+      "text": "so that everybody",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1519.56,
+      "end": 1520.8,
+      "text": "can share in the excitement.",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1521.42,
+      "end": 1522.08,
+      "text": "At other times,",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1522.3,
+      "end": 1523.08,
+      "text": "children gather here",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1523.08,
+      "end": 1523.58,
+      "text": "with a ball",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1523.58,
+      "end": 1524.84,
+      "text": "and improvise matches",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1524.84,
+      "end": 1525.66,
+      "text": "of their own.",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1526.74,
+      "end": 1528.22,
+      "text": "The Church of Santa Maria",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1528.22,
+      "end": 1529.08,
+      "text": "in Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1529.3,
+      "end": 1530.14,
+      "text": "one of Rome's oldest,",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1530.38,
+      "end": 1531.42,
+      "text": "was built on the site",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1531.42,
+      "end": 1532.28,
+      "text": "of another home",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1532.28,
+      "end": 1533.24,
+      "text": "where early Christians",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1533.24,
+      "end": 1534.22,
+      "text": "worshipped illegally.",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1535.2,
+      "end": 1535.58,
+      "text": "Then,",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1535.76,
+      "end": 1536.48,
+      "text": "after Christianity",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1536.48,
+      "end": 1538.12,
+      "text": "was legalized in 312,",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1538.44,
+      "end": 1539.86,
+      "text": "a basilica was built here.",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1540.26,
+      "end": 1541.72,
+      "text": "This is considered",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1541.72,
+      "end": 1542.76,
+      "text": "the first church",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1542.76,
+      "end": 1544.34,
+      "text": "dedicated to the Virgin Mary.",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1545.18,
+      "end": 1546.22,
+      "text": "The tower survives",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1546.22,
+      "end": 1547.6,
+      "text": "from the 12th-century church.",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1548.9,
+      "end": 1549.9,
+      "text": "Approach the church",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1549.9,
+      "end": 1551.38,
+      "text": "and step into the portico.",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1551.76,
+      "end": 1552.8,
+      "text": "That's the covered area",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1552.8,
+      "end": 1554.0,
+      "text": "just outside the door.",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1555.24,
+      "end": 1556.46,
+      "text": "The portico is decorated",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1556.46,
+      "end": 1557.78,
+      "text": "with ancient fragments",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1557.78,
+      "end": 1559.94,
+      "text": "carved with early Christian symbolism.",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1561.06,
+      "end": 1562.0,
+      "text": "Many of these stones",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1562.0,
+      "end": 1563.68,
+      "text": "were lids to burial niches",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1563.68,
+      "end": 1564.8,
+      "text": "from the catacombs.",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1565.62,
+      "end": 1566.7,
+      "text": "Notice how carvings",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1566.7,
+      "end": 1567.4,
+      "text": "on the fragments",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1567.4,
+      "end": 1569.04,
+      "text": "show how early Christians",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1569.04,
+      "end": 1570.76,
+      "text": "prayed with both hands raised,",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1571.1,
+      "end": 1572.26,
+      "text": "as some Christians do",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1572.26,
+      "end": 1573.1,
+      "text": "to this day.",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1574.16,
+      "end": 1575.84,
+      "text": "Before going inside the church,",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1576.16,
+      "end": 1576.92,
+      "text": "just take a moment",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1576.92,
+      "end": 1577.78,
+      "text": "to browse around",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1577.78,
+      "end": 1579.08,
+      "text": "these fascinating remnants",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1579.08,
+      "end": 1580.44,
+      "text": "of an earlier time.",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1580.44,
+      "end": 1606.48,
+      "text": "next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1606.48,
+      "end": 1606.48,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1606.48,
+      "end": 1613.92,
+      "text": "Now, let's step inside the church.",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1614.94,
+      "end": 1616.72,
+      "text": "Immediately to the left of the entry,",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1617.02,
+      "end": 1620.12,
+      "text": "a plaque on the wall is dedicated to Olea Sancta.",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1620.78,
+      "end": 1624.3,
+      "text": "The holy oil was actually a small petroleum deposit",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1624.3,
+      "end": 1626.72,
+      "text": "discovered here 30 years before Christ.",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1627.64,
+      "end": 1630.38,
+      "text": "This black liquid was considered almost magical",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1630.38,
+      "end": 1631.98,
+      "text": "in its ability to power lamps,",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1631.98,
+      "end": 1635.0,
+      "text": "and it was incorporated into the lore of this church.",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1635.0,
+      "end": 1636.8,
+      "text": "Grab a pew.",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1637.4,
+      "end": 1640.34,
+      "text": "Most of what you see dates from around the 12th century,",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1640.88,
+      "end": 1643.84,
+      "text": "but the granite columns are from ancient Roman buildings.",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1645.08,
+      "end": 1647.42,
+      "text": "Later architects tried hard to match them,",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1647.84,
+      "end": 1650.46,
+      "text": "but notice how the shorter columns have taller bases",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1650.46,
+      "end": 1653.24,
+      "text": "and how the capitals are mismatched.",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1654.36,
+      "end": 1657.78,
+      "text": "Some of the capitals have tiny pagan heads of Egyptian gods.",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1658.92,
+      "end": 1661.18,
+      "text": "The ancient basilica floor plan",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1661.18,
+      "end": 1663.68,
+      "text": "and the ancient ambience survives.",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1663.68,
+      "end": 1665.44,
+      "text": "Look up.",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1666.0,
+      "end": 1669.16,
+      "text": "The intricate coffered ceiling has an unusual image at the center.",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1669.74,
+      "end": 1672.0,
+      "text": "It's Mary, painted on copper.",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1673.08,
+      "end": 1677.78,
+      "text": "Now, start walking slowly up the center of the nave toward the altar.",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1678.48,
+      "end": 1682.1,
+      "text": "Look all around, but especially look down",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1682.1,
+      "end": 1685.1,
+      "text": "to appreciate an exquisite carpet of marble.",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1685.1,
+      "end": 1689.28,
+      "text": "The lavish 13th century floor is a fine example",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1689.28,
+      "end": 1692.66,
+      "text": "of mosaic work by the famed Cosmati family.",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1693.44,
+      "end": 1697.12,
+      "text": "Their unique style features intricate geometric shapes,",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1697.6,
+      "end": 1700.04,
+      "text": "in this case, shapes made with marble",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1700.04,
+      "end": 1702.6,
+      "text": "scavenged from ancient Roman ruins.",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1704.2,
+      "end": 1705.82,
+      "text": "Keep browsing around",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1705.82,
+      "end": 1708.6,
+      "text": "as you make your way to the left side of the altar.",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1708.6,
+      "end": 1734.64,
+      "text": "next next next next",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1734.64,
+      "end": 1734.64,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1738.6,
+      "end": 1742.72,
+      "text": "Step up behind the main altar on the left side.",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1743.56,
+      "end": 1745.86,
+      "text": "Take a closer look at the fine mosaic work",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1745.86,
+      "end": 1748.3,
+      "text": "which dates from the 8th to the 10th centuries.",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1749.44,
+      "end": 1752.28,
+      "text": "The central scene is one of the few surviving examples",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1752.28,
+      "end": 1754.5,
+      "text": "of an early medieval mosaic in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1755.34,
+      "end": 1757.02,
+      "text": "It's rich in symbolism.",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1757.96,
+      "end": 1760.26,
+      "text": "Christ is flanked by the first two popes.",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1761.08,
+      "end": 1762.8,
+      "text": "Notice the stature Mary is given.",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1763.64,
+      "end": 1765.62,
+      "text": "Tour guides claim this is the first mosaic",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1765.62,
+      "end": 1767.96,
+      "text": "to show Mary at the throne with Jesus in heaven.",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 1768.6,
+      "end": 1771.68,
+      "text": "He has his arm around his mother as if introducing her to us.",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 1773.12,
+      "end": 1775.16,
+      "text": "Sitting below Jesus, Mary, and the two popes",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 1775.16,
+      "end": 1777.6,
+      "text": "is the throne-like chair of the bishop,",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 1777.86,
+      "end": 1779.78,
+      "text": "giving legitimacy to the church leadership.",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 1780.6,
+      "end": 1783.04,
+      "text": "The flock of sheep is not just any flock.",
+      "chapter": null
+    },
+    {
+      "id": 1016,
+      "start": 1783.68,
+      "end": 1785.68,
+      "text": "The sheep represent Jesus in the middle,",
+      "chapter": null
+    },
+    {
+      "id": 1017,
+      "start": 1785.92,
+      "end": 1787.58,
+      "text": "marked by a halo with a cross in it,",
+      "chapter": null
+    },
+    {
+      "id": 1018,
+      "start": 1787.8,
+      "end": 1788.98,
+      "text": "and the 12 apostles.",
+      "chapter": null
+    },
+    {
+      "id": 1019,
+      "start": 1790.32,
+      "end": 1792.4,
+      "text": "The more modern mosaic panels",
+      "chapter": null
+    },
+    {
+      "id": 1020,
+      "start": 1792.4,
+      "end": 1794.24,
+      "text": "show scenes from the life of Mary.",
+      "chapter": null
+    },
+    {
+      "id": 1021,
+      "start": 1795.04,
+      "end": 1797.22,
+      "text": "These mosaics date from about 1,300.",
+      "chapter": null
+    },
+    {
+      "id": 1022,
+      "start": 1798.6,
+      "end": 1800.74,
+      "text": "While impressively realistic and expressive,",
+      "chapter": null
+    },
+    {
+      "id": 1023,
+      "start": 1801.24,
+      "end": 1803.86,
+      "text": "they predate the Renaissance by a hundred years.",
+      "chapter": null
+    },
+    {
+      "id": 1024,
+      "start": 1805.06,
+      "end": 1806.44,
+      "text": "The first of these six panels,",
+      "chapter": null
+    },
+    {
+      "id": 1025,
+      "start": 1806.7,
+      "end": 1808.36,
+      "text": "to the left of the curved apse,",
+      "chapter": null
+    },
+    {
+      "id": 1026,
+      "start": 1808.78,
+      "end": 1810.04,
+      "text": "shows the birth of Mary.",
+      "chapter": null
+    },
+    {
+      "id": 1027,
+      "start": 1811.18,
+      "end": 1812.28,
+      "text": "A servant in the corner",
+      "chapter": null
+    },
+    {
+      "id": 1028,
+      "start": 1812.28,
+      "end": 1814.44,
+      "text": "checks the temperature of the water with her hand",
+      "chapter": null
+    },
+    {
+      "id": 1029,
+      "start": 1814.44,
+      "end": 1815.92,
+      "text": "before she bathes the baby.",
+      "chapter": null
+    },
+    {
+      "id": 1030,
+      "start": 1816.8,
+      "end": 1818.96,
+      "text": "This introduces an element of tenderness",
+      "chapter": null
+    },
+    {
+      "id": 1031,
+      "start": 1818.96,
+      "end": 1821.76,
+      "text": "that breaks the abstract rigidity of medieval art.",
+      "chapter": null
+    },
+    {
+      "id": 1032,
+      "start": 1821.76,
+      "end": 1824.9,
+      "text": "Next comes five more scenes.",
+      "chapter": null
+    },
+    {
+      "id": 1033,
+      "start": 1825.6,
+      "end": 1826.38,
+      "text": "The Annunciation,",
+      "chapter": null
+    },
+    {
+      "id": 1034,
+      "start": 1826.9,
+      "end": 1828.48,
+      "text": "when the angel announces to Mary",
+      "chapter": null
+    },
+    {
+      "id": 1035,
+      "start": 1828.48,
+      "end": 1830.42,
+      "text": "that she'll be giving birth to the Messiah.",
+      "chapter": null
+    },
+    {
+      "id": 1036,
+      "start": 1831.54,
+      "end": 1834.12,
+      "text": "After that, panels show Jesus' birth,",
+      "chapter": null
+    },
+    {
+      "id": 1037,
+      "start": 1834.82,
+      "end": 1836.18,
+      "text": "the adoration of the Magi,",
+      "chapter": null
+    },
+    {
+      "id": 1038,
+      "start": 1836.9,
+      "end": 1838.76,
+      "text": "the presentation of Jesus in the temple,",
+      "chapter": null
+    },
+    {
+      "id": 1039,
+      "start": 1839.46,
+      "end": 1841.22,
+      "text": "and Mary's eternal sleep,",
+      "chapter": null
+    },
+    {
+      "id": 1040,
+      "start": 1841.86,
+      "end": 1843.16,
+      "text": "technically not her death.",
+      "chapter": null
+    },
+    {
+      "id": 1041,
+      "start": 1844.12,
+      "end": 1846.84,
+      "text": "The gold mosaic background shows buildings that,",
+      "chapter": null
+    },
+    {
+      "id": 1042,
+      "start": 1846.84,
+      "end": 1848.34,
+      "text": "while still unrealistic,",
+      "chapter": null
+    },
+    {
+      "id": 1043,
+      "start": 1848.7,
+      "end": 1851.72,
+      "text": "are a good step toward accurate 3-D representation.",
+      "chapter": null
+    },
+    {
+      "id": 1044,
+      "start": 1852.84,
+      "end": 1855.16,
+      "text": "Let's start heading back towards the entrance.",
+      "chapter": null
+    },
+    {
+      "id": 1045,
+      "start": 1855.62,
+      "end": 1857.48,
+      "text": "We'll make one more stop in the church.",
+      "chapter": null
+    },
+    {
+      "id": 1046,
+      "start": 1858.04,
+      "end": 1859.68,
+      "text": "On your way back to the entrance,",
+      "chapter": null
+    },
+    {
+      "id": 1047,
+      "start": 1859.98,
+      "end": 1861.22,
+      "text": "you'll pass a statue.",
+      "chapter": null
+    },
+    {
+      "id": 1048,
+      "start": 1861.9,
+      "end": 1863.3,
+      "text": "He's in the back of the church,",
+      "chapter": null
+    },
+    {
+      "id": 1049,
+      "start": 1863.62,
+      "end": 1865.24,
+      "text": "in the corner opposite the entry.",
+      "chapter": null
+    },
+    {
+      "id": 1050,
+      "start": 1865.96,
+      "end": 1867.62,
+      "text": "This is St. Anthony.",
+      "chapter": null
+    },
+    {
+      "id": 1051,
+      "start": 1868.28,
+      "end": 1871.74,
+      "text": "The popular saint is shown in his brown Franciscan robe",
+      "chapter": null
+    },
+    {
+      "id": 1052,
+      "start": 1871.74,
+      "end": 1873.32,
+      "text": "and holding the baby Jesus.",
+      "chapter": null
+    },
+    {
+      "id": 1053,
+      "start": 1873.32,
+      "end": 1876.62,
+      "text": "You may see scraps of paper laid at his feet",
+      "chapter": null
+    },
+    {
+      "id": 1054,
+      "start": 1876.62,
+      "end": 1877.92,
+      "text": "or tucked into the statue.",
+      "chapter": null
+    },
+    {
+      "id": 1055,
+      "start": 1878.76,
+      "end": 1881.28,
+      "text": "Anthony is the patron saint of lost things",
+      "chapter": null
+    },
+    {
+      "id": 1056,
+      "start": 1881.28,
+      "end": 1882.46,
+      "text": "and, more generally,",
+      "chapter": null
+    },
+    {
+      "id": 1057,
+      "start": 1882.9,
+      "end": 1884.4,
+      "text": "a saint willing to grant wishes",
+      "chapter": null
+    },
+    {
+      "id": 1058,
+      "start": 1884.4,
+      "end": 1885.94,
+      "text": "to the poor and desperate.",
+      "chapter": null
+    },
+    {
+      "id": 1059,
+      "start": 1886.82,
+      "end": 1888.7,
+      "text": "That's why people write down their requests",
+      "chapter": null
+    },
+    {
+      "id": 1060,
+      "start": 1888.7,
+      "end": 1889.74,
+      "text": "and leave them here.",
+      "chapter": null
+    },
+    {
+      "id": 1061,
+      "start": 1890.86,
+      "end": 1891.92,
+      "text": "Let's finish our tour",
+      "chapter": null
+    },
+    {
+      "id": 1062,
+      "start": 1891.92,
+      "end": 1894.54,
+      "text": "by exiting the church back into the square.",
+      "chapter": null
+    },
+    {
+      "id": 1063,
+      "start": 1895.1,
+      "end": 1896.12,
+      "text": "As you go,",
+      "chapter": null
+    },
+    {
+      "id": 1064,
+      "start": 1896.52,
+      "end": 1897.62,
+      "text": "imagine this church,",
+      "chapter": null
+    },
+    {
+      "id": 1065,
+      "start": 1897.78,
+      "end": 1899.8,
+      "text": "empty of pews but full of tables",
+      "chapter": null
+    },
+    {
+      "id": 1066,
+      "start": 1899.8,
+      "end": 1901.08,
+      "text": "and bustling with locals.",
+      "chapter": null
+    },
+    {
+      "id": 1067,
+      "start": 1901.68,
+      "end": 1902.9,
+      "text": "As part of their mission,",
+      "chapter": null
+    },
+    {
+      "id": 1068,
+      "start": 1902.9,
+      "end": 1904.02,
+      "text": "each Christmas,",
+      "chapter": null
+    },
+    {
+      "id": 1069,
+      "start": 1904.36,
+      "end": 1906.48,
+      "text": "the church of Santa Maria in Trastevere",
+      "chapter": null
+    },
+    {
+      "id": 1070,
+      "start": 1906.48,
+      "end": 1908.18,
+      "text": "hosts a huge dinner here",
+      "chapter": null
+    },
+    {
+      "id": 1071,
+      "start": 1908.18,
+      "end": 1909.36,
+      "text": "for those in need.",
+      "chapter": null
+    },
+    {
+      "id": 1072,
+      "start": 1910.5,
+      "end": 1912.44,
+      "text": "Now, stepping back outside,",
+      "chapter": null
+    },
+    {
+      "id": 1073,
+      "start": 1913.0,
+      "end": 1915.44,
+      "text": "survey your surroundings one more time.",
+      "chapter": null
+    },
+    {
+      "id": 1074,
+      "start": 1916.52,
+      "end": 1917.84,
+      "text": "Santa Maria in Trastevere",
+      "chapter": null
+    },
+    {
+      "id": 1075,
+      "start": 1917.84,
+      "end": 1920.56,
+      "text": "is the heart of Rome's most colorful district.",
+      "chapter": null
+    },
+    {
+      "id": 1076,
+      "start": 1921.32,
+      "end": 1921.88,
+      "text": "Explore.",
+      "chapter": null
+    },
+    {
+      "id": 1077,
+      "start": 1922.74,
+      "end": 1924.38,
+      "text": "The farther you venture from the square,",
+      "chapter": null
+    },
+    {
+      "id": 1078,
+      "start": 1924.72,
+      "end": 1925.72,
+      "text": "the less touristy",
+      "chapter": null
+    },
+    {
+      "id": 1079,
+      "start": 1925.72,
+      "end": 1927.62,
+      "text": "and more rustic the neighborhood becomes.",
+      "chapter": null
+    },
+    {
+      "id": 1080,
+      "start": 1928.5,
+      "end": 1930.06,
+      "text": "Pondering the earthy enthusiasm",
+      "chapter": null
+    },
+    {
+      "id": 1081,
+      "start": 1930.06,
+      "end": 1931.7,
+      "text": "people seem to have for life here,",
+      "chapter": null
+    },
+    {
+      "id": 1082,
+      "start": 1931.7,
+      "end": 1933.66,
+      "text": "I can imagine that bygone day",
+      "chapter": null
+    },
+    {
+      "id": 1083,
+      "start": 1933.66,
+      "end": 1935.5,
+      "text": "when proud Trastevere locals",
+      "chapter": null
+    },
+    {
+      "id": 1084,
+      "start": 1935.5,
+      "end": 1938.5,
+      "text": "would brag that they never crossed the river.",
+      "chapter": null
+    },
+    {
+      "id": 1085,
+      "start": 1938.5,
+      "end": 1943.36,
+      "text": "We hope you've enjoyed this slice of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 1086,
+      "start": 1943.88,
+      "end": 1945.24,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 1087,
+      "start": 1945.34,
+      "end": 1946.52,
+      "text": "the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 1088,
+      "start": 1947.1,
+      "end": 1948.66,
+      "text": "If you're planning more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 1089,
+      "start": 1948.96,
+      "end": 1951.46,
+      "text": "we have lots of audio tours available for Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1090,
+      "start": 1951.82,
+      "end": 1953.84,
+      "text": "including a walk through the heart of Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1091,
+      "start": 1954.26,
+      "end": 1954.94,
+      "text": "the Colosseum,",
+      "chapter": null
+    },
+    {
+      "id": 1092,
+      "start": 1955.32,
+      "end": 1956.04,
+      "text": "the Roman Forum,",
+      "chapter": null
+    },
+    {
+      "id": 1093,
+      "start": 1956.36,
+      "end": 1957.0,
+      "text": "the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 1094,
+      "start": 1957.34,
+      "end": 1958.06,
+      "text": "St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 1095,
+      "start": 1958.26,
+      "end": 1959.32,
+      "text": "the Vatican Museums,",
+      "chapter": null
+    },
+    {
+      "id": 1096,
+      "start": 1959.36,
+      "end": 1960.24,
+      "text": "and Sistine Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 1097,
+      "start": 1960.46,
+      "end": 1962.46,
+      "text": "as well as walks through Trastevere,",
+      "chapter": null
+    },
+    {
+      "id": 1098,
+      "start": 1962.84,
+      "end": 1963.66,
+      "text": "the Jewish Ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 1099,
+      "start": 1963.88,
+      "end": 1966.5,
+      "text": "and the remains of Ostia and Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 1100,
+      "start": 1966.5,
+      "end": 1968.42,
+      "text": "In one day?",
+      "chapter": null
+    },
+    {
+      "id": 1101,
+      "start": 1968.64,
+      "end": 1969.14,
+      "text": "No.",
+      "chapter": null
+    },
+    {
+      "id": 1102,
+      "start": 1970.3,
+      "end": 1970.56,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 1103,
+      "start": 1970.72,
+      "end": 1971.76,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 1104,
+      "start": 1971.76,
+      "end": 1973.46,
+      "text": "from the Rick Steves' Rome Guidebook",
+      "chapter": null
+    },
+    {
+      "id": 1105,
+      "start": 1973.46,
+      "end": 1975.62,
+      "text": "by Rick Steves and Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 1106,
+      "start": 1976.26,
+      "end": 1977.82,
+      "text": "For more details on eating,",
+      "chapter": null
+    },
+    {
+      "id": 1107,
+      "start": 1978.1,
+      "end": 1978.4,
+      "text": "sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 1108,
+      "start": 1978.54,
+      "end": 1979.52,
+      "text": "and sightseeing in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1109,
+      "start": 1979.86,
+      "end": 1981.98,
+      "text": "refer to the latest edition of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1110,
+      "start": 1982.6,
+      "end": 1984.92,
+      "text": "For more free audio tours and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 1111,
+      "start": 1985.28,
+      "end": 1987.72,
+      "text": "and for information about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 1112,
+      "start": 1988.02,
+      "end": 1988.56,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 1113,
+      "start": 1988.7,
+      "end": 1989.5,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1114,
+      "start": 1989.92,
+      "end": 1992.68,
+      "text": "visit our website at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1115,
+      "start": 1992.68,
+      "end": 1996.64,
+      "text": "This tour was produced by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1116,
+      "start": 1997.22,
+      "end": 1997.62,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 1117,
+      "start": 1998.18,
+      "end": 1998.5,
+      "text": "Ciao.",
+      "chapter": null
+    },
+    {
+      "id": 1118,
+      "start": 1998.8,
+      "end": 2000.24,
+      "text": "And bon viaggio.",
+      "chapter": null
+    },
+    {
+      "id": 1119,
+      "start": 2000.24,
+      "end": 2007.87,
+      "text": "next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next next",
+      "chapter": null
+    }
+  ]
+}

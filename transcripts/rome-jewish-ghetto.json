@@ -1,0 +1,9878 @@
+{
+  "source": "rome-jewish-ghetto [rome-jewish-ghetto].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "rome-jewish-ghetto",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/rome-jewish-ghetto.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.16,
+      "end": 1.36,
+      "text": "The Jewish Ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 2.54,
+      "end": 4.66,
+      "text": "For centuries, Rome's Jewish Ghetto",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 4.66,
+      "end": 6.84,
+      "text": "has been the site of both relentless persecution",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 6.84,
+      "end": 9.24,
+      "text": "and the undying pride and solidarity",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 9.24,
+      "end": 10.64,
+      "text": "of a tight-knit community.",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 12.8,
+      "end": 14.16,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 14.68,
+      "end": 16.06,
+      "text": "Thanks for joining me on a walk",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 16.06,
+      "end": 17.96,
+      "text": "through this often-overlooked part of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 18.8,
+      "end": 21.32,
+      "text": "The Ghetto, established in 1555",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 21.32,
+      "end": 22.8,
+      "text": "on the banks of the Tiber River,",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 23.12,
+      "end": 25.46,
+      "text": "was the forced home of the Roman Jewish population",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 25.46,
+      "end": 27.22,
+      "text": "for more than 300 years.",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 28.12,
+      "end": 29.54,
+      "text": "Though most of the old ghetto",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 29.54,
+      "end": 30.58,
+      "text": "has been torn down,",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 30.88,
+      "end": 32.4,
+      "text": "you can still find a few reminders",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 32.4,
+      "end": 35.42,
+      "text": "of the Roman Jews' rich past and lively present.",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 36.04,
+      "end": 37.28,
+      "text": "On this one-hour walk,",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 37.46,
+      "end": 39.04,
+      "text": "we'll visit the heart of the neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 39.64,
+      "end": 41.22,
+      "text": "We'll see Rome's main synagogue",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 41.22,
+      "end": 43.2,
+      "text": "with its museum of religious items.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 43.6,
+      "end": 45.84,
+      "text": "We'll also see an impressive ancient ruin",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 45.84,
+      "end": 47.78,
+      "text": "from the era of Emperor Augustus",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 47.78,
+      "end": 49.36,
+      "text": "and a fountain by Bernini.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 50.08,
+      "end": 51.6,
+      "text": "We'll walk the main street",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 51.6,
+      "end": 54.36,
+      "text": "past kosher restaurants, enticing bakeries,",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 54.36,
+      "end": 55.96,
+      "text": "and Jewish-themed shops.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 56.58,
+      "end": 58.14,
+      "text": "And we'll see the ghetto today,",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 58.14,
+      "end": 60.2,
+      "text": "inhabited by both old folks",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 60.2,
+      "end": 61.44,
+      "text": "following traditional ways",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 61.44,
+      "end": 63.06,
+      "text": "and busy young professionals",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 63.06,
+      "end": 64.82,
+      "text": "in this neighborhood in transition.",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 71.08,
+      "end": 72.64,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 73.0,
+      "end": 74.18,
+      "text": "I've invited a good friend",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 74.18,
+      "end": 75.54,
+      "text": "and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 76.0,
+      "end": 76.78,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 77.18,
+      "end": 77.7,
+      "text": "Hi, Rick.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 78.08,
+      "end": 80.08,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 80.08,
+      "end": 82.2,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 82.2,
+      "end": 84.2,
+      "text": "And my first tip",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 84.2,
+      "end": 86.68,
+      "text": "is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 87.18,
+      "end": 88.26,
+      "text": "Just press the icon",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 88.26,
+      "end": 90.06,
+      "text": "at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 90.52,
+      "end": 91.44,
+      "text": "You'll find any updates",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 91.44,
+      "end": 92.56,
+      "text": "and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 92.56,
+      "end": 93.62,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 94.24,
+      "end": 95.26,
+      "text": "Things like closures,",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 95.64,
+      "end": 96.34,
+      "text": "opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 96.6,
+      "end": 98.14,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 98.7,
+      "end": 99.82,
+      "text": "There's also tips",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 99.82,
+      "end": 101.72,
+      "text": "on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 101.72,
+      "end": 103.36,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 103.9,
+      "end": 104.18,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 104.42,
+      "end": 106.32,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 106.32,
+      "end": 107.86,
+      "text": "to review our updates",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 107.86,
+      "end": 109.26,
+      "text": "and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 109.78,
+      "end": 110.28,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 110.28,
+      "end": 111.08,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 111.72,
+      "end": 113.16,
+      "text": "Now, let's plunge into",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 113.16,
+      "end": 114.26,
+      "text": "this colorful neighborhood,",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 114.56,
+      "end": 116.1,
+      "text": "both old and new.",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 116.78,
+      "end": 118.2,
+      "text": "The Jewish Ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 120.58,
+      "end": 122.14,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 122.58,
+      "end": 123.64,
+      "text": "Ponte Fabricio",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 123.64,
+      "end": 125.22,
+      "text": "and the History of the Ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 126.66,
+      "end": 128.06,
+      "text": "The Jewish Ghetto",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 128.06,
+      "end": 129.54,
+      "text": "lies on the right bank",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 129.54,
+      "end": 130.56,
+      "text": "of the Tiber River,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 130.86,
+      "end": 132.38,
+      "text": "near Isola Tiberina,",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 132.7,
+      "end": 134.36,
+      "text": "the island in the middle of the Tiber.",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 135.26,
+      "end": 136.7,
+      "text": "Start at the north end",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 136.7,
+      "end": 137.28,
+      "text": "of Ponte Fabricio,",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 138.14,
+      "end": 139.22,
+      "text": "the bridge over the river,",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 139.22,
+      "end": 140.14,
+      "text": "at the island.",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 141.1,
+      "end": 141.78,
+      "text": "From the bridge,",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 142.04,
+      "end": 142.84,
+      "text": "the big synagogue",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 142.84,
+      "end": 144.18,
+      "text": "with its square dome",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 144.18,
+      "end": 145.96,
+      "text": "is just across the street.",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 146.66,
+      "end": 147.86,
+      "text": "The former ghetto",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 147.86,
+      "end": 149.42,
+      "text": "consists of the synagogue",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 149.42,
+      "end": 151.54,
+      "text": "and the several blocks behind it.",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 152.26,
+      "end": 153.3,
+      "text": "Stand on the bridge",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 153.3,
+      "end": 154.96,
+      "text": "enjoying views of the Tiber,",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 155.14,
+      "end": 156.02,
+      "text": "the river bank,",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 156.1,
+      "end": 156.82,
+      "text": "and the synagogue",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 156.82,
+      "end": 158.78,
+      "text": "while Rick sets the scene",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 158.78,
+      "end": 160.06,
+      "text": "for this guided walk.",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 160.62,
+      "end": 160.9,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 161.6,
+      "end": 162.36,
+      "text": "Thanks, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 162.36,
+      "end": 164.36,
+      "text": "In ancient times,",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 164.48,
+      "end": 165.44,
+      "text": "the Ponte Fabricio",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 165.44,
+      "end": 167.14,
+      "text": "was called Pons Judaicum,",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 167.48,
+      "end": 168.54,
+      "text": "or Jews' Bridge,",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 168.74,
+      "end": 169.86,
+      "text": "because Jews would commute",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 169.86,
+      "end": 170.7,
+      "text": "across this bridge",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 170.7,
+      "end": 171.7,
+      "text": "to get into town.",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 172.58,
+      "end": 173.12,
+      "text": "Back then,",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 173.18,
+      "end": 173.9,
+      "text": "the Jewish community",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 173.9,
+      "end": 174.86,
+      "text": "was not persecuted,",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 175.34,
+      "end": 176.0,
+      "text": "and they didn't live",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 176.0,
+      "end": 176.46,
+      "text": "in a ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 176.64,
+      "end": 177.76,
+      "text": "but in Trastevere,",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 177.98,
+      "end": 178.96,
+      "text": "on the opposite bank.",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 179.98,
+      "end": 180.98,
+      "text": "Rome's first Jews",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 180.98,
+      "end": 181.62,
+      "text": "were welcomed",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 181.62,
+      "end": 182.96,
+      "text": "as esteemed envoys,",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 183.2,
+      "end": 183.86,
+      "text": "having arrived",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 183.86,
+      "end": 184.78,
+      "text": "from the Holy Land",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 184.78,
+      "end": 186.18,
+      "text": "in the 2nd century B.C.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 186.18,
+      "end": 187.84,
+      "text": "to establish business ties",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 187.84,
+      "end": 188.48,
+      "text": "here in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 189.48,
+      "end": 191.12,
+      "text": "Julius Caesar favored the Jews",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 191.12,
+      "end": 192.68,
+      "text": "because they were well-networked",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 192.68,
+      "end": 193.42,
+      "text": "throughout the empire,",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 193.62,
+      "end": 194.56,
+      "text": "and they didn't push",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 194.56,
+      "end": 195.7,
+      "text": "their religion on others.",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 196.72,
+      "end": 197.82,
+      "text": "Though they weren't persecuted,",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 198.26,
+      "end": 199.14,
+      "text": "these early Jews,",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 199.36,
+      "end": 200.16,
+      "text": "like all foreigners",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 200.16,
+      "end": 200.82,
+      "text": "and immigrants,",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 201.08,
+      "end": 202.0,
+      "text": "were forced to live",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 202.0,
+      "end": 203.42,
+      "text": "outside the city center.",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 204.1,
+      "end": 205.58,
+      "text": "They settled in Trastevere,",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 206.06,
+      "end": 206.94,
+      "text": "creating a thriving",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 206.94,
+      "end": 208.12,
+      "text": "and prosperous community",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 208.12,
+      "end": 209.54,
+      "text": "of 30,000 people.",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 210.28,
+      "end": 211.86,
+      "text": "As the empire expanded,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 212.24,
+      "end": 213.08,
+      "text": "things changed",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 213.08,
+      "end": 214.04,
+      "text": "for Rome's Jews.",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 215.18,
+      "end": 216.32,
+      "text": "The province of Judea,",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 216.46,
+      "end": 217.26,
+      "text": "present-day Israel,",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 217.42,
+      "end": 218.46,
+      "text": "proved to be rebellious.",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 219.2,
+      "end": 220.58,
+      "text": "After Rome invaded Judea",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 220.58,
+      "end": 222.12,
+      "text": "in the 1st century A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 222.12,
+      "end": 223.42,
+      "text": "the POWs were sold",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 223.42,
+      "end": 224.02,
+      "text": "into slavery,",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 224.44,
+      "end": 225.68,
+      "text": "and Jews living in Rome",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 225.68,
+      "end": 227.14,
+      "text": "were viewed with suspicion.",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 228.64,
+      "end": 230.54,
+      "text": "As Christianity enveloped Rome",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 230.54,
+      "end": 231.94,
+      "text": "and the pope became literally",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 231.94,
+      "end": 233.22,
+      "text": "the king of Rome's Jews,",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 233.62,
+      "end": 235.18,
+      "text": "the Jews experienced discrimination.",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 236.2,
+      "end": 237.1,
+      "text": "There were laws intended",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 237.1,
+      "end": 238.6,
+      "text": "to limit the spread of Judaism,",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 239.06,
+      "end": 240.56,
+      "text": "such as no proselytizing,",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 240.56,
+      "end": 241.82,
+      "text": "no new synagogues,",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 241.96,
+      "end": 243.32,
+      "text": "and no intermarriage.",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 244.06,
+      "end": 245.32,
+      "text": "The severity of these laws",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 245.32,
+      "end": 246.8,
+      "text": "varied from pope to pope.",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 247.74,
+      "end": 249.88,
+      "text": "Still, through most of the Middle Ages,",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 250.08,
+      "end": 251.48,
+      "text": "Rome's Jews prospered",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 251.48,
+      "end": 252.28,
+      "text": "and were often held",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 252.28,
+      "end": 253.04,
+      "text": "in high regard",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 253.04,
+      "end": 253.8,
+      "text": "as physicians,",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 254.24,
+      "end": 254.72,
+      "text": "businessmen,",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 254.94,
+      "end": 256.7,
+      "text": "and confidants of popes.",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 257.52,
+      "end": 258.76,
+      "text": "But anti-Semitism",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 258.76,
+      "end": 259.7,
+      "text": "began increasing",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 259.7,
+      "end": 260.56,
+      "text": "throughout Europe.",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 261.24,
+      "end": 262.62,
+      "text": "In Spain in 1492,",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 263.16,
+      "end": 264.32,
+      "text": "all of that country's Jews",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 264.32,
+      "end": 265.22,
+      "text": "were either baptized",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 265.22,
+      "end": 266.02,
+      "text": "or expelled,",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 266.52,
+      "end": 267.46,
+      "text": "with similar decrees",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 267.46,
+      "end": 268.36,
+      "text": "following in other",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 268.36,
+      "end": 269.24,
+      "text": "European countries.",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 269.24,
+      "end": 271.64,
+      "text": "By the 1500s,",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 271.68,
+      "end": 273.14,
+      "text": "the Catholic Counter-Reformation,",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 273.4,
+      "end": 274.16,
+      "text": "begun to combat",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 274.16,
+      "end": 275.44,
+      "text": "rising Protestantism,",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 275.76,
+      "end": 276.46,
+      "text": "turned its attention",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 276.46,
+      "end": 278.02,
+      "text": "to anything deemed a heresy",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 278.02,
+      "end": 279.34,
+      "text": "or simply not Catholic,",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 279.76,
+      "end": 281.2,
+      "text": "and that included Judaism.",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 282.22,
+      "end": 283.28,
+      "text": "By 1555,",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 283.6,
+      "end": 284.36,
+      "text": "the pope decided",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 284.36,
+      "end": 285.66,
+      "text": "something needed to be done",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 285.66,
+      "end": 287.4,
+      "text": "to contain the perceived threat",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 287.4,
+      "end": 288.8,
+      "text": "of the city's Jews.",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 290.2,
+      "end": 291.7,
+      "text": "Before we head into the ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 292.1,
+      "end": 293.04,
+      "text": "look down at the river.",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 293.76,
+      "end": 294.32,
+      "text": "These days,",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 294.4,
+      "end": 295.48,
+      "text": "it's calm and contained.",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 296.2,
+      "end": 297.16,
+      "text": "But before the steep",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 297.16,
+      "end": 298.1,
+      "text": "concrete embankment",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 298.1,
+      "end": 299.64,
+      "text": "was built in the late 19th century,",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 299.98,
+      "end": 301.6,
+      "text": "this was the worst flood zone",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 301.6,
+      "end": 302.34,
+      "text": "along the Tiber.",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 302.98,
+      "end": 303.66,
+      "text": "The right bank",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 303.66,
+      "end": 304.72,
+      "text": "was often flooded,",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 305.1,
+      "end": 306.12,
+      "text": "making it one of Rome's",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 306.12,
+      "end": 307.34,
+      "text": "least desirable neighborhoods.",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 307.96,
+      "end": 309.7,
+      "text": "And just right for a ghetto",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 309.7,
+      "end": 311.14,
+      "text": "for the politically powerless.",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 312.48,
+      "end": 314.06,
+      "text": "Head for the north bank,",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 314.34,
+      "end": 315.96,
+      "text": "where there's a yellow church",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 315.96,
+      "end": 317.78,
+      "text": "across from the Ponte Fabricio.",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 318.46,
+      "end": 319.0,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 319.0,
+      "end": 320.5,
+      "text": "the Ponte Fabricio",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 320.5,
+      "end": 321.38,
+      "text": "is nicknamed",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 321.38,
+      "end": 322.84,
+      "text": "Ponte Quattro Capi,",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 323.44,
+      "end": 325.04,
+      "text": "Bridge of the Four Heads,",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 325.04,
+      "end": 326.18,
+      "text": "for its statues",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 326.18,
+      "end": 327.36,
+      "text": "of the four-faced",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 327.36,
+      "end": 328.68,
+      "text": "pagan god Janus.",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 329.54,
+      "end": 330.7,
+      "text": "The yellow church",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 330.7,
+      "end": 332.96,
+      "text": "is Santa Maria della Pietà,",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 333.62,
+      "end": 335.84,
+      "text": "also known as San Gregorio.",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 351.84,
+      "end": 353.84,
+      "text": "Santa Maria della Pietà",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 353.84,
+      "end": 355.84,
+      "text": "When the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 355.84,
+      "end": 356.98,
+      "text": "was a walled-in town,",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 357.36,
+      "end": 357.98,
+      "text": "this church",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 357.98,
+      "end": 359.34,
+      "text": "stood at one of the entrances.",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 360.44,
+      "end": 361.5,
+      "text": "In 1555,",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 361.9,
+      "end": 362.72,
+      "text": "Pope Paul IV",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 362.72,
+      "end": 363.74,
+      "text": "forcibly moved",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 363.74,
+      "end": 364.84,
+      "text": "all of Rome's Jews",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 364.84,
+      "end": 366.48,
+      "text": "into the undesirable flood zone",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 366.48,
+      "end": 366.88,
+      "text": "here,",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 367.12,
+      "end": 367.9,
+      "text": "inside the bend",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 367.9,
+      "end": 368.82,
+      "text": "of the Tiber River,",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 369.12,
+      "end": 370.1,
+      "text": "creating a ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 371.24,
+      "end": 372.38,
+      "text": "Some 4,000 Jews",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 372.38,
+      "end": 372.92,
+      "text": "were packed",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 372.92,
+      "end": 373.72,
+      "text": "into a miserable",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 373.72,
+      "end": 374.52,
+      "text": "seven acres",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 374.52,
+      "end": 375.72,
+      "text": "of mucky real estate.",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 376.62,
+      "end": 377.36,
+      "text": "There they lived",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 377.36,
+      "end": 378.46,
+      "text": "in cramped conditions",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 378.46,
+      "end": 379.36,
+      "text": "behind a wall",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 379.36,
+      "end": 380.12,
+      "text": "with a curfew",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 380.12,
+      "end": 381.18,
+      "text": "for three centuries.",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 381.18,
+      "end": 383.56,
+      "text": "They could go out",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 383.56,
+      "end": 384.16,
+      "text": "by day,",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 384.56,
+      "end": 385.4,
+      "text": "but had to return",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 385.4,
+      "end": 386.08,
+      "text": "before the gates",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 386.08,
+      "end": 386.54,
+      "text": "were locked",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 386.54,
+      "end": 387.3,
+      "text": "every night.",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 388.44,
+      "end": 389.1,
+      "text": "Jews were forced",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 389.1,
+      "end": 390.32,
+      "text": "to wear yellow scarves",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 390.32,
+      "end": 390.88,
+      "text": "and caps",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 390.88,
+      "end": 391.96,
+      "text": "and were prohibited",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 391.96,
+      "end": 393.08,
+      "text": "from owning property",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 393.08,
+      "end": 394.6,
+      "text": "or holding good jobs.",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 395.6,
+      "end": 396.68,
+      "text": "During Carnival,",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 396.94,
+      "end": 397.9,
+      "text": "that's like Mardi Gras,",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 398.24,
+      "end": 398.86,
+      "text": "they were forced",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 398.86,
+      "end": 399.68,
+      "text": "to parade down",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 399.68,
+      "end": 400.82,
+      "text": "Rome's main drag,",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 400.96,
+      "end": 401.78,
+      "text": "Via Del Corso,",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 401.78,
+      "end": 402.7,
+      "text": "while Christians",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 402.7,
+      "end": 403.56,
+      "text": "lined the street",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 403.56,
+      "end": 404.9,
+      "text": "and shouted insults.",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 404.9,
+      "end": 407.68,
+      "text": "The Church of Santa Maria",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 407.68,
+      "end": 408.6,
+      "text": "de la Pietà",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 408.6,
+      "end": 409.6,
+      "text": "was one of several",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 409.6,
+      "end": 410.4,
+      "text": "Catholic churches",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 410.4,
+      "end": 411.52,
+      "text": "encircling the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 411.52,
+      "end": 412.58,
+      "text": "that tried to spread",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 412.58,
+      "end": 413.5,
+      "text": "their Christian faith",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 413.5,
+      "end": 414.2,
+      "text": "to the Jews.",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 415.34,
+      "end": 416.58,
+      "text": "Notice the Hebrew script",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 416.58,
+      "end": 417.6,
+      "text": "under the crucifix.",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 418.1,
+      "end": 418.9,
+      "text": "All day long,",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 418.96,
+      "end": 419.38,
+      "text": "it reads,",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 419.48,
+      "end": 420.14,
+      "text": "quoting from the book",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 420.14,
+      "end": 420.68,
+      "text": "of Isaiah,",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 420.86,
+      "end": 421.6,
+      "text": "chapter 65,",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 421.82,
+      "end": 422.38,
+      "text": "verse 2,",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 423.18,
+      "end": 424.08,
+      "text": "All day long",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 424.08,
+      "end": 424.92,
+      "text": "I have stretched out",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 424.92,
+      "end": 425.46,
+      "text": "my hands",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 425.46,
+      "end": 426.58,
+      "text": "to a disobedient",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 426.58,
+      "end": 427.68,
+      "text": "and faithless nation",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 427.68,
+      "end": 428.84,
+      "text": "that has lost its way.",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 430.0,
+      "end": 430.9,
+      "text": "The plaque is quoting",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 430.9,
+      "end": 431.34,
+      "text": "the words",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 431.34,
+      "end": 432.94,
+      "text": "of the Jewish prophet Isaiah,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 432.94,
+      "end": 434.58,
+      "text": "but misuses them",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 434.58,
+      "end": 435.02,
+      "text": "to give it",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 435.02,
+      "end": 436.54,
+      "text": "an anti-Semitic twist.",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 437.92,
+      "end": 438.5,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 438.7,
+      "end": 439.38,
+      "text": "the word ghetto",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 439.38,
+      "end": 440.34,
+      "text": "is Italian.",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 440.96,
+      "end": 441.8,
+      "text": "It was first used",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 441.8,
+      "end": 442.32,
+      "text": "in Venice",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 442.32,
+      "end": 443.4,
+      "text": "in the 1600s",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 443.4,
+      "end": 443.92,
+      "text": "to describe",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 443.92,
+      "end": 444.64,
+      "text": "the part of town",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 444.64,
+      "end": 445.46,
+      "text": "where Jews lived",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 445.46,
+      "end": 446.9,
+      "text": "near the copper foundry.",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 447.72,
+      "end": 448.9,
+      "text": "Ghetto came from",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 448.9,
+      "end": 449.66,
+      "text": "getare,",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 450.12,
+      "end": 450.78,
+      "text": "to caste.",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 451.88,
+      "end": 452.24,
+      "text": "Initially,",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 452.36,
+      "end": 452.9,
+      "text": "the term meant",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 452.9,
+      "end": 454.14,
+      "text": "only Jewish neighborhoods.",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 454.78,
+      "end": 455.54,
+      "text": "But as the word",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 455.54,
+      "end": 456.42,
+      "text": "spread through Europe",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 456.42,
+      "end": 456.96,
+      "text": "and beyond,",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 457.3,
+      "end": 458.66,
+      "text": "it was used generically",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 458.66,
+      "end": 459.28,
+      "text": "to mean",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 459.28,
+      "end": 460.16,
+      "text": "any neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 460.16,
+      "end": 461.14,
+      "text": "where a single",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 461.14,
+      "end": 461.9,
+      "text": "ethnic group",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 461.9,
+      "end": 462.76,
+      "text": "is segregated.",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 463.88,
+      "end": 464.52,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 464.8,
+      "end": 465.66,
+      "text": "turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 465.66,
+      "end": 466.84,
+      "text": "to that big,",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 467.04,
+      "end": 468.18,
+      "text": "square-domed synagogue.",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 478.0,
+      "end": 479.2,
+      "text": "The Synagogue",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 479.2,
+      "end": 480.46,
+      "text": "and the Jewish Museum",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 480.46,
+      "end": 482.92,
+      "text": "For the three centuries",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 482.92,
+      "end": 483.92,
+      "text": "when Jews were forced",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 483.92,
+      "end": 484.78,
+      "text": "to live in the ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 485.16,
+      "end": 486.16,
+      "text": "the community center",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 486.16,
+      "end": 487.34,
+      "text": "was the synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 487.92,
+      "end": 489.1,
+      "text": "built on this site.",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 490.06,
+      "end": 490.98,
+      "text": "In 1870,",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 491.08,
+      "end": 491.5,
+      "text": "when the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 491.5,
+      "end": 492.7,
+      "text": "was officially closed,",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 492.7,
+      "end": 493.64,
+      "text": "Rome's Jews",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 493.64,
+      "end": 494.12,
+      "text": "were offered",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 494.12,
+      "end": 495.02,
+      "text": "better real estate",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 495.02,
+      "end": 495.96,
+      "text": "for a new synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 496.32,
+      "end": 497.66,
+      "text": "but they chose instead",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 497.66,
+      "end": 499.24,
+      "text": "to rebuild right here.",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 500.28,
+      "end": 500.86,
+      "text": "This new",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 500.86,
+      "end": 502.5,
+      "text": "Synagogue of Emancipation",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 502.5,
+      "end": 503.6,
+      "text": "from 1904",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 503.6,
+      "end": 504.46,
+      "text": "was built",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 504.46,
+      "end": 505.24,
+      "text": "in a remarkable",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 505.24,
+      "end": 506.14,
+      "text": "three years",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 506.14,
+      "end": 507.14,
+      "text": "with the enthusiastic",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 507.14,
+      "end": 507.76,
+      "text": "support",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 507.76,
+      "end": 508.7,
+      "text": "of the entire",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 508.7,
+      "end": 509.74,
+      "text": "Roman community.",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 510.8,
+      "end": 512.02,
+      "text": "While its main entrance",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 512.02,
+      "end": 512.9,
+      "text": "faces the river,",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 513.4,
+      "end": 514.1,
+      "text": "the only way",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 514.1,
+      "end": 515.28,
+      "text": "tourists can enter",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 515.28,
+      "end": 516.46,
+      "text": "is through the museum",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 516.46,
+      "end": 517.04,
+      "text": "entrance",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 517.04,
+      "end": 518.02,
+      "text": "on the back side.",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 518.56,
+      "end": 519.32,
+      "text": "Let's head there.",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 519.32,
+      "end": 520.36,
+      "text": "So,",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 520.36,
+      "end": 521.12,
+      "text": "start walking",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 521.12,
+      "end": 522.44,
+      "text": "straight into the ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 522.76,
+      "end": 523.62,
+      "text": "away from the river,",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 524.16,
+      "end": 525.14,
+      "text": "walking alongside",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 525.14,
+      "end": 525.98,
+      "text": "the synagogue.",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 526.66,
+      "end": 527.6,
+      "text": "The synagogue",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 527.6,
+      "end": 528.88,
+      "text": "remains a functioning",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 528.88,
+      "end": 529.76,
+      "text": "place of worship",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 529.76,
+      "end": 531.12,
+      "text": "with 800 seats.",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 531.78,
+      "end": 533.1,
+      "text": "If you did go inside,",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 533.36,
+      "end": 534.28,
+      "text": "you'd see the layout.",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 535.0,
+      "end": 535.82,
+      "text": "Following the Orthodox",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 535.82,
+      "end": 536.82,
+      "text": "Jewish tradition,",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 537.1,
+      "end": 538.02,
+      "text": "women sit upstairs.",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 538.88,
+      "end": 539.98,
+      "text": "The dome is square",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 539.98,
+      "end": 540.92,
+      "text": "to distinguish it",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 540.92,
+      "end": 542.04,
+      "text": "from a Christian church.",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 542.78,
+      "end": 543.54,
+      "text": "Worshippers sit",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 543.54,
+      "end": 544.32,
+      "text": "under a ceiling",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 544.32,
+      "end": 545.44,
+      "text": "painted with the colors",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 545.44,
+      "end": 546.2,
+      "text": "of the rainbow,",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 546.2,
+      "end": 547.44,
+      "text": "symbolic of God's",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 547.44,
+      "end": 548.22,
+      "text": "promise to Noah",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 548.22,
+      "end": 549.04,
+      "text": "that there would be",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 549.04,
+      "end": 549.96,
+      "text": "no more floods.",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 550.86,
+      "end": 551.98,
+      "text": "The stars on the ceiling",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 551.98,
+      "end": 553.16,
+      "text": "recall God's pledge",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 553.16,
+      "end": 554.48,
+      "text": "that Abraham's descendants",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 554.48,
+      "end": 555.3,
+      "text": "would flourish",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 555.3,
+      "end": 556.62,
+      "text": "and be as many",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 556.62,
+      "end": 557.52,
+      "text": "as the stars",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 557.52,
+      "end": 558.24,
+      "text": "in the sky.",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 559.26,
+      "end": 559.78,
+      "text": "As there were",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 559.78,
+      "end": 560.74,
+      "text": "no Jewish architects",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 560.74,
+      "end": 561.72,
+      "text": "and no models",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 561.72,
+      "end": 562.26,
+      "text": "to study",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 562.26,
+      "end": 563.0,
+      "text": "when it was built,",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 563.46,
+      "end": 564.02,
+      "text": "this synagogue",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 564.02,
+      "end": 564.82,
+      "text": "is built",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 564.82,
+      "end": 566.18,
+      "text": "like a Christian church",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 566.18,
+      "end": 568.04,
+      "text": "and its decorated",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 568.04,
+      "end": 568.8,
+      "text": "art nouveau",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 568.8,
+      "end": 570.12,
+      "text": "with a dash",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 570.12,
+      "end": 570.64,
+      "text": "of Tiffany.",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 571.52,
+      "end": 572.6,
+      "text": "The sandy color tones",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 572.6,
+      "end": 573.86,
+      "text": "inside are a reminder",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 573.86,
+      "end": 575.06,
+      "text": "of the community's",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 575.06,
+      "end": 576.1,
+      "text": "desert heritage.",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 577.1,
+      "end": 578.12,
+      "text": "When you reach",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 578.12,
+      "end": 578.72,
+      "text": "the backside",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 578.72,
+      "end": 579.46,
+      "text": "of the synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 579.94,
+      "end": 580.5,
+      "text": "pause a moment.",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 581.18,
+      "end": 582.26,
+      "text": "Our tour will not",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 582.26,
+      "end": 582.96,
+      "text": "go inside,",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 583.34,
+      "end": 584.5,
+      "text": "but you could visit",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 584.5,
+      "end": 585.06,
+      "text": "the museum,",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 585.34,
+      "end": 586.04,
+      "text": "which includes",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 586.04,
+      "end": 586.64,
+      "text": "a guided tour",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 586.64,
+      "end": 587.18,
+      "text": "of the synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 587.64,
+      "end": 588.56,
+      "text": "by buying a ticket",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 588.56,
+      "end": 589.88,
+      "text": "and going through security.",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 590.56,
+      "end": 591.98,
+      "text": "The museum shows off",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 591.98,
+      "end": 593.18,
+      "text": "historically significant",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 593.18,
+      "end": 594.24,
+      "text": "artifacts described",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 594.24,
+      "end": 594.84,
+      "text": "in English.",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 595.38,
+      "end": 595.76,
+      "text": "You'll see",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 595.76,
+      "end": 596.84,
+      "text": "2nd century B.C.",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 596.92,
+      "end": 598.2,
+      "text": "reliefs with Jewish symbols,",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 598.76,
+      "end": 600.04,
+      "text": "finely worked religious items,",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 600.26,
+      "end": 601.1,
+      "text": "and other elements",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 601.1,
+      "end": 601.84,
+      "text": "of Judaica,",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 602.14,
+      "end": 602.94,
+      "text": "or Jewish-themed",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 602.94,
+      "end": 604.66,
+      "text": "historical and literary objects.",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 604.66,
+      "end": 606.68,
+      "text": "As the Jews",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 606.68,
+      "end": 607.5,
+      "text": "were not allowed",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 607.5,
+      "end": 608.28,
+      "text": "to be craftsmen",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 608.28,
+      "end": 609.38,
+      "text": "during the ghetto period,",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 609.8,
+      "end": 610.72,
+      "text": "they had to commission",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 610.72,
+      "end": 611.64,
+      "text": "many of the pieces",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 611.64,
+      "end": 612.24,
+      "text": "you'll see",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 612.24,
+      "end": 613.28,
+      "text": "from some of the finest",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 613.28,
+      "end": 614.24,
+      "text": "Christian artists",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 614.24,
+      "end": 615.2,
+      "text": "of that time.",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 616.22,
+      "end": 617.68,
+      "text": "The museum also shows",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 617.68,
+      "end": 618.68,
+      "text": "a film in English",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 618.68,
+      "end": 620.04,
+      "text": "of the Nazi occupation",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 620.04,
+      "end": 620.62,
+      "text": "of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 621.1,
+      "end": 621.88,
+      "text": "More on that bit",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 621.88,
+      "end": 622.3,
+      "text": "of history",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 622.3,
+      "end": 622.98,
+      "text": "in a moment.",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 624.26,
+      "end": 625.14,
+      "text": "As you tour",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 625.14,
+      "end": 625.66,
+      "text": "the synagogue",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 625.66,
+      "end": 626.48,
+      "text": "and museum,",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 626.7,
+      "end": 627.26,
+      "text": "keep in mind",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 627.26,
+      "end": 628.4,
+      "text": "the 300 years",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 628.4,
+      "end": 629.1,
+      "text": "when this was",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 629.1,
+      "end": 630.14,
+      "text": "the cultural heart",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 630.14,
+      "end": 631.66,
+      "text": "of a segregated ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 631.66,
+      "end": 633.9,
+      "text": "Through this long stretch",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 633.9,
+      "end": 634.62,
+      "text": "of oppression,",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 635.14,
+      "end": 635.58,
+      "text": "the synagogue",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 635.58,
+      "end": 636.98,
+      "text": "was the only place",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 636.98,
+      "end": 638.02,
+      "text": "Jews could feel",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 638.02,
+      "end": 639.72,
+      "text": "respected and dignified.",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 640.78,
+      "end": 641.56,
+      "text": "It's no wonder",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 641.56,
+      "end": 642.7,
+      "text": "such loving attention",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 642.7,
+      "end": 643.24,
+      "text": "was given",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 643.24,
+      "end": 644.42,
+      "text": "to the Jewish tools",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 644.42,
+      "end": 644.94,
+      "text": "of worship.",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 646.22,
+      "end": 647.26,
+      "text": "As you walk,",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 647.34,
+      "end": 647.84,
+      "text": "you may notice",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 647.84,
+      "end": 648.7,
+      "text": "security measures",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 648.7,
+      "end": 649.68,
+      "text": "around the synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 650.3,
+      "end": 651.0,
+      "text": "heavy concrete",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 651.0,
+      "end": 651.7,
+      "text": "planter boxes",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 651.7,
+      "end": 652.46,
+      "text": "that double",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 652.46,
+      "end": 653.54,
+      "text": "as car bomb barriers,",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 654.18,
+      "end": 655.34,
+      "text": "policemen in kiosks,",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 655.74,
+      "end": 656.7,
+      "text": "and video cameras",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 656.7,
+      "end": 657.52,
+      "text": "on the fences.",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 658.58,
+      "end": 659.78,
+      "text": "Because of divisive",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 659.78,
+      "end": 660.86,
+      "text": "Middle East politics",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 660.86,
+      "end": 662.4,
+      "text": "and lingering anti-Semitism,",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 662.86,
+      "end": 663.9,
+      "text": "the threat of terrorism",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 663.9,
+      "end": 665.18,
+      "text": "is always present.",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 666.38,
+      "end": 667.56,
+      "text": "As you approach",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 667.56,
+      "end": 668.48,
+      "text": "the Roman ruins,",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 668.9,
+      "end": 670.48,
+      "text": "pause in the small square",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 670.48,
+      "end": 671.52,
+      "text": "in front of the ruins,",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 672.12,
+      "end": 672.72,
+      "text": "a piazza",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 672.72,
+      "end": 675.72,
+      "text": "called Largo 16 Ottobre.",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 685.72,
+      "end": 688.8,
+      "text": "Largo 16 Ottobre, 1943.",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 688.8,
+      "end": 691.52,
+      "text": "This square is named",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 691.52,
+      "end": 692.52,
+      "text": "for the sad day",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 692.52,
+      "end": 693.52,
+      "text": "in 1943",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 693.52,
+      "end": 694.68,
+      "text": "when persecution",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 694.68,
+      "end": 695.44,
+      "text": "once again",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 695.44,
+      "end": 696.3,
+      "text": "struck the ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 697.3,
+      "end": 698.72,
+      "text": "In the 19th century,",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 699.06,
+      "end": 699.66,
+      "text": "Rome's Jews",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 699.66,
+      "end": 700.22,
+      "text": "had enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 700.22,
+      "end": 700.88,
+      "text": "a little boost",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 700.88,
+      "end": 701.34,
+      "text": "in freedom.",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 702.08,
+      "end": 702.64,
+      "text": "When Napoleon",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 702.64,
+      "end": 703.54,
+      "text": "occupied the city",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 703.54,
+      "end": 704.8,
+      "text": "in the early 1800s,",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 704.96,
+      "end": 705.7,
+      "text": "he relaxed",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 705.7,
+      "end": 707.02,
+      "text": "discriminatory laws.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 707.98,
+      "end": 708.94,
+      "text": "In 1848,",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 709.22,
+      "end": 709.96,
+      "text": "the ghetto walls",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 709.96,
+      "end": 710.6,
+      "text": "were physically",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 710.6,
+      "end": 711.36,
+      "text": "torn down.",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 711.86,
+      "end": 712.86,
+      "text": "But it was only",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 712.86,
+      "end": 714.46,
+      "text": "after Italian unification",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 714.46,
+      "end": 715.64,
+      "text": "in 1870",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 715.64,
+      "end": 716.96,
+      "text": "when a secular government",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 716.96,
+      "end": 718.4,
+      "text": "replaced the religious rule",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 718.4,
+      "end": 719.0,
+      "text": "of the Vatican",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 719.0,
+      "end": 720.58,
+      "text": "that the ghetto's inhabitants",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 720.58,
+      "end": 721.2,
+      "text": "were granted",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 721.2,
+      "end": 721.94,
+      "text": "full rights",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 721.94,
+      "end": 722.9,
+      "text": "and citizenship.",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 723.94,
+      "end": 724.94,
+      "text": "When Rome became",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 724.94,
+      "end": 725.78,
+      "text": "the country's capital,",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 725.94,
+      "end": 726.34,
+      "text": "the city,",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 726.6,
+      "end": 727.26,
+      "text": "ashamed of its",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 727.26,
+      "end": 728.34,
+      "text": "shoddy Jewish quarter,",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 728.62,
+      "end": 729.72,
+      "text": "destroyed the old ghetto",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 729.72,
+      "end": 731.12,
+      "text": "and modernized the district,",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 731.36,
+      "end": 732.4,
+      "text": "giving it the street plan",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 732.4,
+      "end": 733.16,
+      "text": "we see today.",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 734.16,
+      "end": 735.34,
+      "text": "Then came the rise",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 735.34,
+      "end": 736.12,
+      "text": "of fascism.",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 737.0,
+      "end": 737.98,
+      "text": "Even though Mussolini",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 737.98,
+      "end": 739.64,
+      "text": "wasn't rabidly anti-Semitic,",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 739.9,
+      "end": 740.68,
+      "text": "he instituted",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 740.68,
+      "end": 742.4,
+      "text": "a slew of anti-Jewish laws",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 742.4,
+      "end": 743.62,
+      "text": "as he allied himself",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 743.62,
+      "end": 744.34,
+      "text": "more strongly",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 744.34,
+      "end": 745.0,
+      "text": "with Hitler.",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 745.94,
+      "end": 746.64,
+      "text": "When Mussolini",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 746.64,
+      "end": 748.36,
+      "text": "was deposed in 1943,",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 749.06,
+      "end": 749.78,
+      "text": "Nazi Germany",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 749.78,
+      "end": 750.84,
+      "text": "occupied Rome.",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 751.68,
+      "end": 752.06,
+      "text": "Suddenly,",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 752.26,
+      "end": 753.06,
+      "text": "the ghetto community",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 753.06,
+      "end": 753.96,
+      "text": "was in even",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 753.96,
+      "end": 754.94,
+      "text": "greater danger.",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 756.1,
+      "end": 757.28,
+      "text": "In the fall of that year,",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 757.5,
+      "end": 758.1,
+      "text": "Nazi trucks",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 758.1,
+      "end": 758.82,
+      "text": "parked here",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 758.82,
+      "end": 759.36,
+      "text": "in the square",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 759.36,
+      "end": 759.82,
+      "text": "and threatened",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 759.82,
+      "end": 760.6,
+      "text": "to take the Jews",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 760.6,
+      "end": 761.84,
+      "text": "to concentration camps",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 761.84,
+      "end": 762.78,
+      "text": "unless the community",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 762.78,
+      "end": 763.42,
+      "text": "came up with",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 763.42,
+      "end": 764.9,
+      "text": "50 kilos of gold,",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 765.08,
+      "end": 766.52,
+      "text": "that's 110 pounds,",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 766.84,
+      "end": 768.04,
+      "text": "in 24 hours.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 769.08,
+      "end": 769.54,
+      "text": "Everyone,",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 769.88,
+      "end": 771.2,
+      "text": "including non-Jewish Romans,",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 771.42,
+      "end": 772.06,
+      "text": "tossed in their",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 772.06,
+      "end": 772.88,
+      "text": "precious gold,",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 773.02,
+      "end": 773.66,
+      "text": "and the demand",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 773.66,
+      "end": 774.18,
+      "text": "was met.",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 774.34,
+      "end": 775.32,
+      "text": "The Nazis",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 775.32,
+      "end": 776.16,
+      "text": "took the gold,",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 776.56,
+      "end": 777.12,
+      "text": "and later,",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 777.44,
+      "end": 778.58,
+      "text": "they broke their promise",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 778.58,
+      "end": 779.92,
+      "text": "and took the Jews",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 779.92,
+      "end": 780.62,
+      "text": "as well.",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 781.8,
+      "end": 782.32,
+      "text": "On the day",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 782.32,
+      "end": 782.98,
+      "text": "this community",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 782.98,
+      "end": 783.9,
+      "text": "will never forget,",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 784.2,
+      "end": 785.12,
+      "text": "October 16,",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 785.66,
+      "end": 786.18,
+      "text": "the Nazis",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 786.18,
+      "end": 787.0,
+      "text": "started rounding",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 787.0,
+      "end": 787.82,
+      "text": "residents up",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 787.82,
+      "end": 788.76,
+      "text": "in this piazza.",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 789.72,
+      "end": 790.94,
+      "text": "Of the 13,000",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 790.94,
+      "end": 791.8,
+      "text": "ghetto dwellers,",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 792.22,
+      "end": 793.5,
+      "text": "2,000 were sent off",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 793.5,
+      "end": 794.78,
+      "text": "to concentration camps.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 795.52,
+      "end": 796.3,
+      "text": "Only a handful",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 796.3,
+      "end": 796.98,
+      "text": "came back,",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 797.28,
+      "end": 797.92,
+      "text": "and the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 797.92,
+      "end": 799.26,
+      "text": "never really recovered.",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 800.4,
+      "end": 801.62,
+      "text": "A measure of healing",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 801.62,
+      "end": 802.36,
+      "text": "and reconciliation",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 802.36,
+      "end": 803.38,
+      "text": "came with Pope",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 803.38,
+      "end": 804.4,
+      "text": "John Paul II,",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 804.58,
+      "end": 805.32,
+      "text": "who took a special",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 805.32,
+      "end": 806.42,
+      "text": "interest in fostering",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 806.42,
+      "end": 807.28,
+      "text": "relations with the",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 807.28,
+      "end": 808.08,
+      "text": "Jewish community.",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 809.12,
+      "end": 809.88,
+      "text": "It was he who",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 809.88,
+      "end": 810.66,
+      "text": "finally acknowledged",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 810.66,
+      "end": 811.36,
+      "text": "that the Church",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 811.36,
+      "end": 812.34,
+      "text": "should have intervened",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 812.34,
+      "end": 813.22,
+      "text": "to defend the Jews",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 813.22,
+      "end": 813.92,
+      "text": "during the Holocaust.",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 814.78,
+      "end": 816.12,
+      "text": "He was also the first",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 816.12,
+      "end": 816.88,
+      "text": "pope in history",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 816.88,
+      "end": 817.98,
+      "text": "to enter a synagogue,",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 818.52,
+      "end": 818.96,
+      "text": "this one,",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 819.22,
+      "end": 820.12,
+      "text": "where he made a visit",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 820.12,
+      "end": 820.9,
+      "text": "of reconciliation",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 820.9,
+      "end": 822.4,
+      "text": "in 1986.",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 823.94,
+      "end": 824.94,
+      "text": "John Paul II's",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 824.94,
+      "end": 825.56,
+      "text": "final letter",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 825.56,
+      "end": 826.32,
+      "text": "before he died",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 826.32,
+      "end": 827.14,
+      "text": "was to Rome's",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 827.14,
+      "end": 828.18,
+      "text": "emeritus rabbi,",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 828.74,
+      "end": 829.34,
+      "text": "thanking him",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 829.34,
+      "end": 830.32,
+      "text": "for allowing the pope",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 830.32,
+      "end": 830.98,
+      "text": "to initiate",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 830.98,
+      "end": 832.2,
+      "text": "this Catholic-Jewish",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 832.2,
+      "end": 832.98,
+      "text": "rapprochement",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 832.98,
+      "end": 833.72,
+      "text": "he felt was",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 833.72,
+      "end": 834.8,
+      "text": "so long overdue.",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 835.64,
+      "end": 836.7,
+      "text": "As you face",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 836.7,
+      "end": 837.98,
+      "text": "the big ancient ruin,",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 838.52,
+      "end": 839.24,
+      "text": "on the right",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 839.24,
+      "end": 840.56,
+      "text": "is a simple door",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 840.56,
+      "end": 841.72,
+      "text": "marking the entry",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 841.72,
+      "end": 842.54,
+      "text": "to the Museum",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 842.54,
+      "end": 843.4,
+      "text": "of the Shoah",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 843.4,
+      "end": 844.12,
+      "text": "in Italy.",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 844.98,
+      "end": 845.5,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 845.72,
+      "end": 846.52,
+      "text": "Shoah means",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 846.52,
+      "end": 847.18,
+      "text": "destruction",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 847.18,
+      "end": 848.12,
+      "text": "in Hebrew,",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 848.5,
+      "end": 849.22,
+      "text": "and it's used",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 849.22,
+      "end": 849.88,
+      "text": "to refer to",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 849.88,
+      "end": 850.66,
+      "text": "the mass murder",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 850.66,
+      "end": 851.66,
+      "text": "of the Jewish people",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 851.66,
+      "end": 852.38,
+      "text": "under the Nazis.",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 853.26,
+      "end": 854.32,
+      "text": "The museum is free,",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 854.66,
+      "end": 855.26,
+      "text": "with thoughtfully",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 855.26,
+      "end": 856.12,
+      "text": "described exhibits",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 856.12,
+      "end": 856.68,
+      "text": "in English,",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 856.98,
+      "end": 857.72,
+      "text": "and well worth",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 857.72,
+      "end": 858.44,
+      "text": "a short visit",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 858.44,
+      "end": 859.26,
+      "text": "if it's open",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 859.26,
+      "end": 860.16,
+      "text": "for anyone",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 860.16,
+      "end": 861.3,
+      "text": "interested in the Holocaust",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 861.3,
+      "end": 862.2,
+      "text": "here in Italy.",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 863.16,
+      "end": 863.6,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 863.9,
+      "end": 864.72,
+      "text": "turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 864.72,
+      "end": 866.72,
+      "text": "to the big Roman ruin.",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 877.42,
+      "end": 879.1,
+      "text": "Portico d'Otavia.",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 880.28,
+      "end": 882.02,
+      "text": "This monumental gateway",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 882.02,
+      "end": 882.94,
+      "text": "of columns",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 882.94,
+      "end": 884.66,
+      "text": "supporting a triangular pediment",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 884.66,
+      "end": 886.18,
+      "text": "shows the many layers",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 886.18,
+      "end": 886.76,
+      "text": "of history",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 886.76,
+      "end": 887.74,
+      "text": "in this neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 888.44,
+      "end": 889.52,
+      "text": "The portico",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 889.52,
+      "end": 890.38,
+      "text": "dates from around",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 890.38,
+      "end": 892.04,
+      "text": "27 B.C.,",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 892.04,
+      "end": 892.64,
+      "text": "long before",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 892.64,
+      "end": 893.4,
+      "text": "the establishment",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 893.4,
+      "end": 894.66,
+      "text": "of the Jewish ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 895.62,
+      "end": 896.3,
+      "text": "It was built",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 896.3,
+      "end": 897.14,
+      "text": "by soon-to-be",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 897.14,
+      "end": 898.32,
+      "text": "Emperor Augustus",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 898.32,
+      "end": 899.04,
+      "text": "and named",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 899.04,
+      "end": 899.9,
+      "text": "for his sister,",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 900.3,
+      "end": 900.84,
+      "text": "Octavia.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 901.8,
+      "end": 902.7,
+      "text": "It was part",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 902.7,
+      "end": 904.0,
+      "text": "of a covered colonnade",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 904.0,
+      "end": 905.9,
+      "text": "nearly 150 yards long,",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 906.2,
+      "end": 907.06,
+      "text": "providing a place",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 907.06,
+      "end": 907.62,
+      "text": "where patrons",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 907.62,
+      "end": 908.48,
+      "text": "of the nearby",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 908.48,
+      "end": 909.94,
+      "text": "Theater of Marcellus",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 909.94,
+      "end": 910.5,
+      "text": "could gather.",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 911.62,
+      "end": 912.56,
+      "text": "Flanked by temples",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 912.56,
+      "end": 913.26,
+      "text": "and libraries,",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 913.7,
+      "end": 914.34,
+      "text": "the passageway",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 914.34,
+      "end": 915.24,
+      "text": "served as a kind",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 915.24,
+      "end": 916.3,
+      "text": "of cultural center.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 916.3,
+      "end": 918.52,
+      "text": "after Rome's fall,",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 918.52,
+      "end": 919.88,
+      "text": "the portico housed",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 919.88,
+      "end": 921.1,
+      "text": "a thriving fish market,",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 921.34,
+      "end": 922.18,
+      "text": "or Pescaria.",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 922.84,
+      "end": 924.26,
+      "text": "In the 8th century,",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 924.36,
+      "end": 924.78,
+      "text": "the ruins",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 924.78,
+      "end": 925.8,
+      "text": "became incorporated",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 925.8,
+      "end": 926.66,
+      "text": "into the Church",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 926.66,
+      "end": 927.58,
+      "text": "of San Angelo",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 927.58,
+      "end": 928.62,
+      "text": "in Pescaria.",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 929.34,
+      "end": 930.34,
+      "text": "For centuries,",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 930.48,
+      "end": 931.34,
+      "text": "this Christian church",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 931.34,
+      "end": 931.84,
+      "text": "was packed",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 931.84,
+      "end": 932.76,
+      "text": "every Saturday",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 932.76,
+      "end": 933.66,
+      "text": "with Jews,",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 934.14,
+      "end": 935.06,
+      "text": "forced by decree",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 935.06,
+      "end": 935.68,
+      "text": "to listen",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 935.68,
+      "end": 936.9,
+      "text": "to Christian sermons.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 936.9,
+      "end": 939.5,
+      "text": "Notice the faded bits",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 939.5,
+      "end": 940.66,
+      "text": "of Christian fresco",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 940.66,
+      "end": 941.5,
+      "text": "on the arch.",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 942.46,
+      "end": 942.82,
+      "text": "Also,",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 943.26,
+      "end": 944.14,
+      "text": "check out the doorway",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 944.14,
+      "end": 945.04,
+      "text": "under the arch",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 945.04,
+      "end": 946.24,
+      "text": "at number 25.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 947.5,
+      "end": 948.58,
+      "text": "Locals love to tell",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 948.58,
+      "end": 949.94,
+      "text": "of the poor old woman",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 949.94,
+      "end": 950.74,
+      "text": "who refused",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 950.74,
+      "end": 951.82,
+      "text": "to sell her land",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 951.82,
+      "end": 953.1,
+      "text": "and now owns",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 953.1,
+      "end": 954.08,
+      "text": "this priceless bit",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 954.08,
+      "end": 954.68,
+      "text": "of real estate",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 954.68,
+      "end": 955.76,
+      "text": "that includes",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 955.76,
+      "end": 957.0,
+      "text": "the ancient arch.",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 958.08,
+      "end": 959.04,
+      "text": "To the left",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 959.04,
+      "end": 959.78,
+      "text": "of the portico",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 959.78,
+      "end": 960.96,
+      "text": "runs the main drag",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 960.96,
+      "end": 961.86,
+      "text": "of today's ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 962.38,
+      "end": 963.54,
+      "text": "We'll head there soon.",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 964.04,
+      "end": 964.66,
+      "text": "But first,",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 965.0,
+      "end": 965.68,
+      "text": "go to the bridge",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 965.68,
+      "end": 966.44,
+      "text": "on your right",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 966.44,
+      "end": 967.46,
+      "text": "to look down",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 967.46,
+      "end": 967.98,
+      "text": "at the level",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 967.98,
+      "end": 968.6,
+      "text": "of the street",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 968.6,
+      "end": 970.4,
+      "text": "in ancient Roman times.",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 971.32,
+      "end": 972.32,
+      "text": "From the bridge,",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 972.58,
+      "end": 973.44,
+      "text": "you get a fine view",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 973.44,
+      "end": 975.02,
+      "text": "of the Theater of Marcellus,",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 975.12,
+      "end": 975.82,
+      "text": "which predates",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 975.82,
+      "end": 976.56,
+      "text": "the Colosseum.",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 977.44,
+      "end": 977.94,
+      "text": "Beyond it",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 977.94,
+      "end": 979.16,
+      "text": "is the treetopped",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 979.16,
+      "end": 979.84,
+      "text": "Capitol Hill.",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 981.02,
+      "end": 981.78,
+      "text": "From this spot,",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 982.0,
+      "end": 983.22,
+      "text": "you get a fascinating peek",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 983.22,
+      "end": 984.3,
+      "text": "at how ancient Rome",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 984.3,
+      "end": 985.42,
+      "text": "survives under",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 985.42,
+      "end": 986.64,
+      "text": "today's street level.",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 987.32,
+      "end": 988.76,
+      "text": "The Theater of Marcellus",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 988.76,
+      "end": 989.68,
+      "text": "was a cultural",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 989.68,
+      "end": 990.64,
+      "text": "and arts venue,",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 990.76,
+      "end": 992.08,
+      "text": "a kind of Lincoln Center",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 992.08,
+      "end": 992.96,
+      "text": "of ancient Rome.",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 993.36,
+      "end": 994.22,
+      "text": "You can still see",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 994.22,
+      "end": 994.76,
+      "text": "the remains",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 994.76,
+      "end": 995.4,
+      "text": "of the fancy",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 995.4,
+      "end": 996.44,
+      "text": "colonnaded walk",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 996.44,
+      "end": 997.48,
+      "text": "that led to the Theater",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 997.48,
+      "end": 998.3,
+      "text": "on the left.",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 999.5,
+      "end": 1000.68,
+      "text": "The broken pieces",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1000.68,
+      "end": 1001.64,
+      "text": "of marble below",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1001.64,
+      "end": 1002.46,
+      "text": "are a reminder",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1002.46,
+      "end": 1002.86,
+      "text": "of how,",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1003.08,
+      "end": 1003.84,
+      "text": "in the Middle Ages,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1004.26,
+      "end": 1005.64,
+      "text": "much of the ancient marble",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1005.64,
+      "end": 1006.7,
+      "text": "got recycled.",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1007.32,
+      "end": 1008.38,
+      "text": "The remains of Rome",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1008.38,
+      "end": 1008.94,
+      "text": "were broken",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1008.94,
+      "end": 1010.08,
+      "text": "into small pieces,",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1010.62,
+      "end": 1011.32,
+      "text": "melted down",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1011.32,
+      "end": 1012.06,
+      "text": "in kilns,",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1012.36,
+      "end": 1013.52,
+      "text": "and what was once",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1013.52,
+      "end": 1014.54,
+      "text": "elegant marble",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1014.54,
+      "end": 1015.76,
+      "text": "became lime.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1016.32,
+      "end": 1017.42,
+      "text": "That raw material",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1017.42,
+      "end": 1018.04,
+      "text": "was used",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1018.04,
+      "end": 1019.0,
+      "text": "as a kind of mortar",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1019.0,
+      "end": 1019.76,
+      "text": "for centuries",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1019.76,
+      "end": 1020.88,
+      "text": "of later construction",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1020.88,
+      "end": 1022.74,
+      "text": "by the ragtag community",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1022.74,
+      "end": 1023.74,
+      "text": "that suffered",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1023.74,
+      "end": 1024.62,
+      "text": "through the Middle Ages",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1024.62,
+      "end": 1025.8,
+      "text": "here in the rubble",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1025.8,
+      "end": 1027.44,
+      "text": "of a once-grand empire.",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1028.02,
+      "end": 1029.66,
+      "text": "For a short detour,",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1029.8,
+      "end": 1030.5,
+      "text": "you could pause",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1030.5,
+      "end": 1031.74,
+      "text": "your audio tour here",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1031.74,
+      "end": 1033.3,
+      "text": "and zigzag down",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1033.3,
+      "end": 1034.22,
+      "text": "into ancient Rome",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1034.22,
+      "end": 1035.2,
+      "text": "and let the information",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1035.2,
+      "end": 1036.16,
+      "text": "boards explain",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1036.16,
+      "end": 1037.38,
+      "text": "this small slice",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1037.38,
+      "end": 1039.66,
+      "text": "of a once-magnificent",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1039.66,
+      "end": 1040.48,
+      "text": "ancient city.",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1040.48,
+      "end": 1043.44,
+      "text": "Now, walk around the arch",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1043.44,
+      "end": 1045.08,
+      "text": "and start heading west",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1045.08,
+      "end": 1046.14,
+      "text": "down the main street",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1046.14,
+      "end": 1046.6,
+      "text": "of the ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1047.22,
+      "end": 1048.48,
+      "text": "the Via del Portico",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1048.48,
+      "end": 1049.22,
+      "text": "do Ottavia.",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1050.06,
+      "end": 1051.26,
+      "text": "Don't go too fast.",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1051.66,
+      "end": 1052.6,
+      "text": "The heart of the action",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1052.6,
+      "end": 1053.74,
+      "text": "is only about",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1053.74,
+      "end": 1054.5,
+      "text": "a block long.",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1054.5,
+      "end": 1071.32,
+      "text": "Via del Portico",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1071.32,
+      "end": 1072.18,
+      "text": "di Ottavia,",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1072.64,
+      "end": 1073.92,
+      "text": "the ghetto's main drag.",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1075.12,
+      "end": 1076.24,
+      "text": "This main drag",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1076.24,
+      "end": 1077.1,
+      "text": "is a fine place",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1077.1,
+      "end": 1077.8,
+      "text": "to get a taste",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1077.8,
+      "end": 1078.84,
+      "text": "of yesterday's ghetto",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1078.84,
+      "end": 1080.12,
+      "text": "and today's Rome.",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1080.92,
+      "end": 1081.62,
+      "text": "From the start,",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1081.78,
+      "end": 1082.58,
+      "text": "near the Roman arch,",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1082.8,
+      "end": 1083.88,
+      "text": "look down the street.",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1083.88,
+      "end": 1085.0,
+      "text": "On the left",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1085.0,
+      "end": 1085.78,
+      "text": "is a new building",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1085.78,
+      "end": 1086.78,
+      "text": "from 1911.",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1087.52,
+      "end": 1088.14,
+      "text": "On the right,",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1088.24,
+      "end": 1088.82,
+      "text": "in the distance,",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1089.12,
+      "end": 1090.62,
+      "text": "is the only surviving line",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1090.62,
+      "end": 1091.42,
+      "text": "of old ghetto",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1091.42,
+      "end": 1092.28,
+      "text": "building fronts.",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1093.18,
+      "end": 1094.4,
+      "text": "Imagine today's street",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1094.4,
+      "end": 1095.66,
+      "text": "as it was then,",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1096.16,
+      "end": 1096.92,
+      "text": "much narrower",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1096.92,
+      "end": 1097.72,
+      "text": "as it is",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1097.72,
+      "end": 1098.6,
+      "text": "at the far end today.",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1099.56,
+      "end": 1100.58,
+      "text": "Walking down the street,",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1101.06,
+      "end": 1102.36,
+      "text": "notice kosher restaurants",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1102.36,
+      "end": 1103.26,
+      "text": "proudly serving",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1103.26,
+      "end": 1104.1,
+      "text": "karchofi,",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1104.56,
+      "end": 1105.5,
+      "text": "that's artichokes,",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1105.7,
+      "end": 1106.88,
+      "text": "which only Jewish",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1106.88,
+      "end": 1107.5,
+      "text": "grandmothers",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1107.5,
+      "end": 1108.52,
+      "text": "can cook properly,",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1109.12,
+      "end": 1110.32,
+      "text": "and shops of fine,",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1110.52,
+      "end": 1111.34,
+      "text": "locally produced",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1111.34,
+      "end": 1112.08,
+      "text": "Judaica.",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1112.08,
+      "end": 1114.16,
+      "text": "All these Jewish",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1114.16,
+      "end": 1114.84,
+      "text": "restaurants.",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1115.38,
+      "end": 1116.02,
+      "text": "I could come back",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1116.02,
+      "end": 1116.64,
+      "text": "here for dinner.",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1117.24,
+      "end": 1117.6,
+      "text": "Yep,",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1117.82,
+      "end": 1118.74,
+      "text": "and these days,",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1118.88,
+      "end": 1119.7,
+      "text": "fried artichokes",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1119.7,
+      "end": 1120.8,
+      "text": "are in season",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1120.8,
+      "end": 1121.94,
+      "text": "all year long.",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1122.74,
+      "end": 1123.64,
+      "text": "In earlier times,",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1123.82,
+      "end": 1125.16,
+      "text": "this was a poor community,",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1125.64,
+      "end": 1126.5,
+      "text": "so the traditional",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1126.5,
+      "end": 1127.24,
+      "text": "Jewish dishes",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1127.24,
+      "end": 1127.96,
+      "text": "were often",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1127.96,
+      "end": 1129.36,
+      "text": "the food of the poor.",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1130.12,
+      "end": 1130.72,
+      "text": "Rich Romans",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1130.72,
+      "end": 1131.94,
+      "text": "didn't eat artichokes,",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1132.32,
+      "end": 1133.08,
+      "text": "but when you",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1133.08,
+      "end": 1134.26,
+      "text": "deep fry anything,",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1134.54,
+      "end": 1135.52,
+      "text": "it can be tasty,",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1135.82,
+      "end": 1137.06,
+      "text": "and today's artichokes",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1137.06,
+      "end": 1137.76,
+      "text": "are a hit",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1137.76,
+      "end": 1138.44,
+      "text": "here in the ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1138.44,
+      "end": 1139.82,
+      "text": "Another dish,",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1140.1,
+      "end": 1140.44,
+      "text": "cod,",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1140.56,
+      "end": 1141.4,
+      "text": "was also something",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1141.4,
+      "end": 1142.54,
+      "text": "that Jewish communities",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1142.54,
+      "end": 1143.44,
+      "text": "from Portugal",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1143.44,
+      "end": 1144.68,
+      "text": "to Sicily to Rome",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1144.68,
+      "end": 1145.7,
+      "text": "could call their own.",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1146.92,
+      "end": 1147.7,
+      "text": "And when it comes",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1147.7,
+      "end": 1148.22,
+      "text": "to meat,",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1148.34,
+      "end": 1148.86,
+      "text": "while the rich",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1148.86,
+      "end": 1149.92,
+      "text": "would eat the better cuts,",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1150.16,
+      "end": 1151.2,
+      "text": "the Jews got good",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1151.2,
+      "end": 1151.66,
+      "text": "at cooking",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1151.66,
+      "end": 1152.36,
+      "text": "what was called",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1152.36,
+      "end": 1153.42,
+      "text": "the fifth quarter,",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1153.82,
+      "end": 1154.44,
+      "text": "the guts,",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1154.82,
+      "end": 1155.46,
+      "text": "sweet bread,",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1155.76,
+      "end": 1156.48,
+      "text": "lamb offal,",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1156.8,
+      "end": 1157.78,
+      "text": "fried brains,",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1157.94,
+      "end": 1158.72,
+      "text": "my favorite,",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1159.24,
+      "end": 1159.52,
+      "text": "liver,",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1159.74,
+      "end": 1160.48,
+      "text": "and so on.",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1161.06,
+      "end": 1161.82,
+      "text": "You'll see lots",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1161.82,
+      "end": 1162.34,
+      "text": "of places",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1162.34,
+      "end": 1163.52,
+      "text": "serving up Israeli",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1163.52,
+      "end": 1164.18,
+      "text": "and Eastern",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1164.18,
+      "end": 1165.18,
+      "text": "Mediterranean dishes,",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1165.18,
+      "end": 1166.26,
+      "text": "and there's even",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1166.26,
+      "end": 1167.9,
+      "text": "a kosher sushi place.",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1168.94,
+      "end": 1170.24,
+      "text": "Now, let's check out",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1170.24,
+      "end": 1170.92,
+      "text": "other signs",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1170.92,
+      "end": 1171.7,
+      "text": "of local life.",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1172.54,
+      "end": 1173.42,
+      "text": "You might see posters",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1173.42,
+      "end": 1174.66,
+      "text": "for community events,",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1175.24,
+      "end": 1176.12,
+      "text": "a few men wearing",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1176.12,
+      "end": 1176.66,
+      "text": "yarmulkes,",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1177.26,
+      "end": 1178.52,
+      "text": "and political graffiti,",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1178.96,
+      "end": 1179.8,
+      "text": "both pro-",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1179.8,
+      "end": 1181.16,
+      "text": "and anti-Israel.",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1182.34,
+      "end": 1182.96,
+      "text": "The Palestine",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1182.96,
+      "end": 1184.34,
+      "text": "Liberation Organization,",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1184.5,
+      "end": 1185.14,
+      "text": "or PLO,",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1185.24,
+      "end": 1186.02,
+      "text": "attacked this area",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1186.02,
+      "end": 1186.86,
+      "text": "in 1982,",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1187.2,
+      "end": 1188.1,
+      "text": "and a police presence",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1188.1,
+      "end": 1188.86,
+      "text": "has been here",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1188.86,
+      "end": 1189.6,
+      "text": "ever since.",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1190.66,
+      "end": 1191.76,
+      "text": "After a block,",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1191.76,
+      "end": 1192.68,
+      "text": "you reach the center",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1192.68,
+      "end": 1193.56,
+      "text": "of the district.",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1194.32,
+      "end": 1194.82,
+      "text": "Look right,",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1195.02,
+      "end": 1195.76,
+      "text": "down via San Ambro,",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1196.26,
+      "end": 1197.58,
+      "text": "to see an old",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1197.58,
+      "end": 1198.6,
+      "text": "surviving street.",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1199.62,
+      "end": 1200.68,
+      "text": "Looking down this lane,",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1201.12,
+      "end": 1202.2,
+      "text": "imagine the density",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1202.2,
+      "end": 1203.42,
+      "text": "of the population here,",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1203.74,
+      "end": 1204.6,
+      "text": "the flood muck,",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1204.96,
+      "end": 1205.72,
+      "text": "and the squalor",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1205.72,
+      "end": 1206.36,
+      "text": "of the past.",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1207.34,
+      "end": 1208.62,
+      "text": "The pedestrianized",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1208.62,
+      "end": 1209.38,
+      "text": "square ahead",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1209.38,
+      "end": 1210.4,
+      "text": "is where older folks",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1210.4,
+      "end": 1211.26,
+      "text": "hang out together",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1211.26,
+      "end": 1212.2,
+      "text": "and shoot the breeze,",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1212.68,
+      "end": 1213.68,
+      "text": "sometimes even bringing",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1213.68,
+      "end": 1214.34,
+      "text": "their favorite",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1214.34,
+      "end": 1215.1,
+      "text": "folding chairs",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1215.1,
+      "end": 1215.74,
+      "text": "from home.",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1217.06,
+      "end": 1217.72,
+      "text": "Browse around.",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1218.42,
+      "end": 1219.42,
+      "text": "The big yellow building",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1219.42,
+      "end": 1220.14,
+      "text": "on the left",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1220.14,
+      "end": 1221.56,
+      "text": "houses the Jewish school.",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1222.82,
+      "end": 1223.14,
+      "text": "Today,",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1223.5,
+      "end": 1224.24,
+      "text": "of Italy's",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1224.24,
+      "end": 1225.52,
+      "text": "35,000 Jews,",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1225.52,
+      "end": 1226.52,
+      "text": "nearly half",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1226.52,
+      "end": 1227.54,
+      "text": "call Rome home.",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1228.58,
+      "end": 1229.18,
+      "text": "Though the Jewish",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1229.18,
+      "end": 1230.22,
+      "text": "community has long",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1230.22,
+      "end": 1230.96,
+      "text": "since dispersed",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1230.96,
+      "end": 1231.88,
+      "text": "all over Rome,",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1232.32,
+      "end": 1233.06,
+      "text": "most Roman Jews",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1233.06,
+      "end": 1234.36,
+      "text": "continue to spend time",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1234.36,
+      "end": 1235.08,
+      "text": "in this neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1235.08,
+      "end": 1236.24,
+      "text": "to enjoy the strong",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1236.24,
+      "end": 1237.24,
+      "text": "feeling of community",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1237.24,
+      "end": 1238.24,
+      "text": "that survives.",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1239.52,
+      "end": 1240.38,
+      "text": "Roman Jews",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1240.38,
+      "end": 1241.08,
+      "text": "have a unique",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1241.08,
+      "end": 1241.96,
+      "text": "style of worship",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1241.96,
+      "end": 1243.32,
+      "text": "and even preserve",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1243.32,
+      "end": 1244.44,
+      "text": "remnants of their own",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1244.44,
+      "end": 1245.7,
+      "text": "Judaic Roman dialect.",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1246.66,
+      "end": 1247.38,
+      "text": "That's because,",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1247.68,
+      "end": 1248.86,
+      "text": "unlike most of the world's",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1248.86,
+      "end": 1249.5,
+      "text": "Jewish people,",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1249.92,
+      "end": 1250.46,
+      "text": "Roman Jews",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1250.46,
+      "end": 1251.12,
+      "text": "are neither",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1251.12,
+      "end": 1251.88,
+      "text": "Sephardic,",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1252.1,
+      "end": 1252.98,
+      "text": "descended from Spain,",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1252.98,
+      "end": 1254.5,
+      "text": "nor Ashkenazi,",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1254.84,
+      "end": 1255.46,
+      "text": "descended from",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1255.46,
+      "end": 1256.24,
+      "text": "Eastern Europe.",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1257.0,
+      "end": 1257.62,
+      "text": "Italy's Jews",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1257.62,
+      "end": 1258.48,
+      "text": "came directly",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1258.48,
+      "end": 1259.52,
+      "text": "from the Holy Land",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1259.52,
+      "end": 1261.42,
+      "text": "before the Diaspora.",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1262.8,
+      "end": 1263.84,
+      "text": "Let's move on",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1263.84,
+      "end": 1264.34,
+      "text": "and explore",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1264.34,
+      "end": 1265.0,
+      "text": "a little more.",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1265.78,
+      "end": 1266.94,
+      "text": "Opposite the big school,",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1267.4,
+      "end": 1268.26,
+      "text": "take a one-block",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1268.26,
+      "end": 1268.8,
+      "text": "detour",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1268.8,
+      "end": 1269.8,
+      "text": "down Via",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1269.8,
+      "end": 1270.84,
+      "text": "Della Reginella.",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1271.78,
+      "end": 1272.3,
+      "text": "Notice that",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1272.3,
+      "end": 1273.18,
+      "text": "most of the buildings",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1273.18,
+      "end": 1273.78,
+      "text": "you pass",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1273.78,
+      "end": 1274.64,
+      "text": "have six floors.",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1275.64,
+      "end": 1276.34,
+      "text": "On the right",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1276.34,
+      "end": 1277.46,
+      "text": "at number 16,",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1277.94,
+      "end": 1278.82,
+      "text": "stop for a moment",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1278.82,
+      "end": 1279.58,
+      "text": "and check out",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1279.58,
+      "end": 1280.12,
+      "text": "the symbols",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1280.12,
+      "end": 1281.3,
+      "text": "of Jewish community",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1281.3,
+      "end": 1282.46,
+      "text": "embedded in the wall.",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1283.04,
+      "end": 1284.2,
+      "text": "There's a menorah.",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1284.7,
+      "end": 1285.04,
+      "text": "Yes,",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1285.32,
+      "end": 1286.42,
+      "text": "and a relief",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1286.42,
+      "end": 1287.16,
+      "text": "recalling those",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1287.16,
+      "end": 1288.08,
+      "text": "terrible events",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1288.08,
+      "end": 1289.28,
+      "text": "of October 16,",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1289.56,
+      "end": 1290.4,
+      "text": "1943.",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1291.16,
+      "end": 1292.22,
+      "text": "And one that says",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1292.22,
+      "end": 1292.98,
+      "text": "Circulo",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1292.98,
+      "end": 1293.98,
+      "text": "Ragazzi",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1293.98,
+      "end": 1295.0,
+      "text": "del 48.",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1295.54,
+      "end": 1295.84,
+      "text": "Yes,",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1295.94,
+      "end": 1296.42,
+      "text": "this home",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1296.42,
+      "end": 1296.96,
+      "text": "was the",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1296.96,
+      "end": 1297.4,
+      "text": "Circulo",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1297.4,
+      "end": 1298.38,
+      "text": "or meeting place",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1298.38,
+      "end": 1299.24,
+      "text": "of the Ragazzi",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1299.24,
+      "end": 1300.02,
+      "text": "del 48.",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1300.54,
+      "end": 1300.9,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1301.02,
+      "end": 1301.62,
+      "text": "the modern state",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1301.62,
+      "end": 1302.04,
+      "text": "of Israel",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1302.04,
+      "end": 1302.66,
+      "text": "was founded",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1302.66,
+      "end": 1303.92,
+      "text": "in 1948.",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1304.58,
+      "end": 1305.2,
+      "text": "And this was",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1305.2,
+      "end": 1305.9,
+      "text": "the clubhouse",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1305.9,
+      "end": 1306.98,
+      "text": "for the Ragazzi",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1306.98,
+      "end": 1308.04,
+      "text": "or boys",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1308.04,
+      "end": 1309.0,
+      "text": "of 48.",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1309.98,
+      "end": 1310.74,
+      "text": "Let's continue",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1310.74,
+      "end": 1311.36,
+      "text": "down Via",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1311.36,
+      "end": 1312.32,
+      "text": "Della Reginella.",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1313.32,
+      "end": 1313.8,
+      "text": "You may see",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1313.8,
+      "end": 1314.24,
+      "text": "some Jewish",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1314.24,
+      "end": 1314.98,
+      "text": "art galleries",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1314.98,
+      "end": 1316.6,
+      "text": "and in the pavement",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1316.6,
+      "end": 1317.7,
+      "text": "are small bronze",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1317.7,
+      "end": 1318.72,
+      "text": "stumble stones,",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1319.34,
+      "end": 1320.7,
+      "text": "each a tiny memorial",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1320.7,
+      "end": 1321.94,
+      "text": "to a Jewish resident",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1321.94,
+      "end": 1322.98,
+      "text": "who was a victim",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1322.98,
+      "end": 1323.7,
+      "text": "of the Holocaust,",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1324.28,
+      "end": 1325.14,
+      "text": "most of whom",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1325.14,
+      "end": 1325.96,
+      "text": "were taken away",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 1325.96,
+      "end": 1326.66,
+      "text": "to suffering",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 1326.66,
+      "end": 1328.04,
+      "text": "and an early death",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 1328.04,
+      "end": 1328.84,
+      "text": "in a Nazi",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 1328.84,
+      "end": 1330.08,
+      "text": "concentration camp.",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 1330.88,
+      "end": 1331.6,
+      "text": "When you reach",
+      "chapter": null
+    },
+    {
+      "id": 1016,
+      "start": 1331.6,
+      "end": 1332.54,
+      "text": "number 28,",
+      "chapter": null
+    },
+    {
+      "id": 1017,
+      "start": 1333.14,
+      "end": 1333.98,
+      "text": "notice a change",
+      "chapter": null
+    },
+    {
+      "id": 1018,
+      "start": 1333.98,
+      "end": 1334.88,
+      "text": "in the architecture.",
+      "chapter": null
+    },
+    {
+      "id": 1019,
+      "start": 1334.88,
+      "end": 1336.22,
+      "text": "The six-floor",
+      "chapter": null
+    },
+    {
+      "id": 1020,
+      "start": 1336.22,
+      "end": 1337.28,
+      "text": "buildings end",
+      "chapter": null
+    },
+    {
+      "id": 1021,
+      "start": 1337.28,
+      "end": 1337.68,
+      "text": "and,",
+      "chapter": null
+    },
+    {
+      "id": 1022,
+      "start": 1337.78,
+      "end": 1338.32,
+      "text": "though the buildings",
+      "chapter": null
+    },
+    {
+      "id": 1023,
+      "start": 1338.32,
+      "end": 1339.34,
+      "text": "stay the same height,",
+      "chapter": null
+    },
+    {
+      "id": 1024,
+      "start": 1339.56,
+      "end": 1340.06,
+      "text": "they become",
+      "chapter": null
+    },
+    {
+      "id": 1025,
+      "start": 1340.06,
+      "end": 1340.74,
+      "text": "more elegant",
+      "chapter": null
+    },
+    {
+      "id": 1026,
+      "start": 1340.74,
+      "end": 1341.6,
+      "text": "and spacious",
+      "chapter": null
+    },
+    {
+      "id": 1027,
+      "start": 1341.6,
+      "end": 1343.02,
+      "text": "three-floor buildings.",
+      "chapter": null
+    },
+    {
+      "id": 1028,
+      "start": 1344.06,
+      "end": 1344.68,
+      "text": "This marks",
+      "chapter": null
+    },
+    {
+      "id": 1029,
+      "start": 1344.68,
+      "end": 1345.12,
+      "text": "the end",
+      "chapter": null
+    },
+    {
+      "id": 1030,
+      "start": 1345.12,
+      "end": 1345.62,
+      "text": "of the ghetto.",
+      "chapter": null
+    },
+    {
+      "id": 1031,
+      "start": 1346.98,
+      "end": 1347.7,
+      "text": "Continue a little",
+      "chapter": null
+    },
+    {
+      "id": 1032,
+      "start": 1347.7,
+      "end": 1348.16,
+      "text": "farther",
+      "chapter": null
+    },
+    {
+      "id": 1033,
+      "start": 1348.16,
+      "end": 1349.0,
+      "text": "to the end",
+      "chapter": null
+    },
+    {
+      "id": 1034,
+      "start": 1349.0,
+      "end": 1349.5,
+      "text": "of the lane.",
+      "chapter": null
+    },
+    {
+      "id": 1035,
+      "start": 1350.24,
+      "end": 1350.88,
+      "text": "In the square,",
+      "chapter": null
+    },
+    {
+      "id": 1036,
+      "start": 1351.32,
+      "end": 1352.38,
+      "text": "Piazza Mattei,",
+      "chapter": null
+    },
+    {
+      "id": 1037,
+      "start": 1352.94,
+      "end": 1353.36,
+      "text": "check out",
+      "chapter": null
+    },
+    {
+      "id": 1038,
+      "start": 1353.36,
+      "end": 1354.24,
+      "text": "the fun fountain.",
+      "chapter": null
+    },
+    {
+      "id": 1039,
+      "start": 1355.04,
+      "end": 1355.9,
+      "text": "It's a mannerist",
+      "chapter": null
+    },
+    {
+      "id": 1040,
+      "start": 1355.9,
+      "end": 1356.52,
+      "text": "work from the",
+      "chapter": null
+    },
+    {
+      "id": 1041,
+      "start": 1356.52,
+      "end": 1357.7,
+      "text": "late 1500s",
+      "chapter": null
+    },
+    {
+      "id": 1042,
+      "start": 1357.7,
+      "end": 1358.4,
+      "text": "which was later",
+      "chapter": null
+    },
+    {
+      "id": 1043,
+      "start": 1358.4,
+      "end": 1358.98,
+      "text": "embellished",
+      "chapter": null
+    },
+    {
+      "id": 1044,
+      "start": 1358.98,
+      "end": 1359.64,
+      "text": "with turtles",
+      "chapter": null
+    },
+    {
+      "id": 1045,
+      "start": 1359.64,
+      "end": 1360.48,
+      "text": "by the great",
+      "chapter": null
+    },
+    {
+      "id": 1046,
+      "start": 1360.48,
+      "end": 1361.5,
+      "text": "Baroque sculptor",
+      "chapter": null
+    },
+    {
+      "id": 1047,
+      "start": 1361.5,
+      "end": 1362.1,
+      "text": "Bernini.",
+      "chapter": null
+    },
+    {
+      "id": 1048,
+      "start": 1362.84,
+      "end": 1363.52,
+      "text": "It's said that",
+      "chapter": null
+    },
+    {
+      "id": 1049,
+      "start": 1363.52,
+      "end": 1364.2,
+      "text": "Bernini cared",
+      "chapter": null
+    },
+    {
+      "id": 1050,
+      "start": 1364.2,
+      "end": 1364.9,
+      "text": "about the Jews",
+      "chapter": null
+    },
+    {
+      "id": 1051,
+      "start": 1364.9,
+      "end": 1365.92,
+      "text": "and honored them",
+      "chapter": null
+    },
+    {
+      "id": 1052,
+      "start": 1365.92,
+      "end": 1366.8,
+      "text": "with the symbol",
+      "chapter": null
+    },
+    {
+      "id": 1053,
+      "start": 1366.8,
+      "end": 1367.68,
+      "text": "of a turtle,",
+      "chapter": null
+    },
+    {
+      "id": 1054,
+      "start": 1368.32,
+      "end": 1369.24,
+      "text": "an ancient creature",
+      "chapter": null
+    },
+    {
+      "id": 1055,
+      "start": 1369.24,
+      "end": 1369.92,
+      "text": "that carries",
+      "chapter": null
+    },
+    {
+      "id": 1056,
+      "start": 1369.92,
+      "end": 1370.94,
+      "text": "all its belongings",
+      "chapter": null
+    },
+    {
+      "id": 1057,
+      "start": 1370.94,
+      "end": 1371.84,
+      "text": "on its back.",
+      "chapter": null
+    },
+    {
+      "id": 1058,
+      "start": 1372.54,
+      "end": 1373.26,
+      "text": "And this fountain",
+      "chapter": null
+    },
+    {
+      "id": 1059,
+      "start": 1373.26,
+      "end": 1374.22,
+      "text": "provided the Jewish",
+      "chapter": null
+    },
+    {
+      "id": 1060,
+      "start": 1374.22,
+      "end": 1374.98,
+      "text": "community here",
+      "chapter": null
+    },
+    {
+      "id": 1061,
+      "start": 1374.98,
+      "end": 1376.06,
+      "text": "with a safer source",
+      "chapter": null
+    },
+    {
+      "id": 1062,
+      "start": 1376.06,
+      "end": 1376.96,
+      "text": "of drinking water",
+      "chapter": null
+    },
+    {
+      "id": 1063,
+      "start": 1376.96,
+      "end": 1377.8,
+      "text": "than the river.",
+      "chapter": null
+    },
+    {
+      "id": 1064,
+      "start": 1378.76,
+      "end": 1379.68,
+      "text": "Let's return",
+      "chapter": null
+    },
+    {
+      "id": 1065,
+      "start": 1379.68,
+      "end": 1380.66,
+      "text": "to the main drag,",
+      "chapter": null
+    },
+    {
+      "id": 1066,
+      "start": 1381.0,
+      "end": 1382.08,
+      "text": "Via del Portico,",
+      "chapter": null
+    },
+    {
+      "id": 1067,
+      "start": 1382.34,
+      "end": 1382.8,
+      "text": "Ottavia.",
+      "chapter": null
+    },
+    {
+      "id": 1068,
+      "start": 1383.54,
+      "end": 1384.72,
+      "text": "As you backtrack",
+      "chapter": null
+    },
+    {
+      "id": 1069,
+      "start": 1384.72,
+      "end": 1385.16,
+      "text": "through this",
+      "chapter": null
+    },
+    {
+      "id": 1070,
+      "start": 1385.16,
+      "end": 1386.06,
+      "text": "residential area,",
+      "chapter": null
+    },
+    {
+      "id": 1071,
+      "start": 1386.48,
+      "end": 1387.24,
+      "text": "realize that the",
+      "chapter": null
+    },
+    {
+      "id": 1072,
+      "start": 1387.24,
+      "end": 1387.56,
+      "text": "neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 1073,
+      "start": 1387.56,
+      "end": 1388.44,
+      "text": "has become trendy",
+      "chapter": null
+    },
+    {
+      "id": 1074,
+      "start": 1388.44,
+      "end": 1388.98,
+      "text": "recently,",
+      "chapter": null
+    },
+    {
+      "id": 1075,
+      "start": 1389.5,
+      "end": 1390.32,
+      "text": "and apartment prices",
+      "chapter": null
+    },
+    {
+      "id": 1076,
+      "start": 1390.32,
+      "end": 1391.08,
+      "text": "are now well",
+      "chapter": null
+    },
+    {
+      "id": 1077,
+      "start": 1391.08,
+      "end": 1391.78,
+      "text": "beyond the means",
+      "chapter": null
+    },
+    {
+      "id": 1078,
+      "start": 1391.78,
+      "end": 1392.64,
+      "text": "of most members",
+      "chapter": null
+    },
+    {
+      "id": 1079,
+      "start": 1392.64,
+      "end": 1393.4,
+      "text": "of this Jewish",
+      "chapter": null
+    },
+    {
+      "id": 1080,
+      "start": 1393.4,
+      "end": 1393.9,
+      "text": "community.",
+      "chapter": null
+    },
+    {
+      "id": 1081,
+      "start": 1394.7,
+      "end": 1395.24,
+      "text": "Ironically,",
+      "chapter": null
+    },
+    {
+      "id": 1082,
+      "start": 1395.5,
+      "end": 1395.98,
+      "text": "when the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 1083,
+      "start": 1395.98,
+      "end": 1396.54,
+      "text": "was cleared",
+      "chapter": null
+    },
+    {
+      "id": 1084,
+      "start": 1396.54,
+      "end": 1397.76,
+      "text": "back in 1870,",
+      "chapter": null
+    },
+    {
+      "id": 1085,
+      "start": 1398.12,
+      "end": 1399.34,
+      "text": "only the richest Jews",
+      "chapter": null
+    },
+    {
+      "id": 1086,
+      "start": 1399.34,
+      "end": 1399.8,
+      "text": "could afford",
+      "chapter": null
+    },
+    {
+      "id": 1087,
+      "start": 1399.8,
+      "end": 1400.6,
+      "text": "to relocate.",
+      "chapter": null
+    },
+    {
+      "id": 1088,
+      "start": 1401.2,
+      "end": 1402.16,
+      "text": "And because the poor",
+      "chapter": null
+    },
+    {
+      "id": 1089,
+      "start": 1402.16,
+      "end": 1402.86,
+      "text": "had to stay,",
+      "chapter": null
+    },
+    {
+      "id": 1090,
+      "start": 1403.4,
+      "end": 1404.08,
+      "text": "their descendants",
+      "chapter": null
+    },
+    {
+      "id": 1091,
+      "start": 1404.08,
+      "end": 1405.44,
+      "text": "today have enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 1092,
+      "start": 1405.44,
+      "end": 1406.08,
+      "text": "the healthiest",
+      "chapter": null
+    },
+    {
+      "id": 1093,
+      "start": 1406.08,
+      "end": 1407.14,
+      "text": "real estate appreciation.",
+      "chapter": null
+    },
+    {
+      "id": 1094,
+      "start": 1408.28,
+      "end": 1409.56,
+      "text": "When you get back",
+      "chapter": null
+    },
+    {
+      "id": 1095,
+      "start": 1409.56,
+      "end": 1410.78,
+      "text": "to Via del Portico",
+      "chapter": null
+    },
+    {
+      "id": 1096,
+      "start": 1410.78,
+      "end": 1411.54,
+      "text": "di Ottavia,",
+      "chapter": null
+    },
+    {
+      "id": 1097,
+      "start": 1411.84,
+      "end": 1412.4,
+      "text": "turn right",
+      "chapter": null
+    },
+    {
+      "id": 1098,
+      "start": 1412.4,
+      "end": 1413.4,
+      "text": "and find",
+      "chapter": null
+    },
+    {
+      "id": 1099,
+      "start": 1413.4,
+      "end": 1414.46,
+      "text": "Bar Toto.",
+      "chapter": null
+    },
+    {
+      "id": 1100,
+      "start": 1425.46,
+      "end": 1426.52,
+      "text": "More sites",
+      "chapter": null
+    },
+    {
+      "id": 1101,
+      "start": 1426.52,
+      "end": 1427.76,
+      "text": "on Via del Portico",
+      "chapter": null
+    },
+    {
+      "id": 1102,
+      "start": 1427.76,
+      "end": 1428.66,
+      "text": "di Ottavia.",
+      "chapter": null
+    },
+    {
+      "id": 1103,
+      "start": 1429.92,
+      "end": 1431.0,
+      "text": "Near the doorway",
+      "chapter": null
+    },
+    {
+      "id": 1104,
+      "start": 1431.0,
+      "end": 1431.66,
+      "text": "of Bar Toto,",
+      "chapter": null
+    },
+    {
+      "id": 1105,
+      "start": 1431.78,
+      "end": 1432.34,
+      "text": "you'll see a little",
+      "chapter": null
+    },
+    {
+      "id": 1106,
+      "start": 1432.34,
+      "end": 1433.22,
+      "text": "slot in the wall.",
+      "chapter": null
+    },
+    {
+      "id": 1107,
+      "start": 1434.06,
+      "end": 1435.32,
+      "text": "This is a ghetto-era",
+      "chapter": null
+    },
+    {
+      "id": 1108,
+      "start": 1435.32,
+      "end": 1436.02,
+      "text": "charity box",
+      "chapter": null
+    },
+    {
+      "id": 1109,
+      "start": 1436.02,
+      "end": 1436.72,
+      "text": "for orphans,",
+      "chapter": null
+    },
+    {
+      "id": 1110,
+      "start": 1437.04,
+      "end": 1438.02,
+      "text": "and it still accepts",
+      "chapter": null
+    },
+    {
+      "id": 1111,
+      "start": 1438.02,
+      "end": 1438.5,
+      "text": "donations",
+      "chapter": null
+    },
+    {
+      "id": 1112,
+      "start": 1438.5,
+      "end": 1439.5,
+      "text": "for worthy causes.",
+      "chapter": null
+    },
+    {
+      "id": 1113,
+      "start": 1439.5,
+      "end": 1441.34,
+      "text": "The ancient relief",
+      "chapter": null
+    },
+    {
+      "id": 1114,
+      "start": 1441.34,
+      "end": 1442.08,
+      "text": "above the box",
+      "chapter": null
+    },
+    {
+      "id": 1115,
+      "start": 1442.08,
+      "end": 1442.8,
+      "text": "marks the home",
+      "chapter": null
+    },
+    {
+      "id": 1116,
+      "start": 1442.8,
+      "end": 1443.48,
+      "text": "of a big shot",
+      "chapter": null
+    },
+    {
+      "id": 1117,
+      "start": 1443.48,
+      "end": 1443.68,
+      "text": "who,",
+      "chapter": null
+    },
+    {
+      "id": 1118,
+      "start": 1443.84,
+      "end": 1444.22,
+      "text": "at the start",
+      "chapter": null
+    },
+    {
+      "id": 1119,
+      "start": 1444.22,
+      "end": 1444.68,
+      "text": "of the Renaissance",
+      "chapter": null
+    },
+    {
+      "id": 1120,
+      "start": 1444.68,
+      "end": 1445.14,
+      "text": "Age,",
+      "chapter": null
+    },
+    {
+      "id": 1121,
+      "start": 1445.24,
+      "end": 1445.9,
+      "text": "before the ghetto's",
+      "chapter": null
+    },
+    {
+      "id": 1122,
+      "start": 1445.9,
+      "end": 1446.4,
+      "text": "establishment",
+      "chapter": null
+    },
+    {
+      "id": 1123,
+      "start": 1446.4,
+      "end": 1447.58,
+      "text": "in 1555,",
+      "chapter": null
+    },
+    {
+      "id": 1124,
+      "start": 1448.22,
+      "end": 1449.0,
+      "text": "plugged this chunk",
+      "chapter": null
+    },
+    {
+      "id": 1125,
+      "start": 1449.0,
+      "end": 1449.64,
+      "text": "of ancient Rome",
+      "chapter": null
+    },
+    {
+      "id": 1126,
+      "start": 1449.64,
+      "end": 1450.48,
+      "text": "into his facade",
+      "chapter": null
+    },
+    {
+      "id": 1127,
+      "start": 1450.48,
+      "end": 1451.4,
+      "text": "for prestige.",
+      "chapter": null
+    },
+    {
+      "id": 1128,
+      "start": 1452.74,
+      "end": 1453.3,
+      "text": "A bit further",
+      "chapter": null
+    },
+    {
+      "id": 1129,
+      "start": 1453.3,
+      "end": 1454.0,
+      "text": "down the street,",
+      "chapter": null
+    },
+    {
+      "id": 1130,
+      "start": 1454.14,
+      "end": 1454.92,
+      "text": "at number one,",
+      "chapter": null
+    },
+    {
+      "id": 1131,
+      "start": 1455.2,
+      "end": 1455.8,
+      "text": "another piece",
+      "chapter": null
+    },
+    {
+      "id": 1132,
+      "start": 1455.8,
+      "end": 1456.52,
+      "text": "of ancient marble",
+      "chapter": null
+    },
+    {
+      "id": 1133,
+      "start": 1456.52,
+      "end": 1457.48,
+      "text": "depicts a lion",
+      "chapter": null
+    },
+    {
+      "id": 1134,
+      "start": 1457.48,
+      "end": 1458.58,
+      "text": "attacking a gazelle.",
+      "chapter": null
+    },
+    {
+      "id": 1135,
+      "start": 1459.5,
+      "end": 1460.18,
+      "text": "Notice the big",
+      "chapter": null
+    },
+    {
+      "id": 1136,
+      "start": 1460.18,
+      "end": 1461.08,
+      "text": "stone inset",
+      "chapter": null
+    },
+    {
+      "id": 1137,
+      "start": 1461.08,
+      "end": 1461.66,
+      "text": "with the Latin",
+      "chapter": null
+    },
+    {
+      "id": 1138,
+      "start": 1461.66,
+      "end": 1462.68,
+      "text": "inscription dated",
+      "chapter": null
+    },
+    {
+      "id": 1139,
+      "start": 1462.68,
+      "end": 1464.8,
+      "text": "MMCCXX.",
+      "chapter": null
+    },
+    {
+      "id": 1140,
+      "start": 1465.44,
+      "end": 1465.82,
+      "text": "Yes,",
+      "chapter": null
+    },
+    {
+      "id": 1141,
+      "start": 1465.98,
+      "end": 1466.64,
+      "text": "that's the year",
+      "chapter": null
+    },
+    {
+      "id": 1142,
+      "start": 1466.64,
+      "end": 1467.72,
+      "text": "2220,",
+      "chapter": null
+    },
+    {
+      "id": 1143,
+      "start": 1468.08,
+      "end": 1468.74,
+      "text": "and no,",
+      "chapter": null
+    },
+    {
+      "id": 1144,
+      "start": 1468.74,
+      "end": 1469.26,
+      "text": "it's not",
+      "chapter": null
+    },
+    {
+      "id": 1145,
+      "start": 1469.26,
+      "end": 1469.88,
+      "text": "from the future.",
+      "chapter": null
+    },
+    {
+      "id": 1146,
+      "start": 1470.5,
+      "end": 1471.46,
+      "text": "It marks the years",
+      "chapter": null
+    },
+    {
+      "id": 1147,
+      "start": 1471.46,
+      "end": 1472.18,
+      "text": "since the birth",
+      "chapter": null
+    },
+    {
+      "id": 1148,
+      "start": 1472.18,
+      "end": 1472.64,
+      "text": "of Rome",
+      "chapter": null
+    },
+    {
+      "id": 1149,
+      "start": 1472.64,
+      "end": 1474.46,
+      "text": "in 753 BC,",
+      "chapter": null
+    },
+    {
+      "id": 1150,
+      "start": 1475.26,
+      "end": 1475.82,
+      "text": "meaning it was",
+      "chapter": null
+    },
+    {
+      "id": 1151,
+      "start": 1475.82,
+      "end": 1476.46,
+      "text": "carved in,",
+      "chapter": null
+    },
+    {
+      "id": 1152,
+      "start": 1476.9,
+      "end": 1477.46,
+      "text": "let's see,",
+      "chapter": null
+    },
+    {
+      "id": 1153,
+      "start": 1477.68,
+      "end": 1479.26,
+      "text": "2220 minus 753,",
+      "chapter": null
+    },
+    {
+      "id": 1154,
+      "start": 1479.46,
+      "end": 1479.76,
+      "text": "yes,",
+      "chapter": null
+    },
+    {
+      "id": 1155,
+      "start": 1480.14,
+      "end": 1481.94,
+      "text": "AD 1467.",
+      "chapter": null
+    },
+    {
+      "id": 1156,
+      "start": 1483.08,
+      "end": 1484.08,
+      "text": "Continue on",
+      "chapter": null
+    },
+    {
+      "id": 1157,
+      "start": 1484.08,
+      "end": 1485.48,
+      "text": "another 20 steps",
+      "chapter": null
+    },
+    {
+      "id": 1158,
+      "start": 1485.48,
+      "end": 1486.22,
+      "text": "to the next",
+      "chapter": null
+    },
+    {
+      "id": 1159,
+      "start": 1486.22,
+      "end": 1486.8,
+      "text": "intersection,",
+      "chapter": null
+    },
+    {
+      "id": 1160,
+      "start": 1487.3,
+      "end": 1488.7,
+      "text": "Piazza Costaguti.",
+      "chapter": null
+    },
+    {
+      "id": 1161,
+      "start": 1489.48,
+      "end": 1490.48,
+      "text": "Stand in the middle",
+      "chapter": null
+    },
+    {
+      "id": 1162,
+      "start": 1490.48,
+      "end": 1491.18,
+      "text": "of the white,",
+      "chapter": null
+    },
+    {
+      "id": 1163,
+      "start": 1491.46,
+      "end": 1492.26,
+      "text": "decorative outline",
+      "chapter": null
+    },
+    {
+      "id": 1164,
+      "start": 1492.26,
+      "end": 1493.2,
+      "text": "embedded in the",
+      "chapter": null
+    },
+    {
+      "id": 1165,
+      "start": 1493.2,
+      "end": 1493.54,
+      "text": "cobbles.",
+      "chapter": null
+    },
+    {
+      "id": 1166,
+      "start": 1493.54,
+      "end": 1495.64,
+      "text": "This marks the place",
+      "chapter": null
+    },
+    {
+      "id": 1167,
+      "start": 1495.64,
+      "end": 1496.48,
+      "text": "where a fountain",
+      "chapter": null
+    },
+    {
+      "id": 1168,
+      "start": 1496.48,
+      "end": 1497.2,
+      "text": "once stood.",
+      "chapter": null
+    },
+    {
+      "id": 1169,
+      "start": 1497.88,
+      "end": 1498.92,
+      "text": "Back in darker times,",
+      "chapter": null
+    },
+    {
+      "id": 1170,
+      "start": 1499.02,
+      "end": 1500.34,
+      "text": "the ominous gallows",
+      "chapter": null
+    },
+    {
+      "id": 1171,
+      "start": 1500.34,
+      "end": 1501.0,
+      "text": "of the Vatican",
+      "chapter": null
+    },
+    {
+      "id": 1172,
+      "start": 1501.0,
+      "end": 1502.22,
+      "text": "stood right here",
+      "chapter": null
+    },
+    {
+      "id": 1173,
+      "start": 1502.22,
+      "end": 1503.1,
+      "text": "next to the fountain.",
+      "chapter": null
+    },
+    {
+      "id": 1174,
+      "start": 1503.88,
+      "end": 1504.42,
+      "text": "But today,",
+      "chapter": null
+    },
+    {
+      "id": 1175,
+      "start": 1504.62,
+      "end": 1505.24,
+      "text": "that fountain",
+      "chapter": null
+    },
+    {
+      "id": 1176,
+      "start": 1505.24,
+      "end": 1505.98,
+      "text": "has been moved",
+      "chapter": null
+    },
+    {
+      "id": 1177,
+      "start": 1505.98,
+      "end": 1507.04,
+      "text": "a block toward the river,",
+      "chapter": null
+    },
+    {
+      "id": 1178,
+      "start": 1507.6,
+      "end": 1508.72,
+      "text": "and the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 1179,
+      "start": 1508.72,
+      "end": 1509.6,
+      "text": "survives.",
+      "chapter": null
+    },
+    {
+      "id": 1180,
+      "start": 1510.26,
+      "end": 1510.62,
+      "text": "Yes,",
+      "chapter": null
+    },
+    {
+      "id": 1181,
+      "start": 1510.78,
+      "end": 1511.66,
+      "text": "today the neighborhood",
+      "chapter": null
+    },
+    {
+      "id": 1182,
+      "start": 1511.66,
+      "end": 1512.68,
+      "text": "school is attended",
+      "chapter": null
+    },
+    {
+      "id": 1183,
+      "start": 1512.68,
+      "end": 1513.68,
+      "text": "by several hundred",
+      "chapter": null
+    },
+    {
+      "id": 1184,
+      "start": 1513.68,
+      "end": 1514.48,
+      "text": "Jewish children.",
+      "chapter": null
+    },
+    {
+      "id": 1185,
+      "start": 1515.28,
+      "end": 1516.02,
+      "text": "Each afternoon",
+      "chapter": null
+    },
+    {
+      "id": 1186,
+      "start": 1516.02,
+      "end": 1517.3,
+      "text": "feels like a festival",
+      "chapter": null
+    },
+    {
+      "id": 1187,
+      "start": 1517.3,
+      "end": 1517.98,
+      "text": "when the kids",
+      "chapter": null
+    },
+    {
+      "id": 1188,
+      "start": 1517.98,
+      "end": 1518.82,
+      "text": "get out and,",
+      "chapter": null
+    },
+    {
+      "id": 1189,
+      "start": 1519.02,
+      "end": 1519.98,
+      "text": "with security police",
+      "chapter": null
+    },
+    {
+      "id": 1190,
+      "start": 1519.98,
+      "end": 1520.66,
+      "text": "looking on,",
+      "chapter": null
+    },
+    {
+      "id": 1191,
+      "start": 1520.82,
+      "end": 1521.78,
+      "text": "are gathered up",
+      "chapter": null
+    },
+    {
+      "id": 1192,
+      "start": 1521.78,
+      "end": 1522.72,
+      "text": "by their parents.",
+      "chapter": null
+    },
+    {
+      "id": 1193,
+      "start": 1523.78,
+      "end": 1524.72,
+      "text": "Perhaps the joy",
+      "chapter": null
+    },
+    {
+      "id": 1194,
+      "start": 1524.72,
+      "end": 1525.26,
+      "text": "is stoked",
+      "chapter": null
+    },
+    {
+      "id": 1195,
+      "start": 1525.26,
+      "end": 1526.46,
+      "text": "by the long-gone",
+      "chapter": null
+    },
+    {
+      "id": 1196,
+      "start": 1526.46,
+      "end": 1527.32,
+      "text": "ghetto heritage",
+      "chapter": null
+    },
+    {
+      "id": 1197,
+      "start": 1527.32,
+      "end": 1529.0,
+      "text": "of Jews being forced",
+      "chapter": null
+    },
+    {
+      "id": 1198,
+      "start": 1529.0,
+      "end": 1530.14,
+      "text": "to have their children",
+      "chapter": null
+    },
+    {
+      "id": 1199,
+      "start": 1530.14,
+      "end": 1531.04,
+      "text": "educated in",
+      "chapter": null
+    },
+    {
+      "id": 1200,
+      "start": 1531.04,
+      "end": 1532.02,
+      "text": "anti-Jewish",
+      "chapter": null
+    },
+    {
+      "id": 1201,
+      "start": 1532.02,
+      "end": 1533.24,
+      "text": "Christian convents.",
+      "chapter": null
+    },
+    {
+      "id": 1202,
+      "start": 1534.14,
+      "end": 1534.74,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 1203,
+      "start": 1535.2,
+      "end": 1535.78,
+      "text": "the benches",
+      "chapter": null
+    },
+    {
+      "id": 1204,
+      "start": 1535.78,
+      "end": 1537.06,
+      "text": "you see scattered around",
+      "chapter": null
+    },
+    {
+      "id": 1205,
+      "start": 1537.06,
+      "end": 1537.94,
+      "text": "are the only",
+      "chapter": null
+    },
+    {
+      "id": 1206,
+      "start": 1537.94,
+      "end": 1538.78,
+      "text": "public benches",
+      "chapter": null
+    },
+    {
+      "id": 1207,
+      "start": 1538.78,
+      "end": 1539.3,
+      "text": "in Rome",
+      "chapter": null
+    },
+    {
+      "id": 1208,
+      "start": 1539.3,
+      "end": 1540.2,
+      "text": "not fixed",
+      "chapter": null
+    },
+    {
+      "id": 1209,
+      "start": 1540.2,
+      "end": 1541.08,
+      "text": "to the pavement.",
+      "chapter": null
+    },
+    {
+      "id": 1210,
+      "start": 1542.0,
+      "end": 1542.4,
+      "text": "Locals,",
+      "chapter": null
+    },
+    {
+      "id": 1211,
+      "start": 1542.5,
+      "end": 1543.2,
+      "text": "who can no longer",
+      "chapter": null
+    },
+    {
+      "id": 1212,
+      "start": 1543.2,
+      "end": 1543.9,
+      "text": "afford the rent",
+      "chapter": null
+    },
+    {
+      "id": 1213,
+      "start": 1543.9,
+      "end": 1544.76,
+      "text": "to live in this",
+      "chapter": null
+    },
+    {
+      "id": 1214,
+      "start": 1544.76,
+      "end": 1545.8,
+      "text": "now trendy district,",
+      "chapter": null
+    },
+    {
+      "id": 1215,
+      "start": 1546.28,
+      "end": 1547.3,
+      "text": "still gather here",
+      "chapter": null
+    },
+    {
+      "id": 1216,
+      "start": 1547.3,
+      "end": 1548.38,
+      "text": "and move the benches",
+      "chapter": null
+    },
+    {
+      "id": 1217,
+      "start": 1548.38,
+      "end": 1549.52,
+      "text": "to catch the sun",
+      "chapter": null
+    },
+    {
+      "id": 1218,
+      "start": 1549.52,
+      "end": 1550.62,
+      "text": "or the shade",
+      "chapter": null
+    },
+    {
+      "id": 1219,
+      "start": 1550.62,
+      "end": 1552.16,
+      "text": "or to be under",
+      "chapter": null
+    },
+    {
+      "id": 1220,
+      "start": 1552.16,
+      "end": 1552.6,
+      "text": "the windows",
+      "chapter": null
+    },
+    {
+      "id": 1221,
+      "start": 1552.6,
+      "end": 1553.32,
+      "text": "of the school",
+      "chapter": null
+    },
+    {
+      "id": 1222,
+      "start": 1553.32,
+      "end": 1554.48,
+      "text": "in order to hear",
+      "chapter": null
+    },
+    {
+      "id": 1223,
+      "start": 1554.48,
+      "end": 1555.12,
+      "text": "the laughter",
+      "chapter": null
+    },
+    {
+      "id": 1224,
+      "start": 1555.12,
+      "end": 1556.36,
+      "text": "of the children.",
+      "chapter": null
+    },
+    {
+      "id": 1225,
+      "start": 1557.3,
+      "end": 1558.28,
+      "text": "On your right",
+      "chapter": null
+    },
+    {
+      "id": 1226,
+      "start": 1558.28,
+      "end": 1559.24,
+      "text": "is a traditional",
+      "chapter": null
+    },
+    {
+      "id": 1227,
+      "start": 1559.24,
+      "end": 1560.24,
+      "text": "Jewish bakery.",
+      "chapter": null
+    },
+    {
+      "id": 1228,
+      "start": 1560.86,
+      "end": 1561.56,
+      "text": "Go inside",
+      "chapter": null
+    },
+    {
+      "id": 1229,
+      "start": 1561.56,
+      "end": 1562.14,
+      "text": "to check out",
+      "chapter": null
+    },
+    {
+      "id": 1230,
+      "start": 1562.14,
+      "end": 1563.2,
+      "text": "the braided challah bread,",
+      "chapter": null
+    },
+    {
+      "id": 1231,
+      "start": 1563.52,
+      "end": 1564.04,
+      "text": "cheesecakes,",
+      "chapter": null
+    },
+    {
+      "id": 1232,
+      "start": 1564.44,
+      "end": 1565.3,
+      "text": "almond paste-filled",
+      "chapter": null
+    },
+    {
+      "id": 1233,
+      "start": 1565.3,
+      "end": 1566.0,
+      "text": "macaroons,",
+      "chapter": null
+    },
+    {
+      "id": 1234,
+      "start": 1566.3,
+      "end": 1567.56,
+      "text": "and Jewish pizzas,",
+      "chapter": null
+    },
+    {
+      "id": 1235,
+      "start": 1567.98,
+      "end": 1568.46,
+      "text": "like little",
+      "chapter": null
+    },
+    {
+      "id": 1236,
+      "start": 1568.46,
+      "end": 1569.68,
+      "text": "two-year-old fruitcakes.",
+      "chapter": null
+    },
+    {
+      "id": 1237,
+      "start": 1570.98,
+      "end": 1572.06,
+      "text": "Just beyond the bakery,",
+      "chapter": null
+    },
+    {
+      "id": 1238,
+      "start": 1572.42,
+      "end": 1572.96,
+      "text": "the curving,",
+      "chapter": null
+    },
+    {
+      "id": 1239,
+      "start": 1573.18,
+      "end": 1574.24,
+      "text": "white-columned structure",
+      "chapter": null
+    },
+    {
+      "id": 1240,
+      "start": 1574.24,
+      "end": 1575.7,
+      "text": "is part of a former",
+      "chapter": null
+    },
+    {
+      "id": 1241,
+      "start": 1575.7,
+      "end": 1576.9,
+      "text": "Carmelite convent.",
+      "chapter": null
+    },
+    {
+      "id": 1242,
+      "start": 1577.98,
+      "end": 1579.06,
+      "text": "Imagine the outrage",
+      "chapter": null
+    },
+    {
+      "id": 1243,
+      "start": 1579.06,
+      "end": 1580.16,
+      "text": "of the Jewish community",
+      "chapter": null
+    },
+    {
+      "id": 1244,
+      "start": 1580.16,
+      "end": 1580.88,
+      "text": "when the church",
+      "chapter": null
+    },
+    {
+      "id": 1245,
+      "start": 1580.88,
+      "end": 1581.78,
+      "text": "built a convent",
+      "chapter": null
+    },
+    {
+      "id": 1246,
+      "start": 1581.78,
+      "end": 1582.78,
+      "text": "and a Catholic school",
+      "chapter": null
+    },
+    {
+      "id": 1247,
+      "start": 1582.78,
+      "end": 1583.48,
+      "text": "here in the midst",
+      "chapter": null
+    },
+    {
+      "id": 1248,
+      "start": 1583.48,
+      "end": 1584.02,
+      "text": "of the ghetto",
+      "chapter": null
+    },
+    {
+      "id": 1249,
+      "start": 1584.02,
+      "end": 1585.32,
+      "text": "to preach to their children",
+      "chapter": null
+    },
+    {
+      "id": 1250,
+      "start": 1585.32,
+      "end": 1586.82,
+      "text": "and forced locals",
+      "chapter": null
+    },
+    {
+      "id": 1251,
+      "start": 1586.82,
+      "end": 1587.88,
+      "text": "to attend Mass.",
+      "chapter": null
+    },
+    {
+      "id": 1252,
+      "start": 1588.88,
+      "end": 1590.52,
+      "text": "Pop into the tunnel-like",
+      "chapter": null
+    },
+    {
+      "id": 1253,
+      "start": 1590.52,
+      "end": 1591.76,
+      "text": "alleyway next to it",
+      "chapter": null
+    },
+    {
+      "id": 1254,
+      "start": 1591.76,
+      "end": 1593.1,
+      "text": "and walk through it",
+      "chapter": null
+    },
+    {
+      "id": 1255,
+      "start": 1593.1,
+      "end": 1594.08,
+      "text": "to the evocative",
+      "chapter": null
+    },
+    {
+      "id": 1256,
+      "start": 1594.08,
+      "end": 1594.82,
+      "text": "little courtyard.",
+      "chapter": null
+    },
+    {
+      "id": 1257,
+      "start": 1595.88,
+      "end": 1597.72,
+      "text": "Imagine the tight conditions",
+      "chapter": null
+    },
+    {
+      "id": 1258,
+      "start": 1597.72,
+      "end": 1599.3,
+      "text": "of thousands of Jews",
+      "chapter": null
+    },
+    {
+      "id": 1259,
+      "start": 1599.3,
+      "end": 1600.5,
+      "text": "living in this small",
+      "chapter": null
+    },
+    {
+      "id": 1260,
+      "start": 1600.5,
+      "end": 1601.88,
+      "text": "seven-acre neighborhood.",
+      "chapter": null
+    },
+    {
+      "id": 1261,
+      "start": 1602.82,
+      "end": 1603.9,
+      "text": "When you're ready,",
+      "chapter": null
+    },
+    {
+      "id": 1262,
+      "start": 1604.36,
+      "end": 1605.24,
+      "text": "let's head back.",
+      "chapter": null
+    },
+    {
+      "id": 1263,
+      "start": 1605.94,
+      "end": 1607.02,
+      "text": "As you make your way",
+      "chapter": null
+    },
+    {
+      "id": 1264,
+      "start": 1607.02,
+      "end": 1608.06,
+      "text": "back to the main square,",
+      "chapter": null
+    },
+    {
+      "id": 1265,
+      "start": 1608.42,
+      "end": 1610.02,
+      "text": "think back on how many changes",
+      "chapter": null
+    },
+    {
+      "id": 1266,
+      "start": 1610.02,
+      "end": 1611.26,
+      "text": "this neighborhood has seen.",
+      "chapter": null
+    },
+    {
+      "id": 1267,
+      "start": 1611.94,
+      "end": 1612.86,
+      "text": "From ancient times",
+      "chapter": null
+    },
+    {
+      "id": 1268,
+      "start": 1612.86,
+      "end": 1614.04,
+      "text": "when it was a swamp-ridden",
+      "chapter": null
+    },
+    {
+      "id": 1269,
+      "start": 1614.04,
+      "end": 1614.76,
+      "text": "flood zone",
+      "chapter": null
+    },
+    {
+      "id": 1270,
+      "start": 1614.76,
+      "end": 1616.1,
+      "text": "to the medieval era",
+      "chapter": null
+    },
+    {
+      "id": 1271,
+      "start": 1616.1,
+      "end": 1617.24,
+      "text": "when Jews and Christians",
+      "chapter": null
+    },
+    {
+      "id": 1272,
+      "start": 1617.24,
+      "end": 1618.5,
+      "text": "tentatively settled here.",
+      "chapter": null
+    },
+    {
+      "id": 1273,
+      "start": 1619.26,
+      "end": 1621.02,
+      "text": "Then came three dark centuries",
+      "chapter": null
+    },
+    {
+      "id": 1274,
+      "start": 1621.02,
+      "end": 1621.92,
+      "text": "of persecution",
+      "chapter": null
+    },
+    {
+      "id": 1275,
+      "start": 1621.92,
+      "end": 1623.82,
+      "text": "when Jews were forced",
+      "chapter": null
+    },
+    {
+      "id": 1276,
+      "start": 1623.82,
+      "end": 1625.6,
+      "text": "to live within ghetto walls.",
+      "chapter": null
+    },
+    {
+      "id": 1277,
+      "start": 1626.44,
+      "end": 1627.42,
+      "text": "In the 19th century,",
+      "chapter": null
+    },
+    {
+      "id": 1278,
+      "start": 1627.5,
+      "end": 1628.82,
+      "text": "the neighborhood was opened up,",
+      "chapter": null
+    },
+    {
+      "id": 1279,
+      "start": 1629.12,
+      "end": 1630.34,
+      "text": "the new synagogue was built,",
+      "chapter": null
+    },
+    {
+      "id": 1280,
+      "start": 1630.58,
+      "end": 1632.4,
+      "text": "and the Jewish community thrived.",
+      "chapter": null
+    },
+    {
+      "id": 1281,
+      "start": 1633.02,
+      "end": 1633.88,
+      "text": "Then they suffered",
+      "chapter": null
+    },
+    {
+      "id": 1282,
+      "start": 1633.88,
+      "end": 1634.72,
+      "text": "through Mussolini",
+      "chapter": null
+    },
+    {
+      "id": 1283,
+      "start": 1634.72,
+      "end": 1636.0,
+      "text": "and the Nazi occupation.",
+      "chapter": null
+    },
+    {
+      "id": 1284,
+      "start": 1636.92,
+      "end": 1638.0,
+      "text": "But in recent times,",
+      "chapter": null
+    },
+    {
+      "id": 1285,
+      "start": 1638.3,
+      "end": 1639.78,
+      "text": "the ghetto has rebounded.",
+      "chapter": null
+    },
+    {
+      "id": 1286,
+      "start": 1640.3,
+      "end": 1640.58,
+      "text": "Today,",
+      "chapter": null
+    },
+    {
+      "id": 1287,
+      "start": 1640.9,
+      "end": 1642.1,
+      "text": "it's the vibrant anchor",
+      "chapter": null
+    },
+    {
+      "id": 1288,
+      "start": 1642.1,
+      "end": 1643.36,
+      "text": "of Rome's tight-knit",
+      "chapter": null
+    },
+    {
+      "id": 1289,
+      "start": 1643.36,
+      "end": 1644.24,
+      "text": "Jewish community.",
+      "chapter": null
+    },
+    {
+      "id": 1290,
+      "start": 1646.54,
+      "end": 1647.98,
+      "text": "We hope you've enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 1291,
+      "start": 1647.98,
+      "end": 1649.18,
+      "text": "this slice of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 1292,
+      "start": 1649.66,
+      "end": 1651.04,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 1293,
+      "start": 1651.14,
+      "end": 1652.32,
+      "text": "the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 1294,
+      "start": 1652.84,
+      "end": 1654.26,
+      "text": "If you're planning more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 1295,
+      "start": 1654.5,
+      "end": 1656.14,
+      "text": "we have lots of audio tours",
+      "chapter": null
+    },
+    {
+      "id": 1296,
+      "start": 1656.14,
+      "end": 1657.08,
+      "text": "available for Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1297,
+      "start": 1657.42,
+      "end": 1657.88,
+      "text": "including",
+      "chapter": null
+    },
+    {
+      "id": 1298,
+      "start": 1657.88,
+      "end": 1659.44,
+      "text": "a walk through the heart of Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1299,
+      "start": 1659.86,
+      "end": 1660.56,
+      "text": "the Colosseum,",
+      "chapter": null
+    },
+    {
+      "id": 1300,
+      "start": 1660.88,
+      "end": 1661.66,
+      "text": "the Roman Forum,",
+      "chapter": null
+    },
+    {
+      "id": 1301,
+      "start": 1661.96,
+      "end": 1662.6,
+      "text": "the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 1302,
+      "start": 1662.92,
+      "end": 1663.68,
+      "text": "St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 1303,
+      "start": 1663.68,
+      "end": 1664.92,
+      "text": "the Vatican Museums",
+      "chapter": null
+    },
+    {
+      "id": 1304,
+      "start": 1664.92,
+      "end": 1665.84,
+      "text": "and Sistine Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 1305,
+      "start": 1666.2,
+      "end": 1667.2,
+      "text": "as well as walks",
+      "chapter": null
+    },
+    {
+      "id": 1306,
+      "start": 1667.2,
+      "end": 1668.1,
+      "text": "through Trastevery,",
+      "chapter": null
+    },
+    {
+      "id": 1307,
+      "start": 1668.52,
+      "end": 1669.24,
+      "text": "the Jewish ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 1308,
+      "start": 1669.48,
+      "end": 1671.28,
+      "text": "and the remains of Ostia",
+      "chapter": null
+    },
+    {
+      "id": 1309,
+      "start": 1671.28,
+      "end": 1672.64,
+      "text": "and Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 1310,
+      "start": 1672.86,
+      "end": 1674.02,
+      "text": "In one day?",
+      "chapter": null
+    },
+    {
+      "id": 1311,
+      "start": 1674.26,
+      "end": 1674.76,
+      "text": "No.",
+      "chapter": null
+    },
+    {
+      "id": 1312,
+      "start": 1675.64,
+      "end": 1676.18,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 1313,
+      "start": 1676.32,
+      "end": 1677.38,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 1314,
+      "start": 1677.38,
+      "end": 1678.22,
+      "text": "from the Rick Steves'",
+      "chapter": null
+    },
+    {
+      "id": 1315,
+      "start": 1678.36,
+      "end": 1679.08,
+      "text": "Rome Guidebook",
+      "chapter": null
+    },
+    {
+      "id": 1316,
+      "start": 1679.08,
+      "end": 1680.0,
+      "text": "by Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 1317,
+      "start": 1680.0,
+      "end": 1681.22,
+      "text": "and Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 1318,
+      "start": 1682.08,
+      "end": 1682.84,
+      "text": "For more details",
+      "chapter": null
+    },
+    {
+      "id": 1319,
+      "start": 1682.84,
+      "end": 1683.54,
+      "text": "on eating,",
+      "chapter": null
+    },
+    {
+      "id": 1320,
+      "start": 1683.8,
+      "end": 1684.1,
+      "text": "sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 1321,
+      "start": 1684.24,
+      "end": 1685.22,
+      "text": "and sightseeing in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 1322,
+      "start": 1685.58,
+      "end": 1686.84,
+      "text": "refer to the latest edition",
+      "chapter": null
+    },
+    {
+      "id": 1323,
+      "start": 1686.84,
+      "end": 1687.7,
+      "text": "of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1324,
+      "start": 1688.12,
+      "end": 1689.9,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 1325,
+      "start": 1689.9,
+      "end": 1690.82,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 1326,
+      "start": 1690.82,
+      "end": 1692.3,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 1327,
+      "start": 1692.3,
+      "end": 1693.62,
+      "text": "about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 1328,
+      "start": 1693.86,
+      "end": 1694.38,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 1329,
+      "start": 1694.58,
+      "end": 1695.32,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1330,
+      "start": 1695.74,
+      "end": 1696.66,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 1331,
+      "start": 1696.66,
+      "end": 1698.54,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1332,
+      "start": 1699.18,
+      "end": 1700.58,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 1333,
+      "start": 1700.58,
+      "end": 1702.64,
+      "text": "by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1334,
+      "start": 1703.2,
+      "end": 1703.62,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 1335,
+      "start": 1704.1,
+      "end": 1704.4,
+      "text": "Ciao.",
+      "chapter": null
+    },
+    {
+      "id": 1336,
+      "start": 1704.72,
+      "end": 1706.14,
+      "text": "And bon viaggio.",
+      "chapter": null
+    },
+    {
+      "id": 1337,
+      "start": 1706.14,
+      "end": 1732.18,
+      "text": "next next next next next",
+      "chapter": null
+    },
+    {
+      "id": 1338,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1339,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1340,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1341,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1342,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1343,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1344,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1345,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1346,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1347,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1348,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1349,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1350,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1351,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1352,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1353,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1354,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1355,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1356,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1357,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1358,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1359,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1360,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1361,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1362,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1363,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1364,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1365,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1366,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1367,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1368,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1369,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1370,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1371,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1372,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1373,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1374,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1375,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1376,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1377,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1378,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1379,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1380,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1381,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1382,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1383,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1384,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1385,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1386,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1387,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1388,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1389,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1390,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1391,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1392,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1393,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1394,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1395,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1396,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1397,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1398,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1399,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1400,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1401,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1402,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1403,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1404,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1405,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1406,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1407,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    },
+    {
+      "id": 1408,
+      "start": 1732.18,
+      "end": 1732.18,
+      "text": "",
+      "chapter": null
+    }
+  ]
+}

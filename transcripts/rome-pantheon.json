@@ -1,0 +1,7085 @@
+{
+  "source": "rome-pantheon [rome-pantheon].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "rome-pantheon",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/rome-pantheon.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.58,
+      "end": 2.18,
+      "text": "The Roman Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 3.26,
+      "end": 5.1,
+      "text": "If your imagination is fried",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 5.1,
+      "end": 7.1,
+      "text": "from trying to reconstruct ancient buildings",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 7.1,
+      "end": 8.04,
+      "text": "out of today's rubble,",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 8.48,
+      "end": 11.36,
+      "text": "visit the Pantheon, Rome's best-preserved monument.",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 12.08,
+      "end": 13.54,
+      "text": "This building, more than any other,",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 13.62,
+      "end": 15.24,
+      "text": "gives us a feel for the magnificence",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 15.24,
+      "end": 17.16,
+      "text": "and the splendor of Rome at its peak.",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 18.78,
+      "end": 20.18,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 20.66,
+      "end": 21.94,
+      "text": "Thanks for joining me on a walk",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 21.94,
+      "end": 23.5,
+      "text": "through this ancient domed temple.",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 24.52,
+      "end": 26.28,
+      "text": "Engineers still admire how the Romans",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 26.28,
+      "end": 28.64,
+      "text": "built such a mathematically precise structure",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 28.64,
+      "end": 32.26,
+      "text": "without computers, fossil fuel machinery, or electricity.",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 33.2,
+      "end": 34.94,
+      "text": "We'll marvel at the magnificent dome,",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 35.48,
+      "end": 36.36,
+      "text": "learn how it was built,",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 36.94,
+      "end": 39.26,
+      "text": "see where Romans paid homage to their pagan gods,",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 39.46,
+      "end": 42.2,
+      "text": "and visit the tombs of some famous people buried here.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 43.04,
+      "end": 44.8,
+      "text": "Allow about half an hour for this tour",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 44.8,
+      "end": 47.2,
+      "text": "as we stand under the Pantheon's solemn dome",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 47.2,
+      "end": 48.82,
+      "text": "and gain a new appreciation",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 48.82,
+      "end": 51.18,
+      "text": "for the enlightenment of these ancient people.",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 55.44,
+      "end": 56.94,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 56.94,
+      "end": 59.84,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 60.32,
+      "end": 61.08,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 61.56,
+      "end": 62.4,
+      "text": "Ciao, Ricardo.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 62.98,
+      "end": 64.76,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 64.76,
+      "end": 66.9,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 67.32,
+      "end": 68.9,
+      "text": "And my first tip",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 68.9,
+      "end": 71.36,
+      "text": "is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 71.86,
+      "end": 72.96,
+      "text": "Just press the icon",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 72.96,
+      "end": 74.76,
+      "text": "at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 75.18,
+      "end": 76.14,
+      "text": "You'll find any updates",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 76.14,
+      "end": 78.32,
+      "text": "and helpful instructions unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 78.84,
+      "end": 79.96,
+      "text": "Things like closures,",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 80.34,
+      "end": 81.02,
+      "text": "opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 81.28,
+      "end": 82.8,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 83.34,
+      "end": 84.52,
+      "text": "There's also tips",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 84.52,
+      "end": 86.4,
+      "text": "on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 86.4,
+      "end": 88.04,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 88.54,
+      "end": 88.86,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 89.1,
+      "end": 91.02,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 91.02,
+      "end": 92.56,
+      "text": "to review our updates",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 92.56,
+      "end": 93.96,
+      "text": "and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 94.42,
+      "end": 94.92,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 95.12,
+      "end": 95.72,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 96.36,
+      "end": 96.88,
+      "text": "And now,",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 97.14,
+      "end": 98.98,
+      "text": "let's visit the architectural wonder",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 98.98,
+      "end": 99.8,
+      "text": "known as",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 99.8,
+      "end": 101.38,
+      "text": "the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 101.38,
+      "end": 106.56,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 107.04,
+      "end": 107.94,
+      "text": "View of the exterior.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 109.2,
+      "end": 110.42,
+      "text": "We'll start our tour",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 110.42,
+      "end": 112.56,
+      "text": "in the square in front of the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 112.56,
+      "end": 114.62,
+      "text": "called Piazza della Rotunda,",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 115.22,
+      "end": 116.28,
+      "text": "lined with restaurants",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 116.28,
+      "end": 117.56,
+      "text": "and with an obelisk",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 117.56,
+      "end": 118.94,
+      "text": "and fountain in the center.",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 119.76,
+      "end": 121.2,
+      "text": "Stand at the top of the square",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 121.2,
+      "end": 122.9,
+      "text": "with a good view of the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 123.36,
+      "end": 123.7,
+      "text": "Yes,",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 123.78,
+      "end": 125.24,
+      "text": "if you stand at the very top",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 125.24,
+      "end": 126.4,
+      "text": "of the square in the corner,",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 126.7,
+      "end": 127.74,
+      "text": "you'll get the best view.",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 127.74,
+      "end": 129.9,
+      "text": "The entrance is marked",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 129.9,
+      "end": 131.14,
+      "text": "by tall columns",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 131.14,
+      "end": 133.22,
+      "text": "holding up a triangular pediment,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 133.62,
+      "end": 134.74,
+      "text": "and the whole structure",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 134.74,
+      "end": 136.54,
+      "text": "is topped with a shallow dome.",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 137.22,
+      "end": 138.9,
+      "text": "The dome is not so impressive",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 138.9,
+      "end": 139.7,
+      "text": "from here,",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 140.18,
+      "end": 141.98,
+      "text": "but wait till we get inside.",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 142.62,
+      "end": 142.9,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 143.78,
+      "end": 145.06,
+      "text": "The Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 145.06,
+      "end": 146.24,
+      "text": "was a Roman temple",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 146.24,
+      "end": 147.5,
+      "text": "dedicated to all",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 147.5,
+      "end": 149.02,
+      "text": "Pan of the gods,",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 149.44,
+      "end": 149.8,
+      "text": "Theos.",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 150.62,
+      "end": 151.56,
+      "text": "The original temple",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 151.56,
+      "end": 153.26,
+      "text": "was built in 27 B.C.",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 153.32,
+      "end": 154.16,
+      "text": "by the son-in-law",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 154.16,
+      "end": 155.36,
+      "text": "of Caesar Augustus,",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 155.52,
+      "end": 156.24,
+      "text": "Marcus Agrippa.",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 156.24,
+      "end": 157.48,
+      "text": "In fact,",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 157.62,
+      "end": 158.48,
+      "text": "the inscription below",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 158.48,
+      "end": 159.54,
+      "text": "the triangular pediment",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 159.54,
+      "end": 160.68,
+      "text": "proclaims in Latin",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 160.68,
+      "end": 161.98,
+      "text": "M. Agrippa,",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 162.36,
+      "end": 162.84,
+      "text": "L.F.",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 162.94,
+      "end": 164.14,
+      "text": "cos tertium fetchit,",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 164.38,
+      "end": 164.9,
+      "text": "and so on.",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 165.58,
+      "end": 166.32,
+      "text": "Marcus Agrippa,",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 166.6,
+      "end": 167.34,
+      "text": "son of Lucio,",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 167.64,
+      "end": 168.62,
+      "text": "three times consul,",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 168.86,
+      "end": 169.38,
+      "text": "made this.",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 170.38,
+      "end": 171.62,
+      "text": "But after a couple of fires,",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 171.76,
+      "end": 172.72,
+      "text": "the structure we see today",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 172.72,
+      "end": 173.92,
+      "text": "was completely rebuilt",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 173.92,
+      "end": 174.96,
+      "text": "by the emperor Hadrian",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 174.96,
+      "end": 176.42,
+      "text": "around 120 A.D.",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 177.6,
+      "end": 177.98,
+      "text": "Hadrian,",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 178.08,
+      "end": 178.8,
+      "text": "an amateur architect,",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 178.92,
+      "end": 179.46,
+      "text": "may have actually",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 179.46,
+      "end": 180.3,
+      "text": "helped design it.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 181.02,
+      "end": 182.66,
+      "text": "Hadrian was a voracious tourist,",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 182.9,
+      "end": 183.64,
+      "text": "personally visiting",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 183.64,
+      "end": 184.7,
+      "text": "almost every corner",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 184.7,
+      "end": 185.68,
+      "text": "of his vast empire.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 186.24,
+      "end": 187.42,
+      "text": "As he traveled,",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 187.54,
+      "end": 188.4,
+      "text": "he soaked up knowledge",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 188.4,
+      "end": 189.32,
+      "text": "of all kinds,",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 189.48,
+      "end": 190.02,
+      "text": "returning home",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 190.02,
+      "end": 191.0,
+      "text": "to beautify the city",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 191.0,
+      "end": 191.6,
+      "text": "with structures",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 191.6,
+      "end": 192.9,
+      "text": "based on great buildings",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 192.9,
+      "end": 193.78,
+      "text": "he'd seen abroad.",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 194.54,
+      "end": 195.38,
+      "text": "The Pantheon entrance",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 195.38,
+      "end": 196.5,
+      "text": "has the distinct look",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 196.5,
+      "end": 197.34,
+      "text": "of a Greek temple,",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 197.82,
+      "end": 198.88,
+      "text": "columns, crossbeams,",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 198.98,
+      "end": 199.36,
+      "text": "and pediment.",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 200.36,
+      "end": 200.8,
+      "text": "But if you were",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 200.8,
+      "end": 201.56,
+      "text": "to walk around it,",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 201.82,
+      "end": 202.86,
+      "text": "you'd see that the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 202.86,
+      "end": 203.92,
+      "text": "is very different.",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 204.92,
+      "end": 205.8,
+      "text": "Other than the entrance,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 206.02,
+      "end": 206.46,
+      "text": "it's built",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 206.46,
+      "end": 207.94,
+      "text": "on a circular foundation.",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 208.76,
+      "end": 209.52,
+      "text": "Most of it is made",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 209.52,
+      "end": 210.44,
+      "text": "not of large blocks",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 210.44,
+      "end": 210.86,
+      "text": "of marble",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 210.86,
+      "end": 211.7,
+      "text": "like a Greek temple,",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 212.08,
+      "end": 212.76,
+      "text": "but of thousands",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 212.76,
+      "end": 213.98,
+      "text": "and thousands of bricks.",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 213.98,
+      "end": 216.28,
+      "text": "In typical Roman style,",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 216.66,
+      "end": 218.08,
+      "text": "the walls are a shell of brick",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 218.08,
+      "end": 219.86,
+      "text": "filled in with poured concrete,",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 220.24,
+      "end": 220.98,
+      "text": "creating walls",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 220.98,
+      "end": 222.16,
+      "text": "20 feet thick.",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 223.06,
+      "end": 223.88,
+      "text": "Embedded in the walls",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 223.88,
+      "end": 224.54,
+      "text": "are what architects",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 224.54,
+      "end": 225.82,
+      "text": "call blind arches,",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 226.08,
+      "end": 227.04,
+      "text": "where the bricks form",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 227.04,
+      "end": 227.88,
+      "text": "the shape of an arch",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 227.88,
+      "end": 229.32,
+      "text": "to reinforce the walls.",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 230.54,
+      "end": 231.86,
+      "text": "Now turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 231.86,
+      "end": 233.44,
+      "text": "to the building's famous dome.",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 234.34,
+      "end": 234.68,
+      "text": "Frankly,",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 234.96,
+      "end": 235.78,
+      "text": "from the outside,",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 236.0,
+      "end": 236.92,
+      "text": "that shallow dome",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 236.92,
+      "end": 238.06,
+      "text": "isn't very impressive.",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 238.66,
+      "end": 239.76,
+      "text": "But as we'll see",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 239.76,
+      "end": 240.84,
+      "text": "when we go inside,",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 240.84,
+      "end": 242.58,
+      "text": "the dome is what makes",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 242.58,
+      "end": 243.7,
+      "text": "this building unique,",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 244.06,
+      "end": 245.52,
+      "text": "perhaps the most influential",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 245.52,
+      "end": 247.12,
+      "text": "building in art history.",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 248.14,
+      "end": 249.38,
+      "text": "Its dome was the model",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 249.38,
+      "end": 250.48,
+      "text": "for the Cathedral Dome",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 250.48,
+      "end": 250.94,
+      "text": "in Florence,",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 251.2,
+      "end": 252.22,
+      "text": "which launched the Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 252.68,
+      "end": 254.28,
+      "text": "and for Michelangelo's dome",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 254.28,
+      "end": 255.16,
+      "text": "in St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 255.2,
+      "end": 256.32,
+      "text": "which capped it all off.",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 257.16,
+      "end": 258.52,
+      "text": "Even Washington, D.C.'s",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 258.52,
+      "end": 259.22,
+      "text": "Capitol building",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 259.22,
+      "end": 261.3,
+      "text": "was inspired by this dome.",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 262.62,
+      "end": 263.68,
+      "text": "Before we go inside,",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 264.06,
+      "end": 264.7,
+      "text": "take a second",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 264.7,
+      "end": 266.02,
+      "text": "to admire the piazza.",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 266.64,
+      "end": 267.66,
+      "text": "In ancient times,",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 267.98,
+      "end": 268.9,
+      "text": "this was an elegant",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 268.9,
+      "end": 270.44,
+      "text": "and shaded gathering place",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 270.44,
+      "end": 271.56,
+      "text": "with covered walkways.",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 272.36,
+      "end": 273.16,
+      "text": "The ancient Romans",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 273.16,
+      "end": 274.42,
+      "text": "introduced the whole",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 274.42,
+      "end": 275.34,
+      "text": "piazza culture,",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 275.74,
+      "end": 276.44,
+      "text": "and you can see",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 276.44,
+      "end": 277.54,
+      "text": "it still thrives",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 277.54,
+      "end": 278.26,
+      "text": "to this day.",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 279.14,
+      "end": 280.26,
+      "text": "The fountain in the piazza",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 280.26,
+      "end": 280.72,
+      "text": "is topped",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 280.72,
+      "end": 282.26,
+      "text": "with an Egyptian obelisk.",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 282.74,
+      "end": 283.72,
+      "text": "This obelisk",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 283.72,
+      "end": 284.7,
+      "text": "once graced a temple",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 284.7,
+      "end": 285.52,
+      "text": "in ancient Rome",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 285.52,
+      "end": 286.42,
+      "text": "dedicated to the",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 286.42,
+      "end": 288.08,
+      "text": "Egyptian goddess Isis.",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 289.28,
+      "end": 289.8,
+      "text": "The Romans,",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 290.16,
+      "end": 290.84,
+      "text": "an eclectic",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 290.84,
+      "end": 291.96,
+      "text": "and pragmatic bunch,",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 292.24,
+      "end": 293.42,
+      "text": "welcomed foreign gods.",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 294.04,
+      "end": 294.98,
+      "text": "They allowed their subjects",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 294.98,
+      "end": 295.5,
+      "text": "to worship",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 295.5,
+      "end": 296.48,
+      "text": "whoever they wanted,",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 296.78,
+      "end": 297.48,
+      "text": "just as long as",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 297.48,
+      "end": 298.44,
+      "text": "they paid their taxes,",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 298.9,
+      "end": 299.78,
+      "text": "and pledged allegiance",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 299.78,
+      "end": 300.52,
+      "text": "to the emperor.",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 300.96,
+      "end": 301.74,
+      "text": "The more gods,",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 301.84,
+      "end": 302.28,
+      "text": "the merrier,",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 302.66,
+      "end": 303.7,
+      "text": "which is what the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 303.7,
+      "end": 304.74,
+      "text": "was all about.",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 305.78,
+      "end": 307.56,
+      "text": "Now let's get a closer look",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 307.56,
+      "end": 308.4,
+      "text": "at the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 308.9,
+      "end": 309.54,
+      "text": "Start walking",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 309.54,
+      "end": 310.44,
+      "text": "toward the portico,",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 310.64,
+      "end": 311.7,
+      "text": "or entrance porch,",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 311.92,
+      "end": 313.3,
+      "text": "with its huge columns.",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 314.04,
+      "end": 315.18,
+      "text": "As you descend",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 315.18,
+      "end": 316.4,
+      "text": "to the Pantheon level,",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 316.84,
+      "end": 317.68,
+      "text": "notice how high",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 317.68,
+      "end": 318.48,
+      "text": "the city has risen",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 318.48,
+      "end": 319.12,
+      "text": "around it,",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 319.38,
+      "end": 319.92,
+      "text": "built upon",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 319.92,
+      "end": 321.72,
+      "text": "20 centuries of rubble.",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 322.88,
+      "end": 323.8,
+      "text": "Continue on",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 323.8,
+      "end": 324.64,
+      "text": "into the shade",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 324.64,
+      "end": 325.36,
+      "text": "of the portico.",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 325.36,
+      "end": 337.46,
+      "text": "The portico.",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 338.74,
+      "end": 339.54,
+      "text": "Wander through",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 339.54,
+      "end": 340.14,
+      "text": "the forest",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 340.14,
+      "end": 342.06,
+      "text": "of 16 enormous columns.",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 343.3,
+      "end": 344.46,
+      "text": "They're 40 feet tall",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 344.46,
+      "end": 346.14,
+      "text": "and 15 feet around,",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 346.46,
+      "end": 347.2,
+      "text": "made of red",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 347.2,
+      "end": 348.2,
+      "text": "and gray granite.",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 349.32,
+      "end": 350.54,
+      "text": "Whereas many ancient columns",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 350.54,
+      "end": 351.24,
+      "text": "are actually made",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 351.24,
+      "end": 351.88,
+      "text": "from a series",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 351.88,
+      "end": 353.04,
+      "text": "of cylindrical drums",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 353.04,
+      "end": 353.7,
+      "text": "stacked up,",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 353.7,
+      "end": 354.48,
+      "text": "these columns",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 354.48,
+      "end": 355.52,
+      "text": "are a single piece.",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 356.52,
+      "end": 357.52,
+      "text": "Think of the engineering",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 357.52,
+      "end": 358.46,
+      "text": "challenges alone",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 358.46,
+      "end": 359.28,
+      "text": "of erecting these",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 359.28,
+      "end": 360.6,
+      "text": "55-ton columns.",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 361.4,
+      "end": 362.02,
+      "text": "They were quarried",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 362.02,
+      "end": 362.5,
+      "text": "and carved",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 362.5,
+      "end": 363.5,
+      "text": "in faraway Egypt,",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 363.72,
+      "end": 364.6,
+      "text": "so they had to be shipped",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 364.6,
+      "end": 365.64,
+      "text": "across the Mediterranean,",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 366.18,
+      "end": 367.24,
+      "text": "transferred to barges",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 367.24,
+      "end": 368.28,
+      "text": "and floated up the Tiber,",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 368.58,
+      "end": 369.8,
+      "text": "then carried overland",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 369.8,
+      "end": 370.5,
+      "text": "to this spot,",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 370.76,
+      "end": 371.58,
+      "text": "where they were lifted",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 371.58,
+      "end": 372.14,
+      "text": "into place",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 372.14,
+      "end": 373.12,
+      "text": "using only ropes,",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 373.48,
+      "end": 373.86,
+      "text": "pulleys,",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 374.08,
+      "end": 375.64,
+      "text": "and lots of sweaty slaves.",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 376.46,
+      "end": 377.14,
+      "text": "It's little wonder",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 377.14,
+      "end": 377.72,
+      "text": "that the Romans,",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 378.04,
+      "end": 379.5,
+      "text": "so organized and rational,",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 379.82,
+      "end": 380.38,
+      "text": "could dominate",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 380.38,
+      "end": 381.6,
+      "text": "their barbarian neighbors.",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 381.6,
+      "end": 384.04,
+      "text": "Besides the columns,",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 384.18,
+      "end": 385.12,
+      "text": "this entrance portico",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 385.12,
+      "end": 386.8,
+      "text": "was once even more impressive.",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 387.58,
+      "end": 388.44,
+      "text": "The ceiling was covered",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 388.44,
+      "end": 389.78,
+      "text": "with shiny bronze plating.",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 390.94,
+      "end": 392.24,
+      "text": "Check out the giant doorway,",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 392.64,
+      "end": 393.86,
+      "text": "23 feet tall",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 393.86,
+      "end": 395.02,
+      "text": "and made of bronze.",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 395.7,
+      "end": 396.72,
+      "text": "Some say the door",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 396.72,
+      "end": 397.38,
+      "text": "is original.",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 398.02,
+      "end": 399.34,
+      "text": "Other scholars remind us",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 399.34,
+      "end": 399.96,
+      "text": "that it's been",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 399.96,
+      "end": 401.46,
+      "text": "continuously renovated,",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 401.66,
+      "end": 403.36,
+      "text": "so little of the original remains.",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 404.38,
+      "end": 405.74,
+      "text": "And the monumental doorway",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 405.74,
+      "end": 406.92,
+      "text": "was flanked by statues",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 406.92,
+      "end": 408.08,
+      "text": "of Emperor Augustus",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 408.08,
+      "end": 409.24,
+      "text": "and Marcus Agrippa,",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 409.52,
+      "end": 410.16,
+      "text": "the men who built",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 410.16,
+      "end": 411.24,
+      "text": "the original Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 412.34,
+      "end": 413.44,
+      "text": "Although much of the marble",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 413.44,
+      "end": 414.06,
+      "text": "and decoration",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 414.06,
+      "end": 415.24,
+      "text": "of the Pantheon's exterior",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 415.24,
+      "end": 416.64,
+      "text": "was looted over the centuries,",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 416.96,
+      "end": 418.3,
+      "text": "the mathematical perfection",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 418.3,
+      "end": 419.12,
+      "text": "of the interior",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 419.12,
+      "end": 420.58,
+      "text": "is as fresh today",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 420.58,
+      "end": 422.44,
+      "text": "as the day Hadrian himself",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 422.44,
+      "end": 423.44,
+      "text": "first walked through",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 423.44,
+      "end": 424.14,
+      "text": "these doors.",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 425.18,
+      "end": 426.88,
+      "text": "Now, let's go inside.",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 427.72,
+      "end": 428.92,
+      "text": "Strut like an emperor",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 428.92,
+      "end": 430.78,
+      "text": "through those big bronze doors.",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 431.74,
+      "end": 432.52,
+      "text": "Once inside,",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 432.72,
+      "end": 434.28,
+      "text": "your eye will be drawn upward",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 434.28,
+      "end": 435.92,
+      "text": "to the magnificent dome.",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 436.7,
+      "end": 437.64,
+      "text": "Wander around,",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 437.9,
+      "end": 438.78,
+      "text": "or take a seat,",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 438.78,
+      "end": 440.1,
+      "text": "and let the dome",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 440.1,
+      "end": 441.44,
+      "text": "fill your field of vision.",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 451.9,
+      "end": 453.56,
+      "text": "The Pantheon Interior",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 453.56,
+      "end": 454.96,
+      "text": "Under the Dome",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 454.96,
+      "end": 456.98,
+      "text": "Wow!",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 457.5,
+      "end": 458.36,
+      "text": "This dome,",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 458.52,
+      "end": 459.38,
+      "text": "which was the largest",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 459.38,
+      "end": 460.5,
+      "text": "made until the Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 460.98,
+      "end": 462.54,
+      "text": "set on top of a circular building,",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 462.86,
+      "end": 463.64,
+      "text": "is a testament",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 463.64,
+      "end": 464.74,
+      "text": "to Roman engineering.",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 464.74,
+      "end": 466.78,
+      "text": "The dome is exactly",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 466.78,
+      "end": 468.42,
+      "text": "as high as it is wide,",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 468.9,
+      "end": 471.08,
+      "text": "142 feet from floor to rooftop",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 471.08,
+      "end": 474.08,
+      "text": "and 142 feet from side to side.",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 475.02,
+      "end": 475.68,
+      "text": "To picture it,",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 475.86,
+      "end": 476.78,
+      "text": "imagine a basketball",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 476.78,
+      "end": 478.02,
+      "text": "set inside a giant wastebasket",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 478.58,
+      "end": 480.3,
+      "text": "so that it just touches the bottom.",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 480.98,
+      "end": 481.96,
+      "text": "Now put this",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 481.96,
+      "end": 483.44,
+      "text": "into an imaginary box",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 483.44,
+      "end": 484.66,
+      "text": "that's a perfect cube.",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 485.6,
+      "end": 486.92,
+      "text": "Even if you're not a mathematician",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 486.92,
+      "end": 487.84,
+      "text": "and you've forgotten",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 487.84,
+      "end": 488.7,
+      "text": "all those equations",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 488.7,
+      "end": 490.34,
+      "text": "about pi r squared and so on,",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 490.34,
+      "end": 491.86,
+      "text": "the perfection and symmetry",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 491.86,
+      "end": 492.5,
+      "text": "of the building",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 492.5,
+      "end": 494.8,
+      "text": "makes a strong subconscious impression.",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 496.3,
+      "end": 497.96,
+      "text": "The dome is newly cleaned",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 497.96,
+      "end": 499.34,
+      "text": "and feeling loftier than ever.",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 500.06,
+      "end": 501.4,
+      "text": "It's made from concrete,",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 501.68,
+      "end": 502.48,
+      "text": "a Roman invention.",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 503.28,
+      "end": 504.68,
+      "text": "The dome gets lighter and thinner",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 504.68,
+      "end": 506.08,
+      "text": "as it rises to the top.",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 506.62,
+      "end": 507.88,
+      "text": "The walls at the base of the dome",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 507.88,
+      "end": 509.0,
+      "text": "are 20 feet thick,",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 509.34,
+      "end": 510.46,
+      "text": "made from heavy concrete",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 510.46,
+      "end": 512.36,
+      "text": "mixed with heavy travertine stone.",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 513.22,
+      "end": 513.86,
+      "text": "Near the top,",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 514.06,
+      "end": 514.88,
+      "text": "where weight becomes",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 514.88,
+      "end": 516.18,
+      "text": "a bigger issue than strength,",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 516.38,
+      "end": 517.8,
+      "text": "it's less than 5 feet thick",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 517.8,
+      "end": 519.76,
+      "text": "and made with a lighter volcanic rock,",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 519.92,
+      "end": 520.88,
+      "text": "pumice, mixed in.",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 521.8,
+      "end": 523.3,
+      "text": "Note the square indentations",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 523.3,
+      "end": 524.4,
+      "text": "in the surface of the dome.",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 525.24,
+      "end": 526.46,
+      "text": "This coffered ceiling",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 526.46,
+      "end": 527.72,
+      "text": "reduces the weight of the dome",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 527.72,
+      "end": 529.36,
+      "text": "without compromising its strength.",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 530.0,
+      "end": 531.64,
+      "text": "The coffers taper as they rise,",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 531.82,
+      "end": 533.3,
+      "text": "directing the eye upward.",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 534.6,
+      "end": 536.06,
+      "text": "How did they build this dome",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 536.06,
+      "end": 537.92,
+      "text": "that spanned such a wide expanse?",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 538.68,
+      "end": 540.16,
+      "text": "That's what medieval folks wondered,",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 540.54,
+      "end": 541.6,
+      "text": "and they spun legends",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 541.6,
+      "end": 543.1,
+      "text": "about how the dome was supported",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 543.1,
+      "end": 544.52,
+      "text": "with a huge mound of dirt.",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 545.1,
+      "end": 545.92,
+      "text": "The dirt, they said,",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 545.96,
+      "end": 547.0,
+      "text": "was laced with coins",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 547.0,
+      "end": 548.34,
+      "text": "so that when it was done,",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 548.68,
+      "end": 550.1,
+      "text": "the poor would haul the dirt away.",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 551.14,
+      "end": 551.78,
+      "text": "Actually, though,",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 552.02,
+      "end": 552.9,
+      "text": "the dome was built",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 552.9,
+      "end": 554.32,
+      "text": "using wooden scaffolding",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 554.32,
+      "end": 555.56,
+      "text": "to support wooden molds",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 555.56,
+      "end": 556.86,
+      "text": "as they poured the concrete.",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 558.14,
+      "end": 559.16,
+      "text": "In Renaissance times,",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 559.48,
+      "end": 561.44,
+      "text": "both Brunelleschi and Michelangelo",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 561.44,
+      "end": 562.36,
+      "text": "studied this dome",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 562.36,
+      "end": 563.44,
+      "text": "before building their own",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 563.44,
+      "end": 565.14,
+      "text": "in Florence and at the Vatican.",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 566.22,
+      "end": 567.68,
+      "text": "In building St. Peter's Basilica,",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 568.08,
+      "end": 569.26,
+      "text": "the popes wanted to exceed",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 569.26,
+      "end": 570.66,
+      "text": "the grandeur of the ancients",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 570.66,
+      "end": 572.94,
+      "text": "by combining two ancient structures,",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 573.28,
+      "end": 574.64,
+      "text": "the Basilica of Constantine",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 574.64,
+      "end": 575.16,
+      "text": "in the Forum,",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 575.16,
+      "end": 576.32,
+      "text": "topped with a dome",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 576.32,
+      "end": 577.42,
+      "text": "like the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 578.42,
+      "end": 579.62,
+      "text": "At the top of the dome",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 579.62,
+      "end": 580.74,
+      "text": "is the eye in the sky,",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 581.02,
+      "end": 582.3,
+      "text": "the opening called the Oculus,",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 582.66,
+      "end": 583.58,
+      "text": "30 feet across.",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 584.44,
+      "end": 585.16,
+      "text": "This sunroof",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 585.16,
+      "end": 585.84,
+      "text": "is the building's",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 585.84,
+      "end": 586.96,
+      "text": "only light source.",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 587.68,
+      "end": 588.36,
+      "text": "So what happened",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 588.36,
+      "end": 588.92,
+      "text": "when it rained?",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 589.44,
+      "end": 590.1,
+      "text": "They got wet.",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 590.68,
+      "end": 591.48,
+      "text": "Oh, Rick.",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 592.16,
+      "end": 592.6,
+      "text": "Fortunately,",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 592.78,
+      "end": 593.7,
+      "text": "the floor was designed",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 593.7,
+      "end": 594.56,
+      "text": "with holes in it.",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 594.82,
+      "end": 595.34,
+      "text": "You'll see them",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 595.34,
+      "end": 596.02,
+      "text": "if you look around.",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 596.62,
+      "end": 597.4,
+      "text": "And it slants",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 597.4,
+      "end": 598.14,
+      "text": "toward the edges",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 598.14,
+      "end": 599.42,
+      "text": "to let the rainwater drain.",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 600.1,
+      "end": 602.7,
+      "text": "The floor is 1,800 years old.",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 602.7,
+      "end": 604.58,
+      "text": "Though much of the floor's marble",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 604.58,
+      "end": 605.36,
+      "text": "has been replaced",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 605.36,
+      "end": 606.1,
+      "text": "over the years,",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 606.42,
+      "end": 607.02,
+      "text": "the design,",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 607.16,
+      "end": 608.64,
+      "text": "alternating circles and squares,",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 609.12,
+      "end": 609.74,
+      "text": "is original.",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 610.58,
+      "end": 610.98,
+      "text": "In fact,",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 611.28,
+      "end": 612.16,
+      "text": "most of the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 612.16,
+      "end": 612.98,
+      "text": "looks very much",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 612.98,
+      "end": 614.08,
+      "text": "like it did back then,",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 614.56,
+      "end": 615.86,
+      "text": "despite several renovations",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 615.86,
+      "end": 616.7,
+      "text": "over the millennia.",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 617.4,
+      "end": 618.12,
+      "text": "Oh, the statues",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 618.12,
+      "end": 619.08,
+      "text": "and the niches are different,",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 619.3,
+      "end": 619.86,
+      "text": "and the drum,",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 620.04,
+      "end": 621.16,
+      "text": "that's the cylindrical wall",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 621.16,
+      "end": 622.02,
+      "text": "at the base of the dome,",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 622.1,
+      "end": 623.24,
+      "text": "was once lined with columns.",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 623.6,
+      "end": 624.1,
+      "text": "But otherwise,",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 624.44,
+      "end": 625.44,
+      "text": "we stand beneath",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 625.44,
+      "end": 626.38,
+      "text": "the same dome",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 626.38,
+      "end": 627.46,
+      "text": "and experience",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 627.46,
+      "end": 628.56,
+      "text": "the same wonder",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 628.56,
+      "end": 629.74,
+      "text": "as the ancients.",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 629.74,
+      "end": 632.34,
+      "text": "Notice the color scheme",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 632.34,
+      "end": 633.08,
+      "text": "of this temple.",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 633.84,
+      "end": 634.74,
+      "text": "Your visit to Rome",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 634.74,
+      "end": 635.38,
+      "text": "is filled",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 635.38,
+      "end": 637.02,
+      "text": "with once-splendid buildings",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 637.02,
+      "end": 638.12,
+      "text": "now in ruins,",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 638.54,
+      "end": 639.4,
+      "text": "with their original",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 639.4,
+      "end": 640.22,
+      "text": "marble veneer",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 640.22,
+      "end": 641.16,
+      "text": "long gone",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 641.16,
+      "end": 642.78,
+      "text": "and just the underlying",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 642.78,
+      "end": 643.96,
+      "text": "brick surviving.",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 644.7,
+      "end": 645.72,
+      "text": "Here in the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 645.98,
+      "end": 646.72,
+      "text": "you can appreciate",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 646.72,
+      "end": 647.98,
+      "text": "the original colors",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 647.98,
+      "end": 649.14,
+      "text": "of ancient buildings,",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 649.78,
+      "end": 651.66,
+      "text": "a thin, decorative icing",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 651.66,
+      "end": 652.8,
+      "text": "of colorful marble",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 652.8,
+      "end": 654.2,
+      "text": "over practical",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 654.2,
+      "end": 656.18,
+      "text": "and economic concrete",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 656.18,
+      "end": 656.96,
+      "text": "and brick.",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 656.96,
+      "end": 659.94,
+      "text": "Now, turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 659.94,
+      "end": 660.86,
+      "text": "to ground level",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 660.86,
+      "end": 662.48,
+      "text": "with its various statues",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 662.48,
+      "end": 663.28,
+      "text": "and niches.",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 663.98,
+      "end": 665.1,
+      "text": "Start with the main altar.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 665.5,
+      "end": 666.46,
+      "text": "It's straight ahead,",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 666.76,
+      "end": 667.68,
+      "text": "directly opposite",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 667.68,
+      "end": 668.64,
+      "text": "from where you entered.",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 669.42,
+      "end": 670.4,
+      "text": "The altar is marked",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 670.4,
+      "end": 671.72,
+      "text": "with a row of candlesticks.",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 672.54,
+      "end": 673.28,
+      "text": "Behind it,",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 673.48,
+      "end": 675.0,
+      "text": "in an otherwise empty niche,",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 675.44,
+      "end": 676.64,
+      "text": "there's a tiny picture",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 676.64,
+      "end": 677.32,
+      "text": "in a frame",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 677.32,
+      "end": 678.18,
+      "text": "showing Mary",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 678.18,
+      "end": 679.42,
+      "text": "holding baby Jesus.",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 680.4,
+      "end": 681.98,
+      "text": "Admire this Christian imagery",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 681.98,
+      "end": 683.46,
+      "text": "while Rick explains",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 683.46,
+      "end": 684.06,
+      "text": "how the building",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 684.06,
+      "end": 685.42,
+      "text": "functioned in ancient times",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 685.42,
+      "end": 686.76,
+      "text": "as a pagan temple.",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 686.96,
+      "end": 693.26,
+      "text": "The main altar,",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 693.66,
+      "end": 695.14,
+      "text": "from Jupiter to Mary.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 696.62,
+      "end": 697.16,
+      "text": "Back then,",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 697.22,
+      "end": 697.74,
+      "text": "the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 697.8,
+      "end": 699.2,
+      "text": "the temple to all the gods,",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 699.34,
+      "end": 701.0,
+      "text": "was a one-stop shopping temple",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 701.0,
+      "end": 702.32,
+      "text": "where all faiths were welcome.",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 703.24,
+      "end": 704.26,
+      "text": "No one knows exactly",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 704.26,
+      "end": 705.72,
+      "text": "how the Pantheon was used,",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 705.98,
+      "end": 706.88,
+      "text": "but archaeologists",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 706.88,
+      "end": 707.52,
+      "text": "can speculate",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 707.52,
+      "end": 708.88,
+      "text": "based on ancient texts",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 708.88,
+      "end": 710.0,
+      "text": "and similar structures.",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 711.08,
+      "end": 711.84,
+      "text": "Entering the temple,",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 712.28,
+      "end": 713.3,
+      "text": "Romans likely came",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 713.3,
+      "end": 714.14,
+      "text": "face to face",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 714.14,
+      "end": 715.68,
+      "text": "with a larger-than-life statue",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 715.68,
+      "end": 716.48,
+      "text": "of Jupiter,",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 716.64,
+      "end": 717.54,
+      "text": "the king of the gods,",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 717.7,
+      "end": 718.56,
+      "text": "in the central niche",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 718.56,
+      "end": 719.82,
+      "text": "where the altar stands today.",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 720.92,
+      "end": 721.82,
+      "text": "The dome overhead",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 721.82,
+      "end": 722.74,
+      "text": "probably represented",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 722.74,
+      "end": 723.56,
+      "text": "the dome of heaven",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 723.56,
+      "end": 724.54,
+      "text": "where the gods lived.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 725.28,
+      "end": 725.94,
+      "text": "The other niches,",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 726.02,
+      "end": 727.44,
+      "text": "which today hold Christian images,",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 727.66,
+      "end": 728.6,
+      "text": "may have held statues",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 728.6,
+      "end": 729.72,
+      "text": "of the heavenly gods,",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 730.0,
+      "end": 730.38,
+      "text": "the sun,",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 730.52,
+      "end": 730.84,
+      "text": "the moon,",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 730.9,
+      "end": 731.76,
+      "text": "and the known planets.",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 732.76,
+      "end": 734.02,
+      "text": "These were major deities",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 734.02,
+      "end": 735.38,
+      "text": "who controlled the stars",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 735.38,
+      "end": 736.64,
+      "text": "and your daily horoscope.",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 736.64,
+      "end": 737.96,
+      "text": "But the Romans",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 737.96,
+      "end": 739.0,
+      "text": "had thousands more,",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 739.36,
+      "end": 740.2,
+      "text": "each one dedicated",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 740.2,
+      "end": 741.08,
+      "text": "to a different part",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 741.08,
+      "end": 741.68,
+      "text": "of their lives,",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 742.0,
+      "end": 743.02,
+      "text": "the god of bread-making,",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 743.38,
+      "end": 744.16,
+      "text": "of fruit trees,",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 744.54,
+      "end": 745.62,
+      "text": "even the god of manure.",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 746.92,
+      "end": 748.94,
+      "text": "Romans were obsessively superstitious,",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 749.16,
+      "end": 750.4,
+      "text": "and a visit to the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 750.4,
+      "end": 751.48,
+      "text": "was a way to appease",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 751.48,
+      "end": 752.44,
+      "text": "the fickle gods,",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 752.66,
+      "end": 753.8,
+      "text": "lest they smite you",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 753.8,
+      "end": 754.68,
+      "text": "with bad juju.",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 755.64,
+      "end": 756.6,
+      "text": "Priests could interpret",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 756.6,
+      "end": 757.44,
+      "text": "the will of the gods",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 757.44,
+      "end": 758.74,
+      "text": "by cutting animals open",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 758.74,
+      "end": 760.2,
+      "text": "and studying the internal organs.",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 760.86,
+      "end": 762.34,
+      "text": "The way a flock of birds",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 762.34,
+      "end": 763.12,
+      "text": "flew overhead",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 763.12,
+      "end": 763.9,
+      "text": "could be an omen,",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 763.9,
+      "end": 765.52,
+      "text": "and a clap of thunder",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 765.52,
+      "end": 766.7,
+      "text": "was enough to postpone",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 766.7,
+      "end": 767.8,
+      "text": "your daughter's wedding day.",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 768.92,
+      "end": 770.06,
+      "text": "The Pantheon was not only",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 770.06,
+      "end": 770.82,
+      "text": "for all the gods,",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 771.04,
+      "end": 772.8,
+      "text": "it was also for all the people,",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 773.16,
+      "end": 774.36,
+      "text": "one of the rare public temples",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 774.36,
+      "end": 775.74,
+      "text": "that let ordinary Romans,",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 775.92,
+      "end": 776.78,
+      "text": "not just priests,",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 777.1,
+      "end": 777.72,
+      "text": "go inside.",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 778.84,
+      "end": 779.82,
+      "text": "These days,",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 779.98,
+      "end": 781.44,
+      "text": "instead of statues of gods,",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 781.84,
+      "end": 783.16,
+      "text": "the Pantheon now holds",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 783.16,
+      "end": 784.6,
+      "text": "tombs of famous Italians.",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 785.4,
+      "end": 786.32,
+      "text": "Let's look at a few.",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 786.9,
+      "end": 788.18,
+      "text": "To find our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 788.34,
+      "end": 789.06,
+      "text": "face the altar",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 789.06,
+      "end": 790.14,
+      "text": "and turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 790.14,
+      "end": 792.02,
+      "text": "to the next niche to the left",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 792.02,
+      "end": 793.44,
+      "text": "at about 11 o'clock.",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 793.9,
+      "end": 795.32,
+      "text": "There you'll see a statue",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 795.32,
+      "end": 796.76,
+      "text": "of a Madonna and child.",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 797.5,
+      "end": 798.54,
+      "text": "Beneath that statue",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 798.54,
+      "end": 799.54,
+      "text": "is a glass niche",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 799.54,
+      "end": 800.62,
+      "text": "with a coffin inside.",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 801.34,
+      "end": 803.52,
+      "text": "This is the Tomb of Raphael.",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 811.28,
+      "end": 812.9,
+      "text": "The Tomb of Raphael",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 812.9,
+      "end": 815.7,
+      "text": "The artist lies inside",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 815.7,
+      "end": 816.64,
+      "text": "this stone coffin.",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 817.48,
+      "end": 818.32,
+      "text": "The Latin inscription",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 818.32,
+      "end": 819.08,
+      "text": "along the top",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 819.08,
+      "end": 819.86,
+      "text": "honors the man",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 819.86,
+      "end": 820.94,
+      "text": "who could capture nature",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 820.94,
+      "end": 821.58,
+      "text": "with a brush.",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 821.58,
+      "end": 822.98,
+      "text": "It reads,",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 823.12,
+      "end": 824.46,
+      "text": "Ile hikes est Raphael.",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 824.88,
+      "end": 826.08,
+      "text": "Here lies Raphael.",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 826.92,
+      "end": 827.46,
+      "text": "In life,",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 827.76,
+      "end": 828.36,
+      "text": "nature feared",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 828.36,
+      "end": 829.62,
+      "text": "to be outdone by him.",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 830.14,
+      "end": 830.96,
+      "text": "In the artist's death,",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 831.26,
+      "end": 832.36,
+      "text": "she feared she too",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 832.36,
+      "end": 833.16,
+      "text": "would die.",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 834.42,
+      "end": 835.76,
+      "text": "To the left of the tomb",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 835.76,
+      "end": 836.88,
+      "text": "is a bronze bust",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 836.88,
+      "end": 837.6,
+      "text": "of Raphael,",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 837.88,
+      "end": 838.9,
+      "text": "the handsome painter",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 838.9,
+      "end": 840.0,
+      "text": "with the flowing locks",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 840.0,
+      "end": 841.58,
+      "text": "who lived from 1483",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 841.58,
+      "end": 842.9,
+      "text": "to 1520.",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 843.76,
+      "end": 844.98,
+      "text": "One of the holy trinity",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 844.98,
+      "end": 846.06,
+      "text": "of Renaissance artists,",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 846.46,
+      "end": 847.22,
+      "text": "Raphael combined",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 847.22,
+      "end": 848.18,
+      "text": "the serene grace",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 848.18,
+      "end": 848.76,
+      "text": "of Leonardo",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 848.76,
+      "end": 850.2,
+      "text": "with the dramatic power",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 850.2,
+      "end": 851.14,
+      "text": "of Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 851.72,
+      "end": 853.38,
+      "text": "He perfected his craft",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 853.38,
+      "end": 853.9,
+      "text": "in Florence",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 853.9,
+      "end": 854.82,
+      "text": "before being called",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 854.82,
+      "end": 855.38,
+      "text": "to Rome,",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 855.68,
+      "end": 856.88,
+      "text": "working in the Vatican Palace",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 856.88,
+      "end": 857.74,
+      "text": "at the same time",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 857.74,
+      "end": 859.02,
+      "text": "Michelangelo was laboring",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 859.02,
+      "end": 859.74,
+      "text": "down the hall",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 859.74,
+      "end": 861.04,
+      "text": "on the Sistine ceiling.",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 862.38,
+      "end": 863.84,
+      "text": "Besides his artistic talents,",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 864.18,
+      "end": 865.22,
+      "text": "Raphael charmed everyone",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 865.22,
+      "end": 866.68,
+      "text": "with an easygoing personality",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 866.68,
+      "end": 867.62,
+      "text": "that epitomized",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 867.62,
+      "end": 868.58,
+      "text": "the effortless grace",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 868.58,
+      "end": 869.98,
+      "text": "of the Renaissance man.",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 870.82,
+      "end": 871.92,
+      "text": "He hobnobbed equally",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 871.92,
+      "end": 872.56,
+      "text": "with kings,",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 872.86,
+      "end": 873.16,
+      "text": "popes,",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 873.34,
+      "end": 873.86,
+      "text": "businessmen,",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 874.1,
+      "end": 875.2,
+      "text": "and beautiful ladies.",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 875.2,
+      "end": 877.32,
+      "text": "In his will,",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 877.48,
+      "end": 878.56,
+      "text": "Raphael asked to be buried",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 878.56,
+      "end": 879.56,
+      "text": "here in the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 880.14,
+      "end": 880.82,
+      "text": "Above the tomb",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 880.82,
+      "end": 881.4,
+      "text": "is a statue",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 881.4,
+      "end": 882.72,
+      "text": "of a Madonna and child",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 882.72,
+      "end": 883.84,
+      "text": "done by a fellow artist",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 883.84,
+      "end": 885.46,
+      "text": "that Raphael himself commissioned.",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 886.72,
+      "end": 887.84,
+      "text": "City fathers were glad",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 887.84,
+      "end": 888.68,
+      "text": "to honor the man",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 888.68,
+      "end": 889.62,
+      "text": "who'd done so much",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 889.62,
+      "end": 891.08,
+      "text": "to beautify the city of Rome",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 891.08,
+      "end": 891.68,
+      "text": "and the Vatican",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 891.68,
+      "end": 892.68,
+      "text": "with frescoes,",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 892.82,
+      "end": 893.3,
+      "text": "tapestries,",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 893.64,
+      "end": 894.18,
+      "text": "and paintings.",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 895.24,
+      "end": 895.56,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 896.0,
+      "end": 896.72,
+      "text": "Raphael lies",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 896.72,
+      "end": 897.82,
+      "text": "under the very dome",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 897.82,
+      "end": 898.78,
+      "text": "he used to sketch",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 898.78,
+      "end": 900.36,
+      "text": "for its perfect dimensions.",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 901.32,
+      "end": 902.52,
+      "text": "The Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 902.52,
+      "end": 904.02,
+      "text": "also contains tombs",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 904.02,
+      "end": 905.18,
+      "text": "of Italian royalty.",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 906.08,
+      "end": 906.7,
+      "text": "We'll start",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 906.7,
+      "end": 907.74,
+      "text": "with the first king",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 907.74,
+      "end": 909.6,
+      "text": "of the modern Italian nation.",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 910.24,
+      "end": 910.72,
+      "text": "He's buried",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 910.72,
+      "end": 911.82,
+      "text": "on the opposite side",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 911.82,
+      "end": 912.64,
+      "text": "of the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 912.64,
+      "end": 914.06,
+      "text": "from the tomb of Raphael.",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 914.58,
+      "end": 914.98,
+      "text": "So,",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 915.12,
+      "end": 915.72,
+      "text": "start heading",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 915.72,
+      "end": 916.82,
+      "text": "across the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 917.2,
+      "end": 918.04,
+      "text": "walking beneath",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 918.04,
+      "end": 919.42,
+      "text": "the oculus of the dome",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 919.42,
+      "end": 920.72,
+      "text": "to the opposite side.",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 921.48,
+      "end": 922.5,
+      "text": "As you walk,",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 922.9,
+      "end": 924.0,
+      "text": "think of how this building",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 924.0,
+      "end": 924.92,
+      "text": "has been a temple",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 924.92,
+      "end": 926.3,
+      "text": "honoring the pagan gods,",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 926.82,
+      "end": 927.74,
+      "text": "a church honoring",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 927.74,
+      "end": 928.32,
+      "text": "the saints,",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 928.64,
+      "end": 929.6,
+      "text": "and now serves",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 929.6,
+      "end": 930.08,
+      "text": "to honor",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 930.08,
+      "end": 931.14,
+      "text": "the secular saints",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 931.14,
+      "end": 931.8,
+      "text": "of the arts",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 931.8,
+      "end": 933.42,
+      "text": "and the Italian nation.",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 933.42,
+      "end": 935.1,
+      "text": "Soon,",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 935.3,
+      "end": 936.32,
+      "text": "you reach the tomb",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 936.32,
+      "end": 938.42,
+      "text": "of Victor Emmanuel II.",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 943.42,
+      "end": 945.0,
+      "text": "Tombs of Italy's Kings",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 945.0,
+      "end": 947.02,
+      "text": "Victor Emmanuel II",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 947.02,
+      "end": 949.6,
+      "text": "The Roman eagle",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 949.6,
+      "end": 950.68,
+      "text": "and the inscription",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 950.68,
+      "end": 952.16,
+      "text": "Padre della Patria,",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 952.68,
+      "end": 953.62,
+      "text": "father of his country,",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 954.16,
+      "end": 954.84,
+      "text": "announces that",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 954.84,
+      "end": 956.6,
+      "text": "King Victor Emmanuel II",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 956.6,
+      "end": 957.82,
+      "text": "was the leader of Italy",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 957.82,
+      "end": 958.56,
+      "text": "when it united",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 958.56,
+      "end": 959.82,
+      "text": "in 1870.",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 960.52,
+      "end": 961.56,
+      "text": "In the mid-1800s,",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 962.56,
+      "end": 963.32,
+      "text": "Italy was divided",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 963.32,
+      "end": 963.98,
+      "text": "into a number",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 963.98,
+      "end": 964.94,
+      "text": "of separate states",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 964.94,
+      "end": 966.4,
+      "text": "ruled by foreign powers.",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 967.46,
+      "end": 968.08,
+      "text": "Victor Emmanuel,",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 968.32,
+      "end": 969.28,
+      "text": "as head of the small",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 969.28,
+      "end": 970.44,
+      "text": "northern Italian province",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 970.44,
+      "end": 971.14,
+      "text": "of Piedmont,",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 971.4,
+      "end": 972.26,
+      "text": "was the only",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 972.26,
+      "end": 973.46,
+      "text": "Italian-blooded king.",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 973.46,
+      "end": 973.5,
+      "text": "King.",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 974.32,
+      "end": 974.98,
+      "text": "His family,",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 975.2,
+      "end": 975.8,
+      "text": "the Savoys,",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 976.08,
+      "end": 976.92,
+      "text": "were one of Europe's",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 976.92,
+      "end": 978.12,
+      "text": "oldest royal families",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 978.12,
+      "end": 979.62,
+      "text": "dating from the 10th century.",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 980.54,
+      "end": 981.76,
+      "text": "As the Italian nationalists",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 981.76,
+      "end": 982.38,
+      "text": "rose up,",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 982.7,
+      "end": 983.3,
+      "text": "Victor Emmanuel",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 983.3,
+      "end": 984.8,
+      "text": "became the rallying point.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 985.62,
+      "end": 986.32,
+      "text": "They drove out",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 986.32,
+      "end": 987.08,
+      "text": "the foreign rulers",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 987.08,
+      "end": 987.78,
+      "text": "and made Italy",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 987.78,
+      "end": 989.12,
+      "text": "a parliamentary democracy",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 989.12,
+      "end": 990.24,
+      "text": "with Victor Emmanuel",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 990.24,
+      "end": 991.76,
+      "text": "as the symbolic head.",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 992.96,
+      "end": 993.5,
+      "text": "If you've been",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 993.5,
+      "end": 994.5,
+      "text": "to Piazza Venezia,",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 994.86,
+      "end": 995.4,
+      "text": "the huge,",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 995.48,
+      "end": 996.48,
+      "text": "white Victor Emmanuel",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 996.48,
+      "end": 997.62,
+      "text": "monument is dedicated",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 997.62,
+      "end": 998.24,
+      "text": "to him",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 998.24,
+      "end": 999.56,
+      "text": "and to modern Italy.",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1000.44,
+      "end": 1002.06,
+      "text": "When Victor Emmanuel died,",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1002.16,
+      "end": 1003.24,
+      "text": "his son became king.",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1004.18,
+      "end": 1005.3,
+      "text": "His son was",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1005.3,
+      "end": 1006.16,
+      "text": "Umberto I.",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1006.94,
+      "end": 1007.54,
+      "text": "He's buried",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1007.54,
+      "end": 1008.62,
+      "text": "on the opposite side",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1008.62,
+      "end": 1009.32,
+      "text": "of the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1009.62,
+      "end": 1010.76,
+      "text": "back near Raphael.",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1011.36,
+      "end": 1013.04,
+      "text": "So recross the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1013.04,
+      "end": 1014.12,
+      "text": "to get a closer look.",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1014.72,
+      "end": 1015.8,
+      "text": "His burial spot",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1015.8,
+      "end": 1016.44,
+      "text": "is marked",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1016.44,
+      "end": 1017.18,
+      "text": "with a monument",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1017.18,
+      "end": 1018.74,
+      "text": "made of porphyry marble.",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1019.4,
+      "end": 1020.62,
+      "text": "It's the color purple,",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1021.04,
+      "end": 1021.74,
+      "text": "which has long",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1021.74,
+      "end": 1022.64,
+      "text": "symbolized royalty.",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1023.46,
+      "end": 1024.04,
+      "text": "The monument",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1024.04,
+      "end": 1024.72,
+      "text": "is topped",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1024.72,
+      "end": 1026.18,
+      "text": "with a ceremonial crown",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1026.18,
+      "end": 1027.06,
+      "text": "sitting atop",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1027.06,
+      "end": 1027.94,
+      "text": "a stone pillow.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1033.46,
+      "end": 1037.28,
+      "text": "The tomb of Umberto I.",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1038.78,
+      "end": 1039.7,
+      "text": "Umberto ruled",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1039.7,
+      "end": 1040.28,
+      "text": "during a time",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1040.28,
+      "end": 1041.64,
+      "text": "of great social change",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1041.64,
+      "end": 1042.48,
+      "text": "as Italy was making",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1042.48,
+      "end": 1043.16,
+      "text": "the transition",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1043.16,
+      "end": 1044.5,
+      "text": "from rural feudalism",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1044.5,
+      "end": 1045.14,
+      "text": "to being",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1045.14,
+      "end": 1046.56,
+      "text": "an industrial democracy.",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1047.64,
+      "end": 1048.24,
+      "text": "Beneath the tomb",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1048.24,
+      "end": 1048.82,
+      "text": "of Umberto",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1048.82,
+      "end": 1049.98,
+      "text": "lies his queen",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1049.98,
+      "end": 1050.94,
+      "text": "and first cousin,",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1051.34,
+      "end": 1051.78,
+      "text": "Margarita.",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1052.78,
+      "end": 1053.76,
+      "text": "Her sense of fashion",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1053.76,
+      "end": 1054.84,
+      "text": "and extravagant",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1054.84,
+      "end": 1055.68,
+      "text": "collection of pearls",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1055.68,
+      "end": 1056.8,
+      "text": "made her the toast",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1056.8,
+      "end": 1057.72,
+      "text": "of European royalty",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1057.72,
+      "end": 1058.9,
+      "text": "and the bane",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1058.9,
+      "end": 1059.8,
+      "text": "of Italian liberals.",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1061.14,
+      "end": 1062.26,
+      "text": "Margarita is best known",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1062.26,
+      "end": 1062.9,
+      "text": "as the person",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1062.9,
+      "end": 1063.86,
+      "text": "for whom the classic",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1063.86,
+      "end": 1064.76,
+      "text": "pizza margarita",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1064.76,
+      "end": 1066.22,
+      "text": "was named in 1889.",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1066.88,
+      "end": 1067.74,
+      "text": "With green basil,",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1068.16,
+      "end": 1068.8,
+      "text": "white mozzarella,",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1069.12,
+      "end": 1070.3,
+      "text": "and red tomato sauce,",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1070.6,
+      "end": 1071.26,
+      "text": "it's the colors",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1071.26,
+      "end": 1072.66,
+      "text": "of the Italian flag.",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1073.72,
+      "end": 1074.78,
+      "text": "Though great patriots,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1075.14,
+      "end": 1076.16,
+      "text": "Margarita and her husband",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1076.16,
+      "end": 1076.66,
+      "text": "were both",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1076.66,
+      "end": 1077.92,
+      "text": "unbending conservatives,",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1078.44,
+      "end": 1079.62,
+      "text": "and Umberto was shot",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1079.62,
+      "end": 1080.4,
+      "text": "by an assassin",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1080.4,
+      "end": 1081.58,
+      "text": "in 1900.",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1083.02,
+      "end": 1084.24,
+      "text": "After Umberto's death,",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1084.32,
+      "end": 1084.94,
+      "text": "Italy was ruled",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1084.94,
+      "end": 1085.68,
+      "text": "by his son",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1085.68,
+      "end": 1086.4,
+      "text": "and grandson.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1087.04,
+      "end": 1087.56,
+      "text": "So why aren't",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1087.56,
+      "end": 1088.18,
+      "text": "they buried here?",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1089.06,
+      "end": 1089.8,
+      "text": "Umberto's son,",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1089.92,
+      "end": 1091.06,
+      "text": "Victor Emmanuel III,",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1091.28,
+      "end": 1092.68,
+      "text": "ruled for 44 years",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1092.68,
+      "end": 1093.82,
+      "text": "but lost favor",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1093.82,
+      "end": 1095.0,
+      "text": "because he collaborated",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1095.0,
+      "end": 1095.86,
+      "text": "with Mussolini",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1095.86,
+      "end": 1096.68,
+      "text": "and the fascists.",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1097.68,
+      "end": 1098.68,
+      "text": "During World War II,",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1098.98,
+      "end": 1099.7,
+      "text": "instead of standing",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1099.7,
+      "end": 1100.38,
+      "text": "by his people,",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1100.66,
+      "end": 1101.68,
+      "text": "the king abandoned Rome",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1101.68,
+      "end": 1102.26,
+      "text": "to the Germans",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1102.26,
+      "end": 1103.06,
+      "text": "and fled.",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1103.86,
+      "end": 1104.44,
+      "text": "After the war,",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1104.54,
+      "end": 1105.26,
+      "text": "the Italians voted",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1105.26,
+      "end": 1105.92,
+      "text": "for a republic",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1105.92,
+      "end": 1106.54,
+      "text": "and proclaimed",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1106.54,
+      "end": 1107.9,
+      "text": "that no male Savoy",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1107.9,
+      "end": 1108.78,
+      "text": "could ever again",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1108.78,
+      "end": 1110.26,
+      "text": "set foot on Italian soil.",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1111.28,
+      "end": 1112.2,
+      "text": "In 2003,",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1112.46,
+      "end": 1113.86,
+      "text": "descendants of the Savoy kings",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1113.86,
+      "end": 1114.68,
+      "text": "were allowed back",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1114.68,
+      "end": 1115.14,
+      "text": "into Italy",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1115.14,
+      "end": 1116.2,
+      "text": "for the first time.",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1116.7,
+      "end": 1117.14,
+      "text": "But they've",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1117.14,
+      "end": 1118.12,
+      "text": "demonstrated a knack",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1118.12,
+      "end": 1119.42,
+      "text": "for bad press relations",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1119.42,
+      "end": 1120.9,
+      "text": "and saying stupid things.",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1121.46,
+      "end": 1122.3,
+      "text": "They still complain",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1122.3,
+      "end": 1123.68,
+      "text": "that Italy owes them money,",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1123.98,
+      "end": 1124.68,
+      "text": "even while living",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1124.68,
+      "end": 1125.64,
+      "text": "in stunning wealth",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1125.64,
+      "end": 1126.2,
+      "text": "in Switzerland.",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1127.44,
+      "end": 1127.92,
+      "text": "Still,",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1128.02,
+      "end": 1128.94,
+      "text": "these tombs are a hit",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1128.94,
+      "end": 1130.02,
+      "text": "with Italian royalists",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1130.02,
+      "end": 1131.1,
+      "text": "and social conservatives.",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1131.58,
+      "end": 1132.78,
+      "text": "You may see fresh flowers",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1132.78,
+      "end": 1133.92,
+      "text": "placed here by fans.",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1134.6,
+      "end": 1135.1,
+      "text": "There's often",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1135.1,
+      "end": 1135.94,
+      "text": "a white-gloved guard",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1135.94,
+      "end": 1137.22,
+      "text": "standing by a guest book",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1137.22,
+      "end": 1138.0,
+      "text": "where visitors",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1138.0,
+      "end": 1139.4,
+      "text": "can register their support",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1139.4,
+      "end": 1140.32,
+      "text": "for Italy's",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1140.32,
+      "end": 1141.74,
+      "text": "controversial royal family,",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1142.22,
+      "end": 1142.76,
+      "text": "the Savoys.",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1142.76,
+      "end": 1144.44,
+      "text": "Today,",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1144.6,
+      "end": 1145.84,
+      "text": "this would-be royal family",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1145.84,
+      "end": 1146.24,
+      "text": "of Italy",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1146.24,
+      "end": 1147.4,
+      "text": "is back in the country,",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1147.74,
+      "end": 1148.58,
+      "text": "but nowadays,",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1148.7,
+      "end": 1149.32,
+      "text": "they're known more",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1149.32,
+      "end": 1150.14,
+      "text": "for appearances",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1150.14,
+      "end": 1151.58,
+      "text": "on TV game shows",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1151.58,
+      "end": 1152.78,
+      "text": "than for any serious",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1152.78,
+      "end": 1154.04,
+      "text": "political aspirations",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1154.04,
+      "end": 1155.5,
+      "text": "or relevance.",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1156.5,
+      "end": 1158.12,
+      "text": "You've seen the main sights",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1158.12,
+      "end": 1158.96,
+      "text": "of the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1159.32,
+      "end": 1159.66,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1159.9,
+      "end": 1160.48,
+      "text": "take a chance",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1160.48,
+      "end": 1161.96,
+      "text": "to just stroll around.",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1162.54,
+      "end": 1163.6,
+      "text": "Admire the statues",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1163.6,
+      "end": 1164.4,
+      "text": "and monuments",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1164.4,
+      "end": 1165.82,
+      "text": "while Rick brings us",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1165.82,
+      "end": 1166.34,
+      "text": "up to date",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1166.34,
+      "end": 1167.44,
+      "text": "on how the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1167.44,
+      "end": 1168.14,
+      "text": "has evolved",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1168.14,
+      "end": 1169.14,
+      "text": "over the centuries.",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1174.58,
+      "end": 1176.26,
+      "text": "More Pantheon Sites,",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1176.68,
+      "end": 1177.18,
+      "text": "the legacy",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1177.18,
+      "end": 1178.44,
+      "text": "of the Pantheon.",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1179.52,
+      "end": 1180.66,
+      "text": "As you wander,",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1181.16,
+      "end": 1182.24,
+      "text": "admire the rich decor.",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1182.96,
+      "end": 1183.78,
+      "text": "Enjoy the different",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1183.78,
+      "end": 1184.7,
+      "text": "colors of marble.",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1185.3,
+      "end": 1186.1,
+      "text": "There's a variety",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1186.1,
+      "end": 1186.72,
+      "text": "of columns,",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1187.1,
+      "end": 1187.78,
+      "text": "some round,",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1188.14,
+      "end": 1189.06,
+      "text": "some squarish,",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1189.52,
+      "end": 1190.26,
+      "text": "some fluted,",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1190.72,
+      "end": 1191.9,
+      "text": "most with leafy",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1191.9,
+      "end": 1192.98,
+      "text": "Corinthian capitals.",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1194.08,
+      "end": 1194.94,
+      "text": "As you stroll,",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1195.32,
+      "end": 1196.46,
+      "text": "you'll see statues,",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1196.46,
+      "end": 1197.58,
+      "text": "busts,",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1198.02,
+      "end": 1198.7,
+      "text": "frescoes,",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1199.26,
+      "end": 1199.66,
+      "text": "plaques,",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1200.12,
+      "end": 1200.5,
+      "text": "paintings,",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1201.12,
+      "end": 1202.54,
+      "text": "and golden mosaics.",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1203.02,
+      "end": 1204.04,
+      "text": "These treasures",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1204.04,
+      "end": 1204.9,
+      "text": "memorialize",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1204.9,
+      "end": 1206.62,
+      "text": "2,000 years of history.",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1207.44,
+      "end": 1207.8,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1208.0,
+      "end": 1208.62,
+      "text": "the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1208.62,
+      "end": 1209.34,
+      "text": "got its start",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1209.34,
+      "end": 1210.36,
+      "text": "in ancient times",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1210.36,
+      "end": 1211.34,
+      "text": "as a shrine",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1211.34,
+      "end": 1213.12,
+      "text": "to all of the Roman gods.",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1213.68,
+      "end": 1214.3,
+      "text": "But apparently,",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1214.64,
+      "end": 1215.96,
+      "text": "those thousands of gods",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1215.96,
+      "end": 1217.42,
+      "text": "didn't quite do it",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1217.42,
+      "end": 1218.46,
+      "text": "for the Roman people.",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1219.46,
+      "end": 1220.88,
+      "text": "By the 4th century,",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1221.12,
+      "end": 1221.66,
+      "text": "with the rise",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1221.66,
+      "end": 1223.06,
+      "text": "of a monotheistic religion",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1223.06,
+      "end": 1223.86,
+      "text": "from the East,",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1224.18,
+      "end": 1224.8,
+      "text": "these gods",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1224.8,
+      "end": 1226.42,
+      "text": "were gradually replaced.",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1227.34,
+      "end": 1229.24,
+      "text": "In 312 A.D.,",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1229.24,
+      "end": 1230.22,
+      "text": "Emperor Constantine",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1230.22,
+      "end": 1231.38,
+      "text": "legalized and embraced",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1231.38,
+      "end": 1232.04,
+      "text": "Christianity.",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1232.92,
+      "end": 1233.64,
+      "text": "By 390,",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1233.86,
+      "end": 1234.72,
+      "text": "the Christian god",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1234.72,
+      "end": 1236.2,
+      "text": "was the only legal god",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1236.2,
+      "end": 1236.76,
+      "text": "in Rome.",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1237.7,
+      "end": 1238.32,
+      "text": "The Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1238.32,
+      "end": 1239.24,
+      "text": "fell into neglect",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1239.24,
+      "end": 1240.0,
+      "text": "and disrepair",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1240.0,
+      "end": 1241.06,
+      "text": "as the empire crumbled.",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1242.02,
+      "end": 1242.5,
+      "text": "When the city",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1242.5,
+      "end": 1243.0,
+      "text": "was looted",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1243.0,
+      "end": 1243.82,
+      "text": "and vandalized",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1243.82,
+      "end": 1244.7,
+      "text": "by barbarians,",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1245.0,
+      "end": 1246.32,
+      "text": "some of the exterior marble",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1246.32,
+      "end": 1247.2,
+      "text": "was carried off,",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1247.48,
+      "end": 1248.68,
+      "text": "but the building itself",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1248.68,
+      "end": 1249.7,
+      "text": "remained intact.",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1250.7,
+      "end": 1251.72,
+      "text": "In 609,",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1251.92,
+      "end": 1252.56,
+      "text": "the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1252.56,
+      "end": 1252.98,
+      "text": "was saved",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1252.98,
+      "end": 1254.56,
+      "text": "from architectural cannibalism",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1254.56,
+      "end": 1255.12,
+      "text": "when it became",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1255.12,
+      "end": 1255.98,
+      "text": "a Christian church,",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1256.52,
+      "end": 1257.66,
+      "text": "from all the gods",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1257.66,
+      "end": 1259.32,
+      "text": "to all the martyrs.",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1260.12,
+      "end": 1261.26,
+      "text": "The big statue",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1261.26,
+      "end": 1261.78,
+      "text": "of Jupiter",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1261.78,
+      "end": 1262.52,
+      "text": "was replaced",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1262.52,
+      "end": 1263.54,
+      "text": "by the Virgin Mary,",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1263.94,
+      "end": 1264.94,
+      "text": "ensuring its upkeep",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1264.94,
+      "end": 1266.26,
+      "text": "right through the Dark Ages.",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1267.12,
+      "end": 1268.82,
+      "text": "The only major destruction",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1268.82,
+      "end": 1270.0,
+      "text": "came during the Renaissance",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1270.0,
+      "end": 1270.74,
+      "text": "when a pope",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1270.74,
+      "end": 1271.88,
+      "text": "took the bronze plating",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1271.88,
+      "end": 1272.58,
+      "text": "from the ceiling",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1272.58,
+      "end": 1273.42,
+      "text": "of the entry porch",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1273.42,
+      "end": 1274.44,
+      "text": "and melted it down.",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1275.22,
+      "end": 1276.3,
+      "text": "If you want to see it today,",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1276.56,
+      "end": 1277.08,
+      "text": "you'll have to go",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1277.08,
+      "end": 1277.92,
+      "text": "to St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1278.18,
+      "end": 1278.88,
+      "text": "since some of it",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1278.88,
+      "end": 1279.66,
+      "text": "was used to build",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1279.66,
+      "end": 1281.04,
+      "text": "the huge bronze canopy",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1281.04,
+      "end": 1282.02,
+      "text": "over the altar.",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1283.48,
+      "end": 1284.84,
+      "text": "Also in Renaissance times,",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1285.2,
+      "end": 1286.4,
+      "text": "Raphael oversaw",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1286.4,
+      "end": 1286.98,
+      "text": "a renovation",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1286.98,
+      "end": 1287.92,
+      "text": "of this building.",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1288.86,
+      "end": 1289.94,
+      "text": "A few centuries later,",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1290.04,
+      "end": 1290.62,
+      "text": "the Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1290.62,
+      "end": 1292.32,
+      "text": "became the final resting spot",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1292.32,
+      "end": 1293.78,
+      "text": "of the Italian kings",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1293.78,
+      "end": 1294.78,
+      "text": "who first ruled",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1294.78,
+      "end": 1295.58,
+      "text": "modern Italy.",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1296.42,
+      "end": 1297.34,
+      "text": "And these days,",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1297.74,
+      "end": 1298.7,
+      "text": "visitors from around",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1298.7,
+      "end": 1299.18,
+      "text": "the world",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1299.18,
+      "end": 1300.04,
+      "text": "pack the place",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1300.04,
+      "end": 1300.64,
+      "text": "to remember",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1300.64,
+      "end": 1301.44,
+      "text": "the greatness",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1301.44,
+      "end": 1302.98,
+      "text": "of classical Rome.",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1304.04,
+      "end": 1305.1,
+      "text": "The Pantheon",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1305.1,
+      "end": 1306.58,
+      "text": "is the only ancient building",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1306.58,
+      "end": 1306.96,
+      "text": "in Rome",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1306.96,
+      "end": 1308.28,
+      "text": "continuously used",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1308.28,
+      "end": 1309.34,
+      "text": "since its construction.",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1310.26,
+      "end": 1311.34,
+      "text": "The year 2009",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1311.34,
+      "end": 1312.52,
+      "text": "marked the building's",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1312.52,
+      "end": 1314.02,
+      "text": "1400th anniversary",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1314.02,
+      "end": 1314.94,
+      "text": "as a church.",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1315.58,
+      "end": 1316.46,
+      "text": "It's still a place",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1316.46,
+      "end": 1317.2,
+      "text": "where young couples",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1317.2,
+      "end": 1317.76,
+      "text": "get married",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1317.76,
+      "end": 1318.8,
+      "text": "and where Romans",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1318.8,
+      "end": 1319.54,
+      "text": "attend Mass",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1319.54,
+      "end": 1320.84,
+      "text": "to gaze up into the dome",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1320.84,
+      "end": 1321.9,
+      "text": "and commune with Heaven.",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1322.9,
+      "end": 1323.72,
+      "text": "If the sun's out",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1323.72,
+      "end": 1324.4,
+      "text": "during your visit,",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1324.76,
+      "end": 1325.28,
+      "text": "don't leave",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1325.28,
+      "end": 1326.12,
+      "text": "without checking out",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1326.12,
+      "end": 1327.96,
+      "text": "one final timeless site.",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1328.7,
+      "end": 1329.74,
+      "text": "The Pantheon contains",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1329.74,
+      "end": 1330.78,
+      "text": "the world's greatest",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1330.78,
+      "end": 1331.48,
+      "text": "Roman column.",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1332.06,
+      "end": 1332.68,
+      "text": "There it is,",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1333.18,
+      "end": 1334.16,
+      "text": "the pillar of light",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1334.16,
+      "end": 1335.68,
+      "text": "shining through the oculus,",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1336.18,
+      "end": 1337.26,
+      "text": "spanning the entire",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1337.26,
+      "end": 1338.92,
+      "text": "142 feet",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1338.92,
+      "end": 1340.04,
+      "text": "from Heaven",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1340.04,
+      "end": 1341.3,
+      "text": "to Earth.",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1343.14,
+      "end": 1344.54,
+      "text": "We hope you've enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1344.54,
+      "end": 1345.7,
+      "text": "this slice of Rome.",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1346.2,
+      "end": 1347.6,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1347.7,
+      "end": 1348.88,
+      "text": "the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1349.48,
+      "end": 1350.34,
+      "text": "If you're planning",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1350.34,
+      "end": 1351.08,
+      "text": "more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1351.34,
+      "end": 1352.96,
+      "text": "we have lots of audio tours",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1352.96,
+      "end": 1353.9,
+      "text": "available for Rome,",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1354.24,
+      "end": 1354.7,
+      "text": "including",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1354.7,
+      "end": 1356.26,
+      "text": "a walk through the heart of Rome,",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1356.66,
+      "end": 1357.38,
+      "text": "the Colosseum,",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1357.76,
+      "end": 1358.5,
+      "text": "the Roman Forum,",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1358.78,
+      "end": 1359.44,
+      "text": "the Pantheon,",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1359.78,
+      "end": 1360.5,
+      "text": "St. Peter's,",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1360.72,
+      "end": 1361.76,
+      "text": "the Vatican Museums,",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1361.76,
+      "end": 1362.68,
+      "text": "and Sistine Chapel,",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1363.02,
+      "end": 1364.04,
+      "text": "as well as walks",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1364.04,
+      "end": 1364.92,
+      "text": "through Trastevere,",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1365.32,
+      "end": 1366.08,
+      "text": "the Jewish ghetto,",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1366.32,
+      "end": 1367.38,
+      "text": "and the remains",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1367.38,
+      "end": 1369.5,
+      "text": "of Ostia and Pompeii.",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1369.66,
+      "end": 1370.86,
+      "text": "In one day?",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1371.1,
+      "end": 1371.58,
+      "text": "No.",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1372.52,
+      "end": 1373.04,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1373.18,
+      "end": 1374.22,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1374.22,
+      "end": 1375.06,
+      "text": "from the Rick Steves'",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1375.22,
+      "end": 1375.94,
+      "text": "Rome Guidebook",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1375.94,
+      "end": 1376.86,
+      "text": "by Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1376.86,
+      "end": 1378.08,
+      "text": "and Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1378.46,
+      "end": 1379.3,
+      "text": "For more details",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1379.3,
+      "end": 1379.96,
+      "text": "on eating,",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1380.22,
+      "end": 1380.52,
+      "text": "sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1380.66,
+      "end": 1381.64,
+      "text": "and sightseeing in Rome,",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1381.98,
+      "end": 1383.26,
+      "text": "refer to the latest edition",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1383.26,
+      "end": 1384.14,
+      "text": "of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1384.14,
+      "end": 1386.04,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1386.04,
+      "end": 1386.96,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1387.38,
+      "end": 1388.44,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1388.44,
+      "end": 1389.76,
+      "text": "about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1390.06,
+      "end": 1390.6,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1390.8,
+      "end": 1391.54,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1391.94,
+      "end": 1392.88,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1392.88,
+      "end": 1394.74,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1395.34,
+      "end": 1396.42,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1396.42,
+      "end": 1398.48,
+      "text": "by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1399.06,
+      "end": 1399.46,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1400.02,
+      "end": 1400.34,
+      "text": "Ciao.",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1400.66,
+      "end": 1402.08,
+      "text": "And bon viaggio.",
+      "chapter": null
+    }
+  ]
+}

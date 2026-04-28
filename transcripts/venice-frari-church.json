@@ -1,0 +1,6336 @@
+{
+  "source": "venice-frari-church [venice-frari-church].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "venice-frari-church",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/venice-frari-church.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.56,
+      "end": 1.92,
+      "text": "The Frari Church.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 3.46,
+      "end": 4.82,
+      "text": "Venice's Church of the Frari,",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 4.92,
+      "end": 6.66,
+      "text": "or Brothers of the Franciscan Order,",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 6.92,
+      "end": 8.54,
+      "text": "is filled with art that captures",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 8.54,
+      "end": 11.16,
+      "text": "the Franciscan love of man and nature.",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 12.6,
+      "end": 13.96,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 14.48,
+      "end": 15.8,
+      "text": "Thanks for joining me on a walk",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 15.8,
+      "end": 17.92,
+      "text": "through one of Venice's most underappreciated",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 17.92,
+      "end": 19.26,
+      "text": "and out-of-the-way sites.",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 20.06,
+      "end": 22.68,
+      "text": "We'll see altarpieces by Venice's great painters",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 22.68,
+      "end": 25.42,
+      "text": "highlighting the Virgin Mary in her various aspects,",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 25.82,
+      "end": 28.74,
+      "text": "youthful, meditative, iconic, and fully human.",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 29.56,
+      "end": 31.42,
+      "text": "We'll also see the tombs of artists,",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 31.9,
+      "end": 32.9,
+      "text": "a Donatello statue,",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 33.3,
+      "end": 35.9,
+      "text": "and the spacious architecture of the church itself.",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 37.02,
+      "end": 38.02,
+      "text": "For many travelers,",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 38.22,
+      "end": 41.82,
+      "text": "the Frari offers the best art appreciation experience in Venice",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 41.82,
+      "end": 44.6,
+      "text": "because so much of its great art is in situ,",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 45.04,
+      "end": 46.62,
+      "text": "right where it was designed to be seen,",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 46.62,
+      "end": 48.24,
+      "text": "rather than hanging in museums.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 49.3,
+      "end": 51.26,
+      "text": "Allow about an hour for your visit",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 51.26,
+      "end": 53.9,
+      "text": "at this church that celebrates the glory of God",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 53.9,
+      "end": 56.78,
+      "text": "with art that celebrates the created world.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 58.74,
+      "end": 65.18,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 65.54,
+      "end": 68.08,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 68.56,
+      "end": 69.32,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 69.6,
+      "end": 70.1,
+      "text": "Hi, Rick.",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 70.66,
+      "end": 72.48,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 72.48,
+      "end": 74.6,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 75.02,
+      "end": 79.08,
+      "text": "And my first tip is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 79.52,
+      "end": 82.46,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 82.88,
+      "end": 84.9,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 84.9,
+      "end": 86.02,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 86.62,
+      "end": 88.74,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 88.98,
+      "end": 90.5,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 91.06,
+      "end": 94.12,
+      "text": "There's also tips on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 94.12,
+      "end": 95.74,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 96.26,
+      "end": 96.58,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 96.82,
+      "end": 98.72,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 98.72,
+      "end": 101.66,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 101.66,
+      "end": 102.62,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 102.84,
+      "end": 103.44,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 104.08,
+      "end": 104.66,
+      "text": "And then...",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 105.5,
+      "end": 107.12,
+      "text": "Let the tour begin!",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 107.12,
+      "end": 111.46,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 112.7,
+      "end": 115.28,
+      "text": "The hardest part of visiting the Frari",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 115.28,
+      "end": 116.92,
+      "text": "is simply finding the place.",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 117.56,
+      "end": 119.72,
+      "text": "It's on the west side of the Grand Canal,",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 120.26,
+      "end": 123.14,
+      "text": "a 10-minute walk from the San Tomas Vaporetto stop,",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 123.48,
+      "end": 126.1,
+      "text": "or about 25 minutes from the Rialto Bridge.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 126.76,
+      "end": 128.08,
+      "text": "Don't be afraid to ask locals.",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 128.7,
+      "end": 130.48,
+      "text": "Dove la Chiesa di Frari?",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 130.76,
+      "end": 132.6,
+      "text": "That means, where's the Frari Church?",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 132.6,
+      "end": 134.56,
+      "text": "From the outside,",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 134.76,
+      "end": 136.58,
+      "text": "the church, made of plain brown brick",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 136.58,
+      "end": 138.38,
+      "text": "and wedged into a tiny square,",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 138.7,
+      "end": 139.76,
+      "text": "is not very impressive.",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 140.44,
+      "end": 142.36,
+      "text": "True, but it's about the only Gothic church",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 142.36,
+      "end": 143.32,
+      "text": "you'll tour in Venice.",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 143.96,
+      "end": 145.36,
+      "text": "Since Venice's spongy ground",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 145.36,
+      "end": 147.44,
+      "text": "could never support a real stone Gothic church,",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 147.66,
+      "end": 148.8,
+      "text": "like those you'd find in France,",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 149.0,
+      "end": 151.64,
+      "text": "the Frari is made of light and flexible brick.",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 152.4,
+      "end": 154.78,
+      "text": "The white limestone foundation you can see",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 154.78,
+      "end": 157.02,
+      "text": "insulates the building from the wet soil.",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 157.98,
+      "end": 158.9,
+      "text": "Enter the church,",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 159.32,
+      "end": 160.04,
+      "text": "buy your tickets,",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 160.04,
+      "end": 162.02,
+      "text": "and spill out into the nave,",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 162.16,
+      "end": 164.08,
+      "text": "or long central hall of the church.",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 164.84,
+      "end": 166.6,
+      "text": "Before we approach the main altar,",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 167.16,
+      "end": 168.2,
+      "text": "stroll around the nave",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 168.2,
+      "end": 169.88,
+      "text": "and just take it all in,",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 170.1,
+      "end": 171.98,
+      "text": "while Rick introduces the place.",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 179.06,
+      "end": 180.1,
+      "text": "The nave.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 181.02,
+      "end": 183.44,
+      "text": "This simple, spacious, well-lit church",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 183.44,
+      "end": 185.12,
+      "text": "is truly a remarkable sight",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 185.12,
+      "end": 187.86,
+      "text": "in a city otherwise crammed with exotic frou-frou.",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 187.86,
+      "end": 190.38,
+      "text": "It's 110 yards long,",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 190.76,
+      "end": 192.48,
+      "text": "built with rough wood crossbeams,",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 192.64,
+      "end": 195.18,
+      "text": "and decorated with a plain red-and-white color scheme.",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 196.2,
+      "end": 197.38,
+      "text": "The pointed arches mark it",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 197.38,
+      "end": 199.32,
+      "text": "as one of Venice's rare Gothic churches.",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 200.24,
+      "end": 201.9,
+      "text": "The church was built over two centuries,",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 202.06,
+      "end": 204.64,
+      "text": "roughly from 1250 to 1443,",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 205.0,
+      "end": 207.24,
+      "text": "and was dedicated in 1492.",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 208.36,
+      "end": 210.34,
+      "text": "Traditionally, churches in Venice were cross-shaped,",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 210.6,
+      "end": 212.92,
+      "text": "but since the Franciscans were an international order,",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 213.2,
+      "end": 214.82,
+      "text": "they weren't limited to Venetian tastes.",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 214.82,
+      "end": 217.34,
+      "text": "This new T-shaped footprint",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 217.34,
+      "end": 219.24,
+      "text": "featured a long, lofty nave,",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 219.6,
+      "end": 220.36,
+      "text": "flooded with light,",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 220.66,
+      "end": 222.38,
+      "text": "and ideal for large gatherings,",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 222.6,
+      "end": 224.22,
+      "text": "where common people heard sermons.",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 225.34,
+      "end": 227.48,
+      "text": "The church was built by the Franciscan order,",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 227.72,
+      "end": 228.56,
+      "text": "which arrived in Venice",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 228.56,
+      "end": 230.44,
+      "text": "shortly after the death of the order's founder,",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 230.6,
+      "end": 232.88,
+      "text": "St. Francis of Assisi, in 1226.",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 234.22,
+      "end": 235.58,
+      "text": "Francis had dedicated himself",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 235.58,
+      "end": 237.48,
+      "text": "to a non-materialist lifestyle,",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 237.9,
+      "end": 239.02,
+      "text": "part of a reform movement",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 239.02,
+      "end": 241.36,
+      "text": "that spread across Europe in the early 1200s.",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 241.36,
+      "end": 245.22,
+      "text": "The church hierarchy in Rome felt distant and corrupt,",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 245.56,
+      "end": 247.42,
+      "text": "and there was a hunger for religious teaching",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 247.42,
+      "end": 249.32,
+      "text": "that connected with everyday people.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 250.24,
+      "end": 252.16,
+      "text": "While some of these movements were dubbed heretical,",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 252.5,
+      "end": 255.0,
+      "text": "the Franciscans eventually earned the church's blessing.",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 256.0,
+      "end": 257.92,
+      "text": "The humanistic spirit of Francis",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 257.92,
+      "end": 260.6,
+      "text": "warms both the church and the art that decorates it.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 261.22,
+      "end": 262.82,
+      "text": "Francis loved all of creation,",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 263.16,
+      "end": 264.52,
+      "text": "nature, as well as man,",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 264.72,
+      "end": 266.82,
+      "text": "and this later inspired Renaissance painters",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 266.82,
+      "end": 268.98,
+      "text": "to capture the beauty of the physical world",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 268.98,
+      "end": 270.14,
+      "text": "and human emotions,",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 270.58,
+      "end": 273.48,
+      "text": "showing worshipers the glory of God in human terms.",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 274.54,
+      "end": 275.7,
+      "text": "Nowhere is this more clear",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 275.7,
+      "end": 277.76,
+      "text": "than in the painting over the main altar.",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 278.56,
+      "end": 280.18,
+      "text": "As worshipers enter the church",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 280.18,
+      "end": 281.62,
+      "text": "and look down the long nave,",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 281.82,
+      "end": 282.98,
+      "text": "the sight that greets them,",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 283.32,
+      "end": 285.02,
+      "text": "framed by the arch of the choir entrance,",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 285.02,
+      "end": 287.1,
+      "text": "is Titian's altarpiece.",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 288.34,
+      "end": 289.3,
+      "text": "Approach the altar,",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 289.68,
+      "end": 290.84,
+      "text": "passing through the choir,",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 291.0,
+      "end": 293.0,
+      "text": "the wooden area in the center of the nave.",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 293.98,
+      "end": 295.1,
+      "text": "Structures like this",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 295.1,
+      "end": 297.08,
+      "text": "allowed friars to hold smaller,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 297.26,
+      "end": 298.28,
+      "text": "more intimate services.",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 299.5,
+      "end": 301.16,
+      "text": "Notice the organs on either side.",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 301.88,
+      "end": 304.12,
+      "text": "And check out the fine carved wooden inlay",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 304.12,
+      "end": 305.2,
+      "text": "above the choir chairs,",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 305.56,
+      "end": 307.04,
+      "text": "showing the Renaissance enthusiasm",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 307.04,
+      "end": 309.02,
+      "text": "for Florentine-style 3D.",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 310.44,
+      "end": 312.52,
+      "text": "Surviving choirs such as this are rare.",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 313.16,
+      "end": 314.6,
+      "text": "In response to Luther's challenge,",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 314.96,
+      "end": 316.2,
+      "text": "Counter-Reformation churches",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 316.2,
+      "end": 318.5,
+      "text": "discarded the idea of choirs and altar screens",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 318.5,
+      "end": 321.02,
+      "text": "in order to get priests closer to their flocks.",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 322.06,
+      "end": 323.28,
+      "text": "Turn your attention",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 323.28,
+      "end": 325.28,
+      "text": "to the large, colorful painting",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 325.28,
+      "end": 326.36,
+      "text": "behind the main altar.",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 327.14,
+      "end": 328.18,
+      "text": "Titian's Assumption,",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 328.76,
+      "end": 330.08,
+      "text": "framed by an arch.",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 338.16,
+      "end": 340.68,
+      "text": "Titian's Assumption of Mary, 1518.",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 342.18,
+      "end": 344.64,
+      "text": "Glowing red and gold like a stained-glass window,",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 345.02,
+      "end": 346.46,
+      "text": "this altarpiece sets the tone",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 346.46,
+      "end": 348.5,
+      "text": "of exuberant beauty found in the church.",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 348.5,
+      "end": 351.0,
+      "text": "It shows Mary at the end of her life,",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 351.32,
+      "end": 352.94,
+      "text": "though she looks like she's only 17,",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 353.62,
+      "end": 356.3,
+      "text": "when she was miraculously assumed into heaven.",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 357.2,
+      "end": 359.76,
+      "text": "As cherubs lift her up to meet a Jupiter-like God,",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 360.06,
+      "end": 361.4,
+      "text": "the stunned apostles on earth",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 361.4,
+      "end": 363.54,
+      "text": "reach up to touch the floating bubble of light.",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 364.72,
+      "end": 366.02,
+      "text": "Unveiled in 1518,",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 366.54,
+      "end": 368.18,
+      "text": "the work scandalized of Venice",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 368.18,
+      "end": 370.86,
+      "text": "accustomed to simpler, more subdued church art.",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 371.7,
+      "end": 373.54,
+      "text": "The rich colors, twisting poses,",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 373.86,
+      "end": 375.28,
+      "text": "and mix of saccharine angels",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 375.28,
+      "end": 377.74,
+      "text": "with blue-collar apostles were unheard of.",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 378.74,
+      "end": 379.32,
+      "text": "Most striking,",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 379.7,
+      "end": 381.22,
+      "text": "this virgin is fully human,",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 381.46,
+      "end": 383.04,
+      "text": "not a stiff icon on a throne.",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 383.82,
+      "end": 385.68,
+      "text": "In a burst of youthful innovation,",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 386.16,
+      "end": 389.22,
+      "text": "Titian, who lived from 1488 to 1576,",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 389.7,
+      "end": 391.88,
+      "text": "had rewritten the formula for church art,",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 392.2,
+      "end": 393.5,
+      "text": "hinting at changes to come",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 393.5,
+      "end": 395.24,
+      "text": "with the Mannerist and Baroque styles.",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 396.02,
+      "end": 397.68,
+      "text": "He energized the scene",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 397.68,
+      "end": 399.0,
+      "text": "with a complex composition.",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 399.94,
+      "end": 401.04,
+      "text": "He starts with a circle,",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 401.3,
+      "end": 401.92,
+      "text": "Mary's bubble,",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 402.24,
+      "end": 403.76,
+      "text": "then overlaps that with a triangle.",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 403.76,
+      "end": 405.48,
+      "text": "Draw a line from the apostle",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 405.48,
+      "end": 407.0,
+      "text": "reaching up to Mary's face",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 407.0,
+      "end": 408.4,
+      "text": "and down the other side.",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 409.34,
+      "end": 410.32,
+      "text": "All this is arranged",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 410.32,
+      "end": 412.3,
+      "text": "on three horizontal levels,",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 412.86,
+      "end": 413.5,
+      "text": "God in heaven,",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 414.02,
+      "end": 414.82,
+      "text": "man on earth,",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 415.32,
+      "end": 416.38,
+      "text": "Mary in between.",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 417.54,
+      "end": 417.94,
+      "text": "Together,",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 418.34,
+      "end": 419.62,
+      "text": "these elements draw our eyes",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 419.62,
+      "end": 421.36,
+      "text": "from the swirl of arms and legs",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 421.36,
+      "end": 422.56,
+      "text": "to the painting's focus,",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 422.98,
+      "end": 425.0,
+      "text": "the radiant face of a triumphant Mary,",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 425.44,
+      "end": 427.02,
+      "text": "assumed body and soul,",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 427.36,
+      "end": 427.88,
+      "text": "into heaven.",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 428.76,
+      "end": 429.58,
+      "text": "At first,",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 429.68,
+      "end": 430.96,
+      "text": "the Franciscans were unsure",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 430.96,
+      "end": 432.02,
+      "text": "about Titian's creation.",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 432.02,
+      "end": 434.04,
+      "text": "They thought this teenage Mary",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 434.04,
+      "end": 435.04,
+      "text": "aroused, well,",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 435.36,
+      "end": 437.22,
+      "text": "excitement rather than spirituality.",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 438.52,
+      "end": 440.08,
+      "text": "Only after the Holy Roman Emperor",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 440.08,
+      "end": 441.1,
+      "text": "offered to buy the altar",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 441.1,
+      "end": 441.94,
+      "text": "if they refused,",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 442.22,
+      "end": 443.38,
+      "text": "did the Franciscans agree",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 443.38,
+      "end": 444.26,
+      "text": "to pay Titian.",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 445.08,
+      "end": 446.32,
+      "text": "The official name",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 446.32,
+      "end": 447.32,
+      "text": "of the Frari Church",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 447.32,
+      "end": 450.18,
+      "text": "is Santa Maria Gloriosa di Frari,",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 450.76,
+      "end": 452.52,
+      "text": "dedicated to the glorious St. Mary.",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 453.56,
+      "end": 454.4,
+      "text": "Titian's altarpiece",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 454.4,
+      "end": 455.34,
+      "text": "captures the Madonna",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 455.34,
+      "end": 456.96,
+      "text": "in all her youthful glory.",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 456.96,
+      "end": 459.28,
+      "text": "As you look around,",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 459.4,
+      "end": 460.34,
+      "text": "you'll see that the church",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 460.34,
+      "end": 461.6,
+      "text": "is littered with chapels",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 461.6,
+      "end": 462.4,
+      "text": "and tombs,",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 462.8,
+      "end": 463.48,
+      "text": "made possible",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 463.48,
+      "end": 465.14,
+      "text": "by the generous financial support",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 465.14,
+      "end": 466.4,
+      "text": "of rich people",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 466.4,
+      "end": 468.16,
+      "text": "who donated to the Franciscans",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 468.16,
+      "end": 469.44,
+      "text": "for the good of their souls.",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 470.2,
+      "end": 471.48,
+      "text": "As an added perk,",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 471.68,
+      "end": 473.08,
+      "text": "they often got a tomb-topping",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 473.08,
+      "end": 474.52,
+      "text": "statue of themselves as well.",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 475.48,
+      "end": 476.54,
+      "text": "In the same apse",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 476.54,
+      "end": 477.56,
+      "text": "as Titian's assumption",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 477.56,
+      "end": 479.02,
+      "text": "are marble tombs",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 479.02,
+      "end": 479.98,
+      "text": "lining the walls.",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 480.52,
+      "end": 481.68,
+      "text": "The tomb on the right wall",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 481.68,
+      "end": 483.36,
+      "text": "is of Doge Foscari.",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 483.36,
+      "end": 492.62,
+      "text": "The tomb of Doge Foscari.",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 493.86,
+      "end": 495.48,
+      "text": "In contrast to the poverty",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 495.48,
+      "end": 496.5,
+      "text": "of the Franciscans,",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 496.84,
+      "end": 498.08,
+      "text": "this heavy ornate tomb",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 498.08,
+      "end": 498.94,
+      "text": "marks the peak",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 498.94,
+      "end": 500.38,
+      "text": "of Venice's worldly power.",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 501.16,
+      "end": 502.14,
+      "text": "In 1423,",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 502.64,
+      "end": 504.72,
+      "text": "Doge Foscari assumed control",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 504.72,
+      "end": 505.8,
+      "text": "of Venice's powerful",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 505.8,
+      "end": 506.8,
+      "text": "seafaring empire.",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 507.56,
+      "end": 509.14,
+      "text": "For the next 31 years,",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 509.28,
+      "end": 510.34,
+      "text": "he tried to expand it",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 510.34,
+      "end": 511.42,
+      "text": "farther into the mainland,",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 511.76,
+      "end": 512.42,
+      "text": "battling Milan",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 512.42,
+      "end": 513.32,
+      "text": "in a war of attrition",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 513.32,
+      "end": 514.14,
+      "text": "that swept through",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 514.14,
+      "end": 514.76,
+      "text": "northern Italy.",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 515.76,
+      "end": 516.02,
+      "text": "Meanwhile,",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 516.2,
+      "end": 516.88,
+      "text": "on the unprotected",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 516.88,
+      "end": 517.56,
+      "text": "eastern front,",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 517.92,
+      "end": 519.32,
+      "text": "the Turks took the Christian city",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 519.32,
+      "end": 520.36,
+      "text": "of Constantinople,",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 520.66,
+      "end": 521.34,
+      "text": "today's Istanbul,",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 521.66,
+      "end": 523.34,
+      "text": "and scuttled Venice's trade.",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 524.36,
+      "end": 525.48,
+      "text": "Venice's long slide",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 525.48,
+      "end": 526.78,
+      "text": "into historical oblivion",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 526.78,
+      "end": 527.42,
+      "text": "had begun.",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 528.3,
+      "end": 529.16,
+      "text": "Financially drained,",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 529.3,
+      "end": 530.84,
+      "text": "city fathers forced Foscari",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 530.84,
+      "end": 531.54,
+      "text": "to resign,",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 531.9,
+      "end": 532.86,
+      "text": "turn in his funny hat,",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 533.14,
+      "end": 534.24,
+      "text": "and hand over the keys",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 534.24,
+      "end": 535.36,
+      "text": "to the Doge's palace.",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 536.92,
+      "end": 538.08,
+      "text": "Walk a few steps",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 538.08,
+      "end": 538.64,
+      "text": "to the right",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 538.64,
+      "end": 539.76,
+      "text": "to the first chapel",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 539.76,
+      "end": 540.9,
+      "text": "to the right of the altar,",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 540.9,
+      "end": 542.14,
+      "text": "where you'll find",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 542.14,
+      "end": 544.2,
+      "text": "a life-size wooden statue",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 544.2,
+      "end": 545.7,
+      "text": "of John the Baptist.",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 554.96,
+      "end": 556.42,
+      "text": "Donatello's John the Baptist,",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 556.86,
+      "end": 557.8,
+      "text": "1438.",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 559.54,
+      "end": 560.8,
+      "text": "Emaciated from his breakfast",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 560.8,
+      "end": 561.86,
+      "text": "of bugs and honey",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 561.86,
+      "end": 563.04,
+      "text": "and dressed in animal skins,",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 563.18,
+      "end": 564.12,
+      "text": "the cockeyed prophet",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 564.12,
+      "end": 564.78,
+      "text": "of the desert",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 564.78,
+      "end": 565.74,
+      "text": "freezes in the middle",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 565.74,
+      "end": 566.28,
+      "text": "of a rant",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 566.28,
+      "end": 567.52,
+      "text": "as he spies something",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 567.52,
+      "end": 568.44,
+      "text": "in the distance.",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 568.44,
+      "end": 570.32,
+      "text": "His jaw goes slack,",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 570.64,
+      "end": 571.7,
+      "text": "he twists his face",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 571.7,
+      "end": 572.64,
+      "text": "and raises his hand",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 572.64,
+      "end": 573.74,
+      "text": "to announce the coming of,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 574.3,
+      "end": 575.98,
+      "text": "well, it's either of Christ",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 575.98,
+      "end": 577.24,
+      "text": "or of the Renaissance.",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 578.44,
+      "end": 579.48,
+      "text": "This is a work",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 579.48,
+      "end": 580.22,
+      "text": "by the pioneering",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 580.22,
+      "end": 581.2,
+      "text": "Renaissance sculptor",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 581.2,
+      "end": 581.88,
+      "text": "Donatello.",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 582.92,
+      "end": 584.04,
+      "text": "Florentine expatriates",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 584.04,
+      "end": 584.76,
+      "text": "living in Venice",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 584.76,
+      "end": 585.76,
+      "text": "commissioned their fellow",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 585.76,
+      "end": 586.3,
+      "text": "Florentine",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 586.3,
+      "end": 587.2,
+      "text": "to make this statue",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 587.2,
+      "end": 588.34,
+      "text": "for their local chapel,",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 588.94,
+      "end": 589.72,
+      "text": "and it reflects",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 589.72,
+      "end": 590.84,
+      "text": "Florentine tastes.",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 591.92,
+      "end": 593.04,
+      "text": "The Renaissance began",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 593.04,
+      "end": 593.56,
+      "text": "in Florence",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 593.56,
+      "end": 594.56,
+      "text": "in the 1400s,",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 594.6,
+      "end": 595.28,
+      "text": "where Donatello",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 595.28,
+      "end": 596.64,
+      "text": "created realistic statues",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 596.64,
+      "end": 597.68,
+      "text": "with a full range",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 597.68,
+      "end": 598.5,
+      "text": "of human emotions.",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 599.74,
+      "end": 600.5,
+      "text": "Contrast this",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 600.5,
+      "end": 601.16,
+      "text": "warts-and-all",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 601.16,
+      "end": 601.84,
+      "text": "John the Baptist",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 601.84,
+      "end": 602.58,
+      "text": "with, say,",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 602.82,
+      "end": 604.0,
+      "text": "Titian's Sweet Mary,",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 604.28,
+      "end": 604.84,
+      "text": "and you'll see",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 604.84,
+      "end": 605.3,
+      "text": "the difference",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 605.3,
+      "end": 606.18,
+      "text": "between Venetian",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 606.18,
+      "end": 607.44,
+      "text": "and Florentine art.",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 608.5,
+      "end": 609.18,
+      "text": "Florentine art",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 609.18,
+      "end": 610.64,
+      "text": "was always more sculptural,",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 610.96,
+      "end": 611.72,
+      "text": "even in paintings,",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 611.96,
+      "end": 613.0,
+      "text": "with strong outlines,",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 613.46,
+      "end": 614.08,
+      "text": "muted colors,",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 614.42,
+      "end": 615.48,
+      "text": "and harsh realism.",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 616.48,
+      "end": 617.04,
+      "text": "Venetian art",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 617.04,
+      "end": 617.88,
+      "text": "was painterly,",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 618.16,
+      "end": 618.82,
+      "text": "soft focus,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 619.1,
+      "end": 619.82,
+      "text": "and beautiful",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 619.82,
+      "end": 620.78,
+      "text": "with bright colors.",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 622.4,
+      "end": 623.46,
+      "text": "Continue walking",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 623.46,
+      "end": 624.66,
+      "text": "to the right of the altar,",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 624.66,
+      "end": 626.18,
+      "text": "at the far end",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 626.18,
+      "end": 627.34,
+      "text": "of the right transept,",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 627.6,
+      "end": 628.38,
+      "text": "go through the door",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 628.38,
+      "end": 629.38,
+      "text": "into the sacristy.",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 630.26,
+      "end": 631.5,
+      "text": "You'll come face-to-face",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 631.5,
+      "end": 632.44,
+      "text": "with an elaborate,",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 632.78,
+      "end": 633.68,
+      "text": "reliquary altar",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 633.68,
+      "end": 635.0,
+      "text": "worth a quick look.",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 635.94,
+      "end": 636.64,
+      "text": "Opposite that,",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 636.76,
+      "end": 637.74,
+      "text": "near the entrance door,",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 638.02,
+      "end": 638.74,
+      "text": "is a clock,",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 639.1,
+      "end": 640.06,
+      "text": "intricately carved",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 640.06,
+      "end": 641.72,
+      "text": "from a single piece of wood.",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 642.84,
+      "end": 643.32,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 643.48,
+      "end": 644.5,
+      "text": "approach the far end",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 644.5,
+      "end": 644.98,
+      "text": "of the room",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 644.98,
+      "end": 645.78,
+      "text": "where you'll find",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 645.78,
+      "end": 646.74,
+      "text": "the gold-framed",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 646.74,
+      "end": 647.44,
+      "text": "altarpiece",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 647.44,
+      "end": 648.6,
+      "text": "by Bellini.",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 649.5,
+      "end": 651.04,
+      "text": "The Pesaro family,",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 651.24,
+      "end": 652.04,
+      "text": "who funded much",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 652.04,
+      "end": 652.66,
+      "text": "of the frarie's",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 652.66,
+      "end": 653.84,
+      "text": "construction and decoration,",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 653.84,
+      "end": 655.86,
+      "text": "built this delightful chapel",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 655.86,
+      "end": 657.16,
+      "text": "dominated by",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 657.16,
+      "end": 658.38,
+      "text": "Bellini's masterpiece.",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 665.94,
+      "end": 667.18,
+      "text": "Giovanni Bellini's",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 667.18,
+      "end": 668.18,
+      "text": "Madonna and Child",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 668.18,
+      "end": 669.26,
+      "text": "with Saints and Angels,",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 669.7,
+      "end": 670.52,
+      "text": "1488.",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 672.18,
+      "end": 673.36,
+      "text": "Mary sits on a throne",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 673.36,
+      "end": 674.4,
+      "text": "under a half-dome,",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 674.68,
+      "end": 675.86,
+      "text": "propping up baby Jesus,",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 676.06,
+      "end": 676.86,
+      "text": "who's just learning",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 676.86,
+      "end": 677.38,
+      "text": "to stand.",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 678.26,
+      "end": 679.36,
+      "text": "They're flanked by saints",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 679.36,
+      "end": 680.1,
+      "text": "and serenaded",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 680.1,
+      "end": 681.24,
+      "text": "by musician angels.",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 682.44,
+      "end": 683.22,
+      "text": "Giovanni Bellini,",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 683.22,
+      "end": 684.12,
+      "text": "the father of the",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 684.12,
+      "end": 684.96,
+      "text": "Venetian Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 685.36,
+      "end": 686.46,
+      "text": "painted fake columns",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 686.46,
+      "end": 687.1,
+      "text": "in a dome",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 687.1,
+      "end": 688.46,
+      "text": "to match the real ones",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 688.46,
+      "end": 689.26,
+      "text": "in the gold frame,",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 689.76,
+      "end": 690.48,
+      "text": "making the painting",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 690.48,
+      "end": 691.6,
+      "text": "seem to be an extension",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 691.6,
+      "end": 692.22,
+      "text": "of the room.",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 693.1,
+      "end": 694.04,
+      "text": "He completes the illusion",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 694.04,
+      "end": 695.38,
+      "text": "with glimpses of open sky",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 695.38,
+      "end": 695.96,
+      "text": "in the background.",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 697.24,
+      "end": 697.6,
+      "text": "Next,",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 697.7,
+      "end": 699.02,
+      "text": "he fills the artificial niches",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 699.02,
+      "end": 700.26,
+      "text": "with symmetrically posed,",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 700.5,
+      "end": 701.22,
+      "text": "thoughtful saints.",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 701.8,
+      "end": 702.38,
+      "text": "Left to right",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 702.38,
+      "end": 703.44,
+      "text": "find Saints Nicholas,",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 703.86,
+      "end": 704.14,
+      "text": "Peter,",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 704.46,
+      "end": 704.72,
+      "text": "Mark,",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 705.02,
+      "end": 706.24,
+      "text": "and Sean Connery.",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 706.98,
+      "end": 708.08,
+      "text": "That's Benedict.",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 708.08,
+      "end": 709.62,
+      "text": "Oh, yeah, thanks.",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 710.84,
+      "end": 711.86,
+      "text": "Renaissance humanism",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 711.86,
+      "end": 712.86,
+      "text": "demanded Madonnas",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 712.86,
+      "end": 713.32,
+      "text": "and saints",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 713.32,
+      "end": 714.3,
+      "text": "that were accessible",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 714.3,
+      "end": 715.08,
+      "text": "and human.",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 715.88,
+      "end": 716.6,
+      "text": "Bellini delivers,",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 716.88,
+      "end": 717.62,
+      "text": "but places them",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 717.62,
+      "end": 718.86,
+      "text": "in a physical setting",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 718.86,
+      "end": 719.52,
+      "text": "so beautiful",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 719.52,
+      "end": 720.14,
+      "text": "that it creates",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 720.14,
+      "end": 720.86,
+      "text": "its own mood",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 720.86,
+      "end": 722.0,
+      "text": "of serene holiness.",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 722.96,
+      "end": 723.92,
+      "text": "The scene is lit",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 723.92,
+      "end": 724.6,
+      "text": "from the left,",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 724.74,
+      "end": 725.56,
+      "text": "but no one casts",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 725.56,
+      "end": 726.36,
+      "text": "a harsh shadow.",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 726.94,
+      "end": 727.62,
+      "text": "Mary and the babe",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 727.62,
+      "end": 728.06,
+      "text": "are wrapped",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 728.06,
+      "end": 729.0,
+      "text": "in a glowing aura",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 729.0,
+      "end": 730.08,
+      "text": "of reflected light",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 730.08,
+      "end": 731.2,
+      "text": "from the golden dome.",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 731.9,
+      "end": 732.6,
+      "text": "The beauty",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 732.6,
+      "end": 733.5,
+      "text": "is in the details,",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 733.74,
+      "end": 734.26,
+      "text": "from the writing",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 734.26,
+      "end": 734.82,
+      "text": "in the dome",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 734.82,
+      "end": 736.8,
+      "text": "to the red brocade backdrop,",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 737.3,
+      "end": 738.2,
+      "text": "to the swirls",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 738.2,
+      "end": 739.08,
+      "text": "in the marble steps,",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 739.76,
+      "end": 740.68,
+      "text": "to the angel's",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 740.68,
+      "end": 741.76,
+      "text": "dimpled legs.",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 743.16,
+      "end": 743.86,
+      "text": "Bellini combined",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 743.86,
+      "end": 744.78,
+      "text": "the meditative poses",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 744.78,
+      "end": 746.48,
+      "text": "of the Venetian-Byzantine tradition",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 746.48,
+      "end": 748.04,
+      "text": "with Renaissance innovations.",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 748.88,
+      "end": 749.94,
+      "text": "He pioneered painting",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 749.94,
+      "end": 750.36,
+      "text": "in oil,",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 750.64,
+      "end": 751.34,
+      "text": "using pigments",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 751.34,
+      "end": 752.76,
+      "text": "dissolved in vegetable oil,",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 753.04,
+      "end": 754.86,
+      "text": "rather than medieval tempera",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 754.86,
+      "end": 756.56,
+      "text": "or egg yolk-based paint.",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 757.2,
+      "end": 758.32,
+      "text": "This let him paint",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 758.32,
+      "end": 759.7,
+      "text": "subtler shades of colors",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 759.7,
+      "end": 761.12,
+      "text": "made with successive layers",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 761.12,
+      "end": 761.62,
+      "text": "of paint.",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 762.34,
+      "end": 762.64,
+      "text": "And,",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 762.74,
+      "end": 763.68,
+      "text": "because darker colors",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 763.68,
+      "end": 764.32,
+      "text": "aren't so muddy",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 764.32,
+      "end": 765.26,
+      "text": "when painted in oil,",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 765.54,
+      "end": 766.1,
+      "text": "they pop,",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 766.34,
+      "end": 767.56,
+      "text": "effectively giving the artist",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 767.56,
+      "end": 768.5,
+      "text": "a broader palette.",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 769.7,
+      "end": 770.9,
+      "text": "Bellini virtually invented",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 770.9,
+      "end": 771.4,
+      "text": "the formula",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 771.4,
+      "end": 772.52,
+      "text": "for Venetian-Renaissance",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 772.52,
+      "end": 773.26,
+      "text": "altarpieces.",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 774.32,
+      "end": 775.4,
+      "text": "This type is called",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 775.4,
+      "end": 776.82,
+      "text": "a sacred conversation,",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 777.3,
+      "end": 778.16,
+      "text": "where Mary is placed",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 778.16,
+      "end": 779.02,
+      "text": "together with saints",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 779.02,
+      "end": 780.46,
+      "text": "from different historical eras",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 780.46,
+      "end": 781.66,
+      "text": "in a mythical dialogue.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 782.62,
+      "end": 783.3,
+      "text": "As we've seen,",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 783.62,
+      "end": 784.88,
+      "text": "Bellini's iconic formula",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 784.88,
+      "end": 785.8,
+      "text": "would later be broken",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 785.8,
+      "end": 786.7,
+      "text": "by his brash",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 786.7,
+      "end": 787.8,
+      "text": "and precocious pupil,",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 788.2,
+      "end": 788.48,
+      "text": "Titian.",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 789.5,
+      "end": 790.1,
+      "text": "Now,",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 790.28,
+      "end": 791.04,
+      "text": "head for the room",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 791.04,
+      "end": 792.26,
+      "text": "adjoining the sacristy",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 792.26,
+      "end": 793.56,
+      "text": "and find a painting",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 793.56,
+      "end": 794.32,
+      "text": "in the shape",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 794.32,
+      "end": 795.92,
+      "text": "of a pointed Gothic arch.",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 796.8,
+      "end": 797.72,
+      "text": "If Titian broke",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 797.72,
+      "end": 798.8,
+      "text": "Bellini's mold,",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 799.3,
+      "end": 800.52,
+      "text": "Bellini broke the mold",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 800.52,
+      "end": 801.46,
+      "text": "of altarpieces",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 801.46,
+      "end": 802.5,
+      "text": "he'd inherited",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 802.5,
+      "end": 804.02,
+      "text": "from earlier Venetians.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 804.02,
+      "end": 813.92,
+      "text": "Paolo Venetiano,",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 814.38,
+      "end": 815.42,
+      "text": "Madonna and Child",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 815.42,
+      "end": 816.78,
+      "text": "with Doge Dandolo,",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 817.42,
+      "end": 819.24,
+      "text": "from circa 1339.",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 820.84,
+      "end": 822.14,
+      "text": "Bellini's Byzantine roots",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 822.14,
+      "end": 822.7,
+      "text": "can be traced",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 822.7,
+      "end": 824.16,
+      "text": "to the first real name artist",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 824.16,
+      "end": 824.66,
+      "text": "in Venice,",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 825.06,
+      "end": 826.04,
+      "text": "the man who helped shape",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 826.04,
+      "end": 827.54,
+      "text": "the distinct Venetian style,",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 827.9,
+      "end": 829.0,
+      "text": "Paolo Venetiano,",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 829.6,
+      "end": 829.92,
+      "text": "literally,",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 830.28,
+      "end": 831.34,
+      "text": "Paolo the Venetian.",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 831.34,
+      "end": 833.16,
+      "text": "In this altarpiece,",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 833.42,
+      "end": 834.32,
+      "text": "Venetiano paints",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 834.32,
+      "end": 836.44,
+      "text": "simplified Byzantine-style icons,",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 836.78,
+      "end": 838.02,
+      "text": "then sets them in motion.",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 838.98,
+      "end": 839.9,
+      "text": "Baby Jesus turns",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 839.9,
+      "end": 840.72,
+      "text": "to greet a kneeling",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 840.72,
+      "end": 841.64,
+      "text": "Doge Dandolo,",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 842.26,
+      "end": 843.02,
+      "text": "while Mary turns",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 843.02,
+      "end": 843.62,
+      "text": "to acknowledge",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 843.62,
+      "end": 844.6,
+      "text": "the Doge's wife.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 845.64,
+      "end": 846.28,
+      "text": "None other than",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 846.28,
+      "end": 847.4,
+      "text": "St. Francis introduces",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 847.4,
+      "end": 848.62,
+      "text": "the Doge to the Madonna.",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 849.54,
+      "end": 850.34,
+      "text": "Both St. Francis",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 850.34,
+      "end": 851.26,
+      "text": "and St. Elizabeth",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 851.26,
+      "end": 851.86,
+      "text": "on the right",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 851.86,
+      "end": 852.9,
+      "text": "bend at the waist",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 852.9,
+      "end": 853.44,
+      "text": "and gesture",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 853.44,
+      "end": 854.16,
+      "text": "as naturally",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 854.16,
+      "end": 855.84,
+      "text": "as 14th-century icons can.",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 856.66,
+      "end": 858.16,
+      "text": "With these simple movements,",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 858.48,
+      "end": 859.42,
+      "text": "Venetiano gets",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 859.42,
+      "end": 860.66,
+      "text": "these uptight icons",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 860.66,
+      "end": 861.64,
+      "text": "to lighten up,",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 861.98,
+      "end": 863.2,
+      "text": "hinting at the naturalism",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 863.2,
+      "end": 864.12,
+      "text": "of the Renaissance.",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 866.06,
+      "end": 867.3,
+      "text": "Venetiano was inspired",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 867.3,
+      "end": 868.34,
+      "text": "by Byzantine artists",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 868.34,
+      "end": 869.22,
+      "text": "who came to Venice",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 869.22,
+      "end": 870.12,
+      "text": "in search of more",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 870.12,
+      "end": 871.18,
+      "text": "freedom of expression.",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 871.96,
+      "end": 872.84,
+      "text": "They had chafed",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 872.84,
+      "end": 874.12,
+      "text": "under strict societies,",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 874.32,
+      "end": 875.14,
+      "text": "both Byzantine",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 875.14,
+      "end": 876.4,
+      "text": "and, in some locales,",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 876.54,
+      "end": 876.94,
+      "text": "Islamic,",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 877.2,
+      "end": 878.46,
+      "text": "that frowned on painting",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 878.46,
+      "end": 879.44,
+      "text": "figurative images.",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 880.36,
+      "end": 880.82,
+      "text": "In Venice,",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 880.92,
+      "end": 881.86,
+      "text": "these expats found",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 881.86,
+      "end": 882.7,
+      "text": "an eager community",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 882.7,
+      "end": 883.48,
+      "text": "of rich patrons",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 883.48,
+      "end": 884.32,
+      "text": "who indulged",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 884.32,
+      "end": 884.9,
+      "text": "their love",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 884.9,
+      "end": 885.7,
+      "text": "of deeper color,",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 885.98,
+      "end": 886.28,
+      "text": "movement,",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 886.52,
+      "end": 886.84,
+      "text": "luxury,",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 887.14,
+      "end": 887.78,
+      "text": "and emotion.",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 887.78,
+      "end": 889.9,
+      "text": "Return to the nave",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 889.9,
+      "end": 890.76,
+      "text": "and head toward",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 890.76,
+      "end": 891.7,
+      "text": "the far end,",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 892.04,
+      "end": 892.44,
+      "text": "that is,",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 892.56,
+      "end": 893.62,
+      "text": "far from the altar.",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 894.34,
+      "end": 895.02,
+      "text": "As you walk down",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 895.02,
+      "end": 895.4,
+      "text": "the nave,",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 895.7,
+      "end": 896.3,
+      "text": "you'll see that,",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 896.42,
+      "end": 897.16,
+      "text": "like in so many",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 897.16,
+      "end": 897.9,
+      "text": "European churches,",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 898.22,
+      "end": 899.42,
+      "text": "it's lined with tombs",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 899.42,
+      "end": 900.38,
+      "text": "and small altars.",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 901.28,
+      "end": 902.18,
+      "text": "Wealthy parishioners",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 902.18,
+      "end": 903.26,
+      "text": "wanted a burial spot",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 903.26,
+      "end": 904.02,
+      "text": "for their families",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 904.02,
+      "end": 904.9,
+      "text": "and a small altar",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 904.9,
+      "end": 905.68,
+      "text": "for their descendants",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 905.68,
+      "end": 906.46,
+      "text": "to say prayers.",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 907.2,
+      "end": 908.36,
+      "text": "They hired famous artists",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 908.36,
+      "end": 909.46,
+      "text": "to decorate the chapels",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 909.46,
+      "end": 910.04,
+      "text": "and tombs",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 910.04,
+      "end": 910.7,
+      "text": "with statues",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 910.7,
+      "end": 911.7,
+      "text": "and altarpieces.",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 912.52,
+      "end": 913.42,
+      "text": "By donating money",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 913.42,
+      "end": 914.32,
+      "text": "to the Franciscans,",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 914.56,
+      "end": 915.44,
+      "text": "they were investing",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 915.44,
+      "end": 917.0,
+      "text": "in salvation insurance,",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 917.0,
+      "end": 918.12,
+      "text": "paying monks",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 918.12,
+      "end": 918.9,
+      "text": "to say prayers",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 918.9,
+      "end": 920.12,
+      "text": "for their mortal souls.",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 920.92,
+      "end": 922.68,
+      "text": "One of the Frari Church's",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 922.68,
+      "end": 924.18,
+      "text": "most distinguished parishioners",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 924.18,
+      "end": 925.68,
+      "text": "was the painter Titian,",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 926.02,
+      "end": 926.62,
+      "text": "whose tomb",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 926.62,
+      "end": 927.42,
+      "text": "is in the nave.",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 928.36,
+      "end": 929.0,
+      "text": "As you reach",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 929.0,
+      "end": 929.94,
+      "text": "the end of the nave,",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 930.3,
+      "end": 930.9,
+      "text": "turn around",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 930.9,
+      "end": 932.34,
+      "text": "and face the main altar.",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 933.02,
+      "end": 933.92,
+      "text": "The tomb of Titian",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 933.92,
+      "end": 935.12,
+      "text": "is in the second bay",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 935.12,
+      "end": 935.86,
+      "text": "on your right.",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 936.46,
+      "end": 937.06,
+      "text": "That's right",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 937.06,
+      "end": 938.08,
+      "text": "as you face the altar.",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 938.92,
+      "end": 939.84,
+      "text": "A winged lion",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 939.84,
+      "end": 940.92,
+      "text": "stands on top,",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 941.42,
+      "end": 942.56,
+      "text": "and on the base,",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 943.02,
+      "end": 943.68,
+      "text": "two angels",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 943.68,
+      "end": 944.46,
+      "text": "hold a wreath",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 944.46,
+      "end": 945.6,
+      "text": "with Titian's name",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 945.6,
+      "end": 946.98,
+      "text": "spelled out in Latin,",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 947.82,
+      "end": 949.72,
+      "text": "Titiano Ferdinandus.",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 957.42,
+      "end": 958.72,
+      "text": "The Tomb of Titian",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 958.72,
+      "end": 960.86,
+      "text": "In the center",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 960.86,
+      "end": 962.18,
+      "text": "sits a statue of Titian",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 962.18,
+      "end": 963.0,
+      "text": "wearing a beard",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 963.0,
+      "end": 964.06,
+      "text": "and the crown of laurels",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 964.06,
+      "end": 965.14,
+      "text": "given to great artists.",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 966.04,
+      "end": 966.94,
+      "text": "The tomb celebrates",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 966.94,
+      "end": 967.7,
+      "text": "both the man",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 967.7,
+      "end": 968.68,
+      "text": "and some of his",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 968.68,
+      "end": 969.56,
+      "text": "famous paintings,",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 969.7,
+      "end": 970.3,
+      "text": "which are carved",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 970.3,
+      "end": 970.94,
+      "text": "into the marble.",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 970.94,
+      "end": 972.56,
+      "text": "Titian,",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 972.66,
+      "end": 973.22,
+      "text": "who lived from",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 973.22,
+      "end": 974.42,
+      "text": "roughly 1488",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 974.42,
+      "end": 975.78,
+      "text": "to 1576,",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 976.26,
+      "end": 977.0,
+      "text": "was the greatest",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 977.0,
+      "end": 977.86,
+      "text": "Venetian painter",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 977.86,
+      "end": 979.04,
+      "text": "and the most famous",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 979.04,
+      "end": 979.86,
+      "text": "painter of his day,",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 980.16,
+      "end": 981.24,
+      "text": "perhaps even more famous",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 981.24,
+      "end": 982.2,
+      "text": "than Michelangelo.",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 983.2,
+      "end": 983.98,
+      "text": "He moved to Venice",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 983.98,
+      "end": 984.66,
+      "text": "as a child,",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 985.06,
+      "end": 985.62,
+      "text": "studied first",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 985.62,
+      "end": 986.68,
+      "text": "as a mosaic maker,",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 986.98,
+      "end": 988.28,
+      "text": "and then under Bellini.",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 988.96,
+      "end": 989.54,
+      "text": "He made a name",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 989.54,
+      "end": 990.02,
+      "text": "for himself",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 990.02,
+      "end": 991.18,
+      "text": "with a bold new style",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 991.18,
+      "end": 992.28,
+      "text": "starring youthful",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 992.28,
+      "end": 992.94,
+      "text": "Madonnas.",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 993.7,
+      "end": 994.64,
+      "text": "Notice the relief carving",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 994.64,
+      "end": 995.68,
+      "text": "of the Frari Church's",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 995.68,
+      "end": 996.46,
+      "text": "Assumption of Mary",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 996.46,
+      "end": 997.9,
+      "text": "behind Titian's statue.",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 999.02,
+      "end": 999.98,
+      "text": "Titian became wealthy",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 999.98,
+      "end": 1000.52,
+      "text": "and famous,",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 1000.66,
+      "end": 1001.64,
+      "text": "traveling throughout Europe",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 1001.64,
+      "end": 1002.52,
+      "text": "and hobnobbing",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 1002.52,
+      "end": 1003.4,
+      "text": "with the aristocracy.",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 1004.22,
+      "end": 1004.84,
+      "text": "He excelled",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 1004.84,
+      "end": 1005.78,
+      "text": "in every subject,",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 1006.14,
+      "end": 1006.76,
+      "text": "painting portraits",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 1006.76,
+      "end": 1007.44,
+      "text": "of dukes,",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 1007.72,
+      "end": 1007.98,
+      "text": "kings,",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1008.12,
+      "end": 1008.6,
+      "text": "and popes,",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1008.98,
+      "end": 1009.6,
+      "text": "racy nudes",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1009.6,
+      "end": 1010.34,
+      "text": "for their bedrooms,",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1010.9,
+      "end": 1011.76,
+      "text": "solemn altarpieces",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1011.76,
+      "end": 1012.34,
+      "text": "for churches,",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1012.7,
+      "end": 1013.72,
+      "text": "and pagan scenes",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1013.72,
+      "end": 1014.78,
+      "text": "from Greek mythology.",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1015.86,
+      "end": 1016.6,
+      "text": "He was cultured",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1016.6,
+      "end": 1016.94,
+      "text": "and witty,",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1017.36,
+      "end": 1018.18,
+      "text": "a fine musician,",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1018.42,
+      "end": 1019.4,
+      "text": "and a shrewd businessman,",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1019.66,
+      "end": 1020.38,
+      "text": "an all-around",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1020.38,
+      "end": 1021.52,
+      "text": "Renaissance kind of guy.",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1022.56,
+      "end": 1023.42,
+      "text": "Titian resisted",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1023.42,
+      "end": 1024.02,
+      "text": "the temptation",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1024.02,
+      "end": 1024.76,
+      "text": "of big money",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1024.76,
+      "end": 1025.58,
+      "text": "that drew so many",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1025.58,
+      "end": 1026.32,
+      "text": "of his contemporary",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1026.32,
+      "end": 1027.1,
+      "text": "Venetian artists",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1027.1,
+      "end": 1027.64,
+      "text": "to Rome.",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1028.4,
+      "end": 1028.72,
+      "text": "Instead,",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1028.72,
+      "end": 1029.92,
+      "text": "he always returned",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1029.92,
+      "end": 1031.1,
+      "text": "to his beloved Venice",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1031.1,
+      "end": 1032.04,
+      "text": "and his favorite place",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1032.04,
+      "end": 1032.46,
+      "text": "of worship,",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1032.92,
+      "end": 1033.78,
+      "text": "the Frari Church.",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1035.1,
+      "end": 1036.0,
+      "text": "In his old age,",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1036.32,
+      "end": 1037.14,
+      "text": "Titian made arrangements",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1037.14,
+      "end": 1037.9,
+      "text": "to be buried",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1037.9,
+      "end": 1038.62,
+      "text": "in the Frari.",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1039.46,
+      "end": 1040.48,
+      "text": "To decorate his tomb,",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1040.82,
+      "end": 1041.5,
+      "text": "he began painting",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1041.5,
+      "end": 1042.04,
+      "text": "a dark,",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1042.36,
+      "end": 1043.14,
+      "text": "tragic masterpiece",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1043.14,
+      "end": 1044.72,
+      "text": "called the Pietà.",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1045.3,
+      "end": 1046.1,
+      "text": "You can see a relief",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1046.1,
+      "end": 1047.2,
+      "text": "of it in the upper left.",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1048.4,
+      "end": 1049.0,
+      "text": "Nearing 90,",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1049.4,
+      "end": 1050.0,
+      "text": "Titian labored",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1050.0,
+      "end": 1051.24,
+      "text": "to finish his Pietà",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1051.24,
+      "end": 1053.26,
+      "text": "as the 1576 plague",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1053.26,
+      "end": 1054.18,
+      "text": "enveloped Venice.",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1055.02,
+      "end": 1056.54,
+      "text": "One in four people died,",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1056.54,
+      "end": 1058.2,
+      "text": "including Titian's son.",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1058.98,
+      "end": 1059.52,
+      "text": "Heartbroken,",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1059.9,
+      "end": 1061.28,
+      "text": "Titian died soon afterward",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1061.28,
+      "end": 1062.54,
+      "text": "of natural causes.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1063.42,
+      "end": 1064.2,
+      "text": "He was buried here",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1064.2,
+      "end": 1064.88,
+      "text": "at his request",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1064.88,
+      "end": 1065.78,
+      "text": "in a humble spot,",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1066.12,
+      "end": 1067.5,
+      "text": "but his unfinished Pietà",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1067.5,
+      "end": 1068.08,
+      "text": "ended up",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1068.08,
+      "end": 1069.4,
+      "text": "in the Academia Museum.",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1070.4,
+      "end": 1071.28,
+      "text": "Three centuries later,",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1071.54,
+      "end": 1072.04,
+      "text": "in the year,",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1072.3,
+      "end": 1072.86,
+      "text": "let's see,",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1073.08,
+      "end": 1075.58,
+      "text": "M-D-C-C-C-L-I-I,",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1075.92,
+      "end": 1078.02,
+      "text": "I think that's 1852,",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1078.56,
+      "end": 1079.44,
+      "text": "this big monument",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1079.44,
+      "end": 1080.08,
+      "text": "was erected",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1080.08,
+      "end": 1081.3,
+      "text": "to remember and honor",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1081.3,
+      "end": 1082.9,
+      "text": "Venice's greatest painter.",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1082.9,
+      "end": 1085.98,
+      "text": "Venice's greatest sculptor",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1085.98,
+      "end": 1086.7,
+      "text": "is honored",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1086.7,
+      "end": 1087.7,
+      "text": "on the opposite side",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1087.7,
+      "end": 1088.2,
+      "text": "of the nave",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1088.2,
+      "end": 1090.2,
+      "text": "in a pyramid-shaped monument.",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1099.66,
+      "end": 1101.3,
+      "text": "The Canova Monument",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1101.3,
+      "end": 1104.2,
+      "text": "Two centuries after Titian,",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1104.56,
+      "end": 1105.56,
+      "text": "Antonio Canova",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1105.56,
+      "end": 1106.84,
+      "text": "created gleaming white,",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1107.0,
+      "end": 1108.14,
+      "text": "highly polished statues",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1108.14,
+      "end": 1109.56,
+      "text": "of beautiful Greek gods",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1109.56,
+      "end": 1110.3,
+      "text": "and goddesses",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1110.3,
+      "end": 1111.86,
+      "text": "in the neoclassical style.",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1112.9,
+      "end": 1113.68,
+      "text": "Canova himself",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1113.68,
+      "end": 1114.72,
+      "text": "designed this monument",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1114.72,
+      "end": 1115.62,
+      "text": "and its statues.",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1116.3,
+      "end": 1117.1,
+      "text": "The pyramid shape",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1117.1,
+      "end": 1117.74,
+      "text": "is timeless,",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1118.16,
+      "end": 1119.7,
+      "text": "suggesting Pharaoh's tombs",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1119.7,
+      "end": 1120.58,
+      "text": "or the symbolism",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1120.58,
+      "end": 1121.7,
+      "text": "of the Christian trinity.",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1122.24,
+      "end": 1123.74,
+      "text": "The statues represent mourners,",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1124.04,
+      "end": 1125.02,
+      "text": "bent over with grief,",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1125.32,
+      "end": 1126.0,
+      "text": "who shuffle up",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1126.0,
+      "end": 1126.8,
+      "text": "to pay homage",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1126.8,
+      "end": 1128.08,
+      "text": "to the master artist.",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1129.06,
+      "end": 1130.04,
+      "text": "Even the winged lion",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1130.04,
+      "end": 1130.86,
+      "text": "is choked up.",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1131.88,
+      "end": 1132.82,
+      "text": "A portrait of Canova",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1132.82,
+      "end": 1134.0,
+      "text": "is carved above the door.",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1134.7,
+      "end": 1135.26,
+      "text": "If you're interested",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1135.26,
+      "end": 1135.98,
+      "text": "in more Canova,",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1136.24,
+      "end": 1137.9,
+      "text": "who lived from 1757",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1137.9,
+      "end": 1139.02,
+      "text": "to 1822,",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1139.62,
+      "end": 1140.4,
+      "text": "several of his works",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1140.4,
+      "end": 1140.86,
+      "text": "are displayed",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1140.86,
+      "end": 1141.84,
+      "text": "at the Carrere Museum",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1141.84,
+      "end": 1142.96,
+      "text": "on St. Mark's Square.",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1144.2,
+      "end": 1144.88,
+      "text": "Follow me here.",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1145.36,
+      "end": 1146.12,
+      "text": "Canova designed",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1146.12,
+      "end": 1147.44,
+      "text": "this pyramid-shaped tomb",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1147.44,
+      "end": 1148.66,
+      "text": "not for his own use,",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1149.0,
+      "end": 1149.78,
+      "text": "but as the tomb",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1149.78,
+      "end": 1150.4,
+      "text": "of an artist",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1150.4,
+      "end": 1151.5,
+      "text": "he greatly admired,",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1151.94,
+      "end": 1152.22,
+      "text": "Titian.",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1152.76,
+      "end": 1153.86,
+      "text": "But the Ferrari Church",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1153.86,
+      "end": 1154.88,
+      "text": "used another design",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1154.88,
+      "end": 1155.82,
+      "text": "for Titian's tomb,",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1156.14,
+      "end": 1157.1,
+      "text": "so Canova used",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1157.1,
+      "end": 1158.08,
+      "text": "the pyramid design",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1158.08,
+      "end": 1159.62,
+      "text": "for an Austrian princess",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1159.62,
+      "end": 1160.5,
+      "text": "in Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1161.64,
+      "end": 1162.5,
+      "text": "After his death,",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1162.78,
+      "end": 1163.5,
+      "text": "Canova's pupils",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1163.5,
+      "end": 1165.02,
+      "text": "reused the design here",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1165.02,
+      "end": 1166.12,
+      "text": "to honor their master.",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1167.12,
+      "end": 1167.7,
+      "text": "In fact,",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1167.86,
+      "end": 1169.22,
+      "text": "Canova isn't buried here.",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1169.22,
+      "end": 1169.9,
+      "text": "Instead,",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1170.28,
+      "end": 1171.04,
+      "text": "his body lies",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1171.04,
+      "end": 1171.8,
+      "text": "in southern Italy.",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1172.38,
+      "end": 1173.4,
+      "text": "But inside the tomb's",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1173.4,
+      "end": 1173.94,
+      "text": "open door,",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1174.26,
+      "end": 1175.4,
+      "text": "you can barely make out",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1175.4,
+      "end": 1175.96,
+      "text": "an urn",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1175.96,
+      "end": 1176.86,
+      "text": "which contains",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1176.86,
+      "end": 1177.8,
+      "text": "Canova's heart.",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1178.56,
+      "end": 1179.74,
+      "text": "Those Europeans",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1179.74,
+      "end": 1181.12,
+      "text": "and their body parts.",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1181.66,
+      "end": 1182.5,
+      "text": "I tell ya.",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1183.76,
+      "end": 1185.26,
+      "text": "Our final stop",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1185.26,
+      "end": 1186.42,
+      "text": "is a little further",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1186.42,
+      "end": 1187.1,
+      "text": "up the nave.",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1187.54,
+      "end": 1188.28,
+      "text": "Start walking.",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1188.4,
+      "end": 1190.34,
+      "text": "I left my heart.",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1190.4,
+      "end": 1192.04,
+      "text": "And on the left wall.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1192.1,
+      "end": 1193.54,
+      "text": "Inside the Ferrari.",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1193.88,
+      "end": 1194.44,
+      "text": "Please.",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1195.1,
+      "end": 1196.58,
+      "text": "On the left wall",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1196.58,
+      "end": 1197.44,
+      "text": "is a big,",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1197.66,
+      "end": 1198.36,
+      "text": "gaudy tomb",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1198.36,
+      "end": 1199.9,
+      "text": "with black and white slaves.",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1200.56,
+      "end": 1201.36,
+      "text": "Past that",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1201.36,
+      "end": 1203.0,
+      "text": "is our final stop,",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1203.32,
+      "end": 1204.2,
+      "text": "a small altar",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1204.2,
+      "end": 1206.06,
+      "text": "with a painted altarpiece.",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1213.74,
+      "end": 1214.76,
+      "text": "Titian's Madonna",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1214.76,
+      "end": 1215.8,
+      "text": "of Capesaro",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1215.8,
+      "end": 1217.58,
+      "text": "from 1526.",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1219.32,
+      "end": 1220.6,
+      "text": "Titian's second altarpiece",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1220.6,
+      "end": 1221.52,
+      "text": "for the Ferrari Church",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1221.52,
+      "end": 1222.72,
+      "text": "displays all of his",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1222.72,
+      "end": 1223.42,
+      "text": "many skills.",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1223.42,
+      "end": 1225.2,
+      "text": "Like his teacher,",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1225.32,
+      "end": 1225.64,
+      "text": "Bellini,",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1225.88,
+      "end": 1227.16,
+      "text": "he puts Mary seated",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1227.16,
+      "end": 1228.76,
+      "text": "and baby Jesus standing",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1228.76,
+      "end": 1230.16,
+      "text": "in the midst of saints",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1230.16,
+      "end": 1231.04,
+      "text": "having another one",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1231.04,
+      "end": 1232.52,
+      "text": "of those sacred conversations.",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1233.52,
+      "end": 1233.92,
+      "text": "And,",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1234.02,
+      "end": 1234.56,
+      "text": "like Bellini,",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1234.76,
+      "end": 1235.86,
+      "text": "he paints fake columns",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1235.86,
+      "end": 1236.42,
+      "text": "that echo",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1236.42,
+      "end": 1237.72,
+      "text": "the Church's real ones.",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1238.68,
+      "end": 1239.2,
+      "text": "But wait!",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1239.68,
+      "end": 1240.7,
+      "text": "Mary is off-center,",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1241.12,
+      "end": 1241.9,
+      "text": "and the traditional",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1241.9,
+      "end": 1242.88,
+      "text": "Renaissance symmetry",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1242.88,
+      "end": 1244.02,
+      "text": "is off-kilter.",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1245.06,
+      "end": 1246.76,
+      "text": "Titian's idealized saints",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1246.76,
+      "end": 1248.24,
+      "text": "mingle with Venetians",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1248.24,
+      "end": 1249.82,
+      "text": "sporting five-o'clock shadows,",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1249.82,
+      "end": 1251.08,
+      "text": "and the stairs",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1251.08,
+      "end": 1252.1,
+      "text": "run diagonally",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1252.1,
+      "end": 1252.98,
+      "text": "away from us.",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1254.14,
+      "end": 1254.74,
+      "text": "Mary sits",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1254.74,
+      "end": 1255.62,
+      "text": "not on a throne,",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1255.94,
+      "end": 1256.86,
+      "text": "but on a pedestal.",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1257.62,
+      "end": 1258.16,
+      "text": "Baby Jesus",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1258.16,
+      "end": 1258.82,
+      "text": "is restless.",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1259.9,
+      "end": 1260.76,
+      "text": "The precious keys",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1260.76,
+      "end": 1261.52,
+      "text": "of St. Peter",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1261.52,
+      "end": 1262.46,
+      "text": "seem to dangle",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1262.46,
+      "end": 1263.28,
+      "text": "unnoticed.",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1264.22,
+      "end": 1265.26,
+      "text": "These things upset",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1265.26,
+      "end": 1265.76,
+      "text": "traditional",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1265.76,
+      "end": 1266.7,
+      "text": "Renaissance notions,",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1266.96,
+      "end": 1267.56,
+      "text": "but they turn",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1267.56,
+      "end": 1268.36,
+      "text": "a group of figures",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1268.36,
+      "end": 1269.2,
+      "text": "into a true",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1269.2,
+      "end": 1270.36,
+      "text": "and believable scene.",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1271.8,
+      "end": 1272.6,
+      "text": "St. Peter",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1272.6,
+      "end": 1273.4,
+      "text": "sits in the center",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1273.4,
+      "end": 1274.36,
+      "text": "in blue and gold",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1274.36,
+      "end": 1274.9,
+      "text": "with a book.",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1275.54,
+      "end": 1276.2,
+      "text": "He looks down",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1276.2,
+      "end": 1276.72,
+      "text": "at the head",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1276.72,
+      "end": 1277.26,
+      "text": "of the noble",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1277.26,
+      "end": 1278.2,
+      "text": "Pacero family,",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1278.2,
+      "end": 1279.04,
+      "text": "who kneels",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1279.04,
+      "end": 1279.92,
+      "text": "to thank the Virgin",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1279.92,
+      "end": 1280.92,
+      "text": "for his recent",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1280.92,
+      "end": 1281.58,
+      "text": "naval victory",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1281.58,
+      "end": 1282.5,
+      "text": "over the Turks.",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1283.58,
+      "end": 1284.48,
+      "text": "A flag-carrying",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1284.48,
+      "end": 1285.38,
+      "text": "lieutenant drags",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1285.38,
+      "end": 1286.52,
+      "text": "in a turbaned captive.",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1287.78,
+      "end": 1288.16,
+      "text": "Meanwhile,",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1288.5,
+      "end": 1289.02,
+      "text": "St. Francis",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1289.02,
+      "end": 1290.26,
+      "text": "talks to Baby Jesus",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1290.26,
+      "end": 1291.42,
+      "text": "while gesturing down",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1291.42,
+      "end": 1292.2,
+      "text": "to more members",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1292.2,
+      "end": 1293.36,
+      "text": "of the Pacero family.",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1294.44,
+      "end": 1295.38,
+      "text": "At the lower right,",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1295.66,
+      "end": 1296.18,
+      "text": "the little guy",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1296.18,
+      "end": 1297.1,
+      "text": "looking out at us",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1297.1,
+      "end": 1298.86,
+      "text": "is the Pacero descendant",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1298.86,
+      "end": 1299.5,
+      "text": "who administered",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1299.5,
+      "end": 1300.48,
+      "text": "the trust fund",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1300.48,
+      "end": 1301.66,
+      "text": "to keep prayers coming",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1301.66,
+      "end": 1302.76,
+      "text": "for his dead uncle.",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1304.2,
+      "end": 1305.66,
+      "text": "Titian combines opposites,",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1306.16,
+      "end": 1307.46,
+      "text": "a soft-focus Madonna",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1307.46,
+      "end": 1309.46,
+      "text": "with photorealistic portraits,",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1310.42,
+      "end": 1311.36,
+      "text": "chubby-winged angels",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1311.36,
+      "end": 1312.76,
+      "text": "with a Muslim prisoner,",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1313.66,
+      "end": 1314.88,
+      "text": "and a Christian cross",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1314.88,
+      "end": 1316.2,
+      "text": "with a battle flag.",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1317.54,
+      "end": 1318.76,
+      "text": "In keeping with the spirit",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1318.76,
+      "end": 1320.4,
+      "text": "of St. Francis' humanism,",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1320.86,
+      "end": 1322.16,
+      "text": "Titian lets mere mortals",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1322.16,
+      "end": 1323.16,
+      "text": "mingle with saints,",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1323.62,
+      "end": 1325.26,
+      "text": "and we're right there with him.",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1327.0,
+      "end": 1328.2,
+      "text": "We hope you enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1328.2,
+      "end": 1328.8,
+      "text": "your walk through",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1328.8,
+      "end": 1329.6,
+      "text": "the Ferrari Church.",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1330.44,
+      "end": 1331.04,
+      "text": "Before you leave",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1331.04,
+      "end": 1331.46,
+      "text": "the neighborhood,",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1331.66,
+      "end": 1332.42,
+      "text": "consider a visit",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1332.42,
+      "end": 1333.1,
+      "text": "to the nearby",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1333.1,
+      "end": 1334.3,
+      "text": "Scuola San Rocco",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1334.3,
+      "end": 1335.22,
+      "text": "with masterpieces",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1335.22,
+      "end": 1336.2,
+      "text": "by Tintoretto.",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1336.2,
+      "end": 1337.8,
+      "text": "If you're up",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1337.8,
+      "end": 1338.58,
+      "text": "for more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1338.92,
+      "end": 1339.78,
+      "text": "we have audio tours",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1339.78,
+      "end": 1341.0,
+      "text": "covering St. Mark's Square,",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1341.36,
+      "end": 1341.9,
+      "text": "the Basilica,",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1342.2,
+      "end": 1343.28,
+      "text": "and the Grand Canal.",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1344.24,
+      "end": 1344.56,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1344.68,
+      "end": 1345.68,
+      "text": "this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1345.68,
+      "end": 1346.58,
+      "text": "from the Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1346.58,
+      "end": 1347.46,
+      "text": "Venice Guidebook,",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1347.74,
+      "end": 1348.16,
+      "text": "co-authored",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1348.16,
+      "end": 1349.14,
+      "text": "with Gene Openshaw.",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1350.0,
+      "end": 1351.06,
+      "text": "For more details",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1351.06,
+      "end": 1352.14,
+      "text": "on eating, sleeping,",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1352.28,
+      "end": 1353.12,
+      "text": "and sightseeing in Venice",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1353.12,
+      "end": 1353.9,
+      "text": "and the environs,",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1354.16,
+      "end": 1355.26,
+      "text": "refer to this year's edition",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1355.26,
+      "end": 1356.24,
+      "text": "of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1357.2,
+      "end": 1358.8,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1358.8,
+      "end": 1359.7,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1359.96,
+      "end": 1360.88,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1360.88,
+      "end": 1361.94,
+      "text": "about our TV shows,",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1362.1,
+      "end": 1362.62,
+      "text": "bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1362.76,
+      "end": 1363.58,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1363.58,
+      "end": 1364.86,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1364.86,
+      "end": 1366.44,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1367.68,
+      "end": 1369.22,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1369.34,
+      "end": 1369.84,
+      "text": "the co-author",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1369.84,
+      "end": 1370.62,
+      "text": "of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1371.5,
+      "end": 1372.6,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1372.6,
+      "end": 1373.46,
+      "text": "by Cedar House",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1373.46,
+      "end": 1374.48,
+      "text": "Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1375.24,
+      "end": 1375.64,
+      "text": "Grazie.",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1376.3,
+      "end": 1376.86,
+      "text": "Arrivederci.",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1377.12,
+      "end": 1378.02,
+      "text": "And bon viaggio.",
+      "chapter": null
+    }
+  ]
+}

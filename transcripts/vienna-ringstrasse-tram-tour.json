@@ -1,0 +1,7218 @@
+{
+  "source": "vienna-ringstrasse-tram-tour [vienna-ringstrasse-tram-tour].m4a",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "metadata": {
+    "title": "vienna-ringstrasse-tram-tour",
+    "artist": null,
+    "album": null,
+    "duration_sec": 0.0,
+    "source_url": "https://podcasts.ricksteves.com/audio-tours/vienna-ringstrasse-tram-tour.mp3"
+  },
+  "chapters": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.96,
+      "end": 3.22,
+      "text": "The Vienna Ringstrasse Tram Tour.",
+      "chapter": null
+    },
+    {
+      "id": 1,
+      "start": 4.62,
+      "end": 6.3,
+      "text": "Welcome to the Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 2,
+      "start": 7.02,
+      "end": 9.94,
+      "text": "Vienna's Ringstrasse, the ring road that circles the city center,",
+      "chapter": null
+    },
+    {
+      "id": 3,
+      "start": 10.22,
+      "end": 11.82,
+      "text": "is one of Europe's great streets.",
+      "chapter": null
+    },
+    {
+      "id": 4,
+      "start": 12.64,
+      "end": 14.8,
+      "text": "A tram ride here gives you a pleasant introduction",
+      "chapter": null
+    },
+    {
+      "id": 5,
+      "start": 14.8,
+      "end": 16.68,
+      "text": "to Vienna's sights and history",
+      "chapter": null
+    },
+    {
+      "id": 6,
+      "start": 16.68,
+      "end": 19.26,
+      "text": "while you rub elbows with the Viennese of today.",
+      "chapter": null
+    },
+    {
+      "id": 7,
+      "start": 21.36,
+      "end": 22.82,
+      "text": "Hi, I'm Rick Steves.",
+      "chapter": null
+    },
+    {
+      "id": 8,
+      "start": 23.26,
+      "end": 25.2,
+      "text": "Thanks for joining me on this circular loop",
+      "chapter": null
+    },
+    {
+      "id": 9,
+      "start": 25.2,
+      "end": 26.82,
+      "text": "around Vienna's historic core.",
+      "chapter": null
+    },
+    {
+      "id": 10,
+      "start": 26.82,
+      "end": 32.12,
+      "text": "Vienna's trams, that is, streetcars, are sleek and modern.",
+      "chapter": null
+    },
+    {
+      "id": 11,
+      "start": 32.84,
+      "end": 34.9,
+      "text": "The system is easy to master.",
+      "chapter": null
+    },
+    {
+      "id": 12,
+      "start": 35.88,
+      "end": 39.68,
+      "text": "This hour-long tour starts and ends at the same convenient place,",
+      "chapter": null
+    },
+    {
+      "id": 13,
+      "start": 40.04,
+      "end": 42.04,
+      "text": "the centrally located Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 14,
+      "start": 43.32,
+      "end": 47.34,
+      "text": "Along the way, we'll see Vienna in all its turn-of-the-century glory.",
+      "chapter": null
+    },
+    {
+      "id": 15,
+      "start": 48.3,
+      "end": 50.2,
+      "text": "There's the Grand Ring Road itself,",
+      "chapter": null
+    },
+    {
+      "id": 16,
+      "start": 50.48,
+      "end": 53.12,
+      "text": "lined with classy-looking buildings and pleasant parks.",
+      "chapter": null
+    },
+    {
+      "id": 17,
+      "start": 53.64,
+      "end": 56.68,
+      "text": "You'll see sights and museums you may want to visit later.",
+      "chapter": null
+    },
+    {
+      "id": 18,
+      "start": 57.2,
+      "end": 59.32,
+      "text": "And we'll make a stop midway through the trip",
+      "chapter": null
+    },
+    {
+      "id": 19,
+      "start": 59.32,
+      "end": 60.68,
+      "text": "to see the Danube River.",
+      "chapter": null
+    },
+    {
+      "id": 20,
+      "start": 62.0,
+      "end": 64.34,
+      "text": "This tour works great any time of day.",
+      "chapter": null
+    },
+    {
+      "id": 21,
+      "start": 64.66,
+      "end": 66.88,
+      "text": "I like it in the evening when the trams are empty",
+      "chapter": null
+    },
+    {
+      "id": 22,
+      "start": 66.88,
+      "end": 68.38,
+      "text": "and the buildings floodlit.",
+      "chapter": null
+    },
+    {
+      "id": 23,
+      "start": 69.48,
+      "end": 73.68,
+      "text": "Now, let's get started as we see the relaxed and elegant grandeur",
+      "chapter": null
+    },
+    {
+      "id": 24,
+      "start": 73.68,
+      "end": 77.3,
+      "text": "of one of Europe's greatest and most historic boulevards,",
+      "chapter": null
+    },
+    {
+      "id": 25,
+      "start": 77.3,
+      "end": 79.64,
+      "text": "the Vienna Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 26,
+      "start": 79.64,
+      "end": 88.64,
+      "text": "To help us along the way,",
+      "chapter": null
+    },
+    {
+      "id": 27,
+      "start": 88.98,
+      "end": 91.52,
+      "text": "I've invited a good friend and virtual travel buddy.",
+      "chapter": null
+    },
+    {
+      "id": 28,
+      "start": 92.0,
+      "end": 92.78,
+      "text": "Welcome, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 29,
+      "start": 93.32,
+      "end": 94.82,
+      "text": "Guten Tag her, Steves.",
+      "chapter": null
+    },
+    {
+      "id": 30,
+      "start": 95.52,
+      "end": 97.28,
+      "text": "Lisa will give us helpful directions",
+      "chapter": null
+    },
+    {
+      "id": 31,
+      "start": 97.28,
+      "end": 99.4,
+      "text": "and sightseeing tips throughout the tour.",
+      "chapter": null
+    },
+    {
+      "id": 32,
+      "start": 99.78,
+      "end": 103.88,
+      "text": "And my first tip is to be sure you get our tour updates.",
+      "chapter": null
+    },
+    {
+      "id": 33,
+      "start": 103.88,
+      "end": 107.28,
+      "text": "Just press the icon at the lower right of your device.",
+      "chapter": null
+    },
+    {
+      "id": 34,
+      "start": 107.72,
+      "end": 109.76,
+      "text": "You'll find any updates and helpful instructions",
+      "chapter": null
+    },
+    {
+      "id": 35,
+      "start": 109.76,
+      "end": 110.82,
+      "text": "unique to this tour.",
+      "chapter": null
+    },
+    {
+      "id": 36,
+      "start": 111.44,
+      "end": 113.54,
+      "text": "Things like closures, opening hours,",
+      "chapter": null
+    },
+    {
+      "id": 37,
+      "start": 113.88,
+      "end": 115.32,
+      "text": "and reservation requirements.",
+      "chapter": null
+    },
+    {
+      "id": 38,
+      "start": 115.9,
+      "end": 118.92,
+      "text": "There's also tips on how to use this audio tour",
+      "chapter": null
+    },
+    {
+      "id": 39,
+      "start": 118.92,
+      "end": 120.56,
+      "text": "and even the full printed script.",
+      "chapter": null
+    },
+    {
+      "id": 40,
+      "start": 121.1,
+      "end": 121.38,
+      "text": "Yes.",
+      "chapter": null
+    },
+    {
+      "id": 41,
+      "start": 121.62,
+      "end": 123.54,
+      "text": "So pause for just a moment right now",
+      "chapter": null
+    },
+    {
+      "id": 42,
+      "start": 123.54,
+      "end": 126.5,
+      "text": "to review our updates and special tips.",
+      "chapter": null
+    },
+    {
+      "id": 43,
+      "start": 126.94,
+      "end": 127.42,
+      "text": "It's okay.",
+      "chapter": null
+    },
+    {
+      "id": 44,
+      "start": 127.62,
+      "end": 128.24,
+      "text": "We'll wait.",
+      "chapter": null
+    },
+    {
+      "id": 45,
+      "start": 128.78,
+      "end": 129.26,
+      "text": "And then...",
+      "chapter": null
+    },
+    {
+      "id": 46,
+      "start": 129.26,
+      "end": 130.3,
+      "text": "Then...",
+      "chapter": null
+    },
+    {
+      "id": 47,
+      "start": 130.3,
+      "end": 131.94,
+      "text": "Let the tour begin.",
+      "chapter": null
+    },
+    {
+      "id": 48,
+      "start": 135.02,
+      "end": 136.38,
+      "text": "The tour begins.",
+      "chapter": null
+    },
+    {
+      "id": 49,
+      "start": 136.92,
+      "end": 137.72,
+      "text": "Catching your tram.",
+      "chapter": null
+    },
+    {
+      "id": 50,
+      "start": 138.76,
+      "end": 141.88,
+      "text": "Our tour begins once you're actually on board",
+      "chapter": null
+    },
+    {
+      "id": 51,
+      "start": 141.88,
+      "end": 144.0,
+      "text": "tram number two at the Opera House stop.",
+      "chapter": null
+    },
+    {
+      "id": 52,
+      "start": 144.48,
+      "end": 146.78,
+      "text": "So start making your way to that tram stop",
+      "chapter": null
+    },
+    {
+      "id": 53,
+      "start": 146.78,
+      "end": 149.22,
+      "text": "located directly across from the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 54,
+      "start": 149.7,
+      "end": 151.02,
+      "text": "It's called Opera Ring.",
+      "chapter": null
+    },
+    {
+      "id": 55,
+      "start": 151.58,
+      "end": 152.98,
+      "text": "But before you board,",
+      "chapter": null
+    },
+    {
+      "id": 56,
+      "start": 153.48,
+      "end": 155.14,
+      "text": "take a moment for some important...",
+      "chapter": null
+    },
+    {
+      "id": 57,
+      "start": 155.84,
+      "end": 157.5,
+      "text": "In fact, crucial...",
+      "chapter": null
+    },
+    {
+      "id": 58,
+      "start": 157.5,
+      "end": 158.1,
+      "text": "information.",
+      "chapter": null
+    },
+    {
+      "id": 59,
+      "start": 158.1,
+      "end": 161.62,
+      "text": "Keep listening while you head to the Opera Ring stop,",
+      "chapter": null
+    },
+    {
+      "id": 60,
+      "start": 161.76,
+      "end": 163.04,
+      "text": "but don't get on board yet.",
+      "chapter": null
+    },
+    {
+      "id": 61,
+      "start": 163.64,
+      "end": 163.92,
+      "text": "Rick?",
+      "chapter": null
+    },
+    {
+      "id": 62,
+      "start": 164.76,
+      "end": 165.92,
+      "text": "First, the route.",
+      "chapter": null
+    },
+    {
+      "id": 63,
+      "start": 166.44,
+      "end": 168.1,
+      "text": "We'll be catching tram number two",
+      "chapter": null
+    },
+    {
+      "id": 64,
+      "start": 168.1,
+      "end": 170.52,
+      "text": "going counterclockwise around the ring.",
+      "chapter": null
+    },
+    {
+      "id": 65,
+      "start": 171.16,
+      "end": 172.3,
+      "text": "Midway through our trip,",
+      "chapter": null
+    },
+    {
+      "id": 66,
+      "start": 172.52,
+      "end": 174.1,
+      "text": "we'll be getting off and transferring",
+      "chapter": null
+    },
+    {
+      "id": 67,
+      "start": 174.1,
+      "end": 175.62,
+      "text": "to tram line number one",
+      "chapter": null
+    },
+    {
+      "id": 68,
+      "start": 175.62,
+      "end": 177.7,
+      "text": "to complete the loop back here",
+      "chapter": null
+    },
+    {
+      "id": 69,
+      "start": 177.7,
+      "end": 179.82,
+      "text": "to the Opera House, where we started.",
+      "chapter": null
+    },
+    {
+      "id": 70,
+      "start": 180.54,
+      "end": 182.08,
+      "text": "Don't worry about the transfer.",
+      "chapter": null
+    },
+    {
+      "id": 71,
+      "start": 182.4,
+      "end": 184.0,
+      "text": "We'll talk you through it as we approach.",
+      "chapter": null
+    },
+    {
+      "id": 72,
+      "start": 184.42,
+      "end": 186.84,
+      "text": "You'll need to buy a tram ticket before you board,",
+      "chapter": null
+    },
+    {
+      "id": 73,
+      "start": 186.84,
+      "end": 188.98,
+      "text": "which you'll punch as you board.",
+      "chapter": null
+    },
+    {
+      "id": 74,
+      "start": 189.38,
+      "end": 192.14,
+      "text": "That single ticket covers the entire trip,",
+      "chapter": null
+    },
+    {
+      "id": 75,
+      "start": 192.5,
+      "end": 193.88,
+      "text": "including the transfer.",
+      "chapter": null
+    },
+    {
+      "id": 76,
+      "start": 194.38,
+      "end": 196.9,
+      "text": "Be aware that, for this audio tour,",
+      "chapter": null
+    },
+    {
+      "id": 77,
+      "start": 197.28,
+      "end": 200.36,
+      "text": "your sightseeing pace will be totally at the mercy",
+      "chapter": null
+    },
+    {
+      "id": 78,
+      "start": 200.36,
+      "end": 202.24,
+      "text": "of how fast your tram goes.",
+      "chapter": null
+    },
+    {
+      "id": 79,
+      "start": 202.62,
+      "end": 204.46,
+      "text": "Yes, trams can go fast,",
+      "chapter": null
+    },
+    {
+      "id": 80,
+      "start": 204.46,
+      "end": 205.58,
+      "text": "they go slow,",
+      "chapter": null
+    },
+    {
+      "id": 81,
+      "start": 205.84,
+      "end": 207.9,
+      "text": "and they can get stuck in traffic.",
+      "chapter": null
+    },
+    {
+      "id": 82,
+      "start": 207.9,
+      "end": 210.04,
+      "text": "So while we've made every effort",
+      "chapter": null
+    },
+    {
+      "id": 83,
+      "start": 210.04,
+      "end": 211.14,
+      "text": "to match the commentary",
+      "chapter": null
+    },
+    {
+      "id": 84,
+      "start": 211.14,
+      "end": 212.68,
+      "text": "to your real-time trip,",
+      "chapter": null
+    },
+    {
+      "id": 85,
+      "start": 213.06,
+      "end": 214.24,
+      "text": "you'll have to be flexible",
+      "chapter": null
+    },
+    {
+      "id": 86,
+      "start": 214.24,
+      "end": 215.94,
+      "text": "to keep in sync with the tram.",
+      "chapter": null
+    },
+    {
+      "id": 87,
+      "start": 216.44,
+      "end": 218.78,
+      "text": "Pausing, rewinding, fast-forwarding,",
+      "chapter": null
+    },
+    {
+      "id": 88,
+      "start": 218.82,
+      "end": 220.68,
+      "text": "or even jumping to the next track.",
+      "chapter": null
+    },
+    {
+      "id": 89,
+      "start": 220.94,
+      "end": 221.64,
+      "text": "But don't worry,",
+      "chapter": null
+    },
+    {
+      "id": 90,
+      "start": 221.84,
+      "end": 223.36,
+      "text": "we'll keep you on pace as we go,",
+      "chapter": null
+    },
+    {
+      "id": 91,
+      "start": 223.76,
+      "end": 225.6,
+      "text": "telling you when to pause the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 92,
+      "start": 225.6,
+      "end": 226.84,
+      "text": "and when to restart it.",
+      "chapter": null
+    },
+    {
+      "id": 93,
+      "start": 227.36,
+      "end": 228.9,
+      "text": "Your landmarks along the way",
+      "chapter": null
+    },
+    {
+      "id": 94,
+      "start": 228.9,
+      "end": 230.58,
+      "text": "will be the tram stops.",
+      "chapter": null
+    },
+    {
+      "id": 95,
+      "start": 231.1,
+      "end": 232.5,
+      "text": "Each stop has a name.",
+      "chapter": null
+    },
+    {
+      "id": 96,
+      "start": 232.9,
+      "end": 234.92,
+      "text": "Like our first stop, Opera Ring.",
+      "chapter": null
+    },
+    {
+      "id": 97,
+      "start": 234.92,
+      "end": 237.86,
+      "text": "The name is usually found in small print",
+      "chapter": null
+    },
+    {
+      "id": 98,
+      "start": 237.86,
+      "end": 240.08,
+      "text": "atop a round sign on the platform.",
+      "chapter": null
+    },
+    {
+      "id": 99,
+      "start": 240.86,
+      "end": 241.34,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 100,
+      "start": 241.66,
+      "end": 243.98,
+      "text": "while your tram might occasionally stall",
+      "chapter": null
+    },
+    {
+      "id": 101,
+      "start": 243.98,
+      "end": 245.72,
+      "text": "in traffic between stops,",
+      "chapter": null
+    },
+    {
+      "id": 102,
+      "start": 246.06,
+      "end": 249.02,
+      "text": "an actual stop is when the door opens",
+      "chapter": null
+    },
+    {
+      "id": 103,
+      "start": 249.02,
+      "end": 250.78,
+      "text": "and people get in and out.",
+      "chapter": null
+    },
+    {
+      "id": 104,
+      "start": 251.52,
+      "end": 253.14,
+      "text": "Keep making your way to Opera Ring",
+      "chapter": null
+    },
+    {
+      "id": 105,
+      "start": 253.14,
+      "end": 254.74,
+      "text": "while Rick gives some important",
+      "chapter": null
+    },
+    {
+      "id": 106,
+      "start": 254.74,
+      "end": 256.24,
+      "text": "and equally crucial",
+      "chapter": null
+    },
+    {
+      "id": 107,
+      "start": 256.24,
+      "end": 257.92,
+      "text": "historical background.",
+      "chapter": null
+    },
+    {
+      "id": 108,
+      "start": 259.0,
+      "end": 261.42,
+      "text": "The Ringstrasse dates from the mid-1800s",
+      "chapter": null
+    },
+    {
+      "id": 109,
+      "start": 261.42,
+      "end": 262.82,
+      "text": "when Vienna was in its prime.",
+      "chapter": null
+    },
+    {
+      "id": 110,
+      "start": 262.82,
+      "end": 265.24,
+      "text": "The street was once the city wall",
+      "chapter": null
+    },
+    {
+      "id": 111,
+      "start": 265.24,
+      "end": 267.2,
+      "text": "that surrounded the town in medieval times.",
+      "chapter": null
+    },
+    {
+      "id": 112,
+      "start": 267.96,
+      "end": 268.88,
+      "text": "By 1860,",
+      "chapter": null
+    },
+    {
+      "id": 113,
+      "start": 269.3,
+      "end": 271.44,
+      "text": "Vienna was expanding beyond its walls.",
+      "chapter": null
+    },
+    {
+      "id": 114,
+      "start": 272.14,
+      "end": 273.2,
+      "text": "Emperor Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 115,
+      "start": 273.2,
+      "end": 275.38,
+      "text": "ordered the ingrown wall torn down",
+      "chapter": null
+    },
+    {
+      "id": 116,
+      "start": 275.38,
+      "end": 277.06,
+      "text": "and replaced with a broad boulevard.",
+      "chapter": null
+    },
+    {
+      "id": 117,
+      "start": 277.96,
+      "end": 280.14,
+      "text": "The new street was 190 feet wide",
+      "chapter": null
+    },
+    {
+      "id": 118,
+      "start": 280.14,
+      "end": 281.54,
+      "text": "and nearly three miles long",
+      "chapter": null
+    },
+    {
+      "id": 119,
+      "start": 281.54,
+      "end": 283.08,
+      "text": "arcing around the city's core.",
+      "chapter": null
+    },
+    {
+      "id": 120,
+      "start": 283.88,
+      "end": 285.86,
+      "text": "Horse-drawn trams clip-clopped along.",
+      "chapter": null
+    },
+    {
+      "id": 121,
+      "start": 286.26,
+      "end": 287.74,
+      "text": "It was lined with leafy parks",
+      "chapter": null
+    },
+    {
+      "id": 122,
+      "start": 287.74,
+      "end": 289.56,
+      "text": "and Vienna's most important buildings,",
+      "chapter": null
+    },
+    {
+      "id": 123,
+      "start": 289.9,
+      "end": 292.18,
+      "text": "city hall, parliament, stock exchange,",
+      "chapter": null
+    },
+    {
+      "id": 124,
+      "start": 292.18,
+      "end": 293.5,
+      "text": "the ritziest cafes,",
+      "chapter": null
+    },
+    {
+      "id": 125,
+      "start": 293.88,
+      "end": 295.1,
+      "text": "the theater, art museum,",
+      "chapter": null
+    },
+    {
+      "id": 126,
+      "start": 295.38,
+      "end": 296.74,
+      "text": "and the opera house.",
+      "chapter": null
+    },
+    {
+      "id": 127,
+      "start": 297.76,
+      "end": 299.14,
+      "text": "Buildings were state-of-the-art,",
+      "chapter": null
+    },
+    {
+      "id": 128,
+      "start": 299.32,
+      "end": 300.4,
+      "text": "but decorated in styles",
+      "chapter": null
+    },
+    {
+      "id": 129,
+      "start": 300.4,
+      "end": 301.42,
+      "text": "that echoed the past.",
+      "chapter": null
+    },
+    {
+      "id": 130,
+      "start": 302.16,
+      "end": 303.56,
+      "text": "Some were neoclassical,",
+      "chapter": null
+    },
+    {
+      "id": 131,
+      "start": 303.82,
+      "end": 305.46,
+      "text": "with Greek columns and Roman arches.",
+      "chapter": null
+    },
+    {
+      "id": 132,
+      "start": 306.14,
+      "end": 308.18,
+      "text": "Neo-Gothic looked like a medieval church,",
+      "chapter": null
+    },
+    {
+      "id": 133,
+      "start": 308.46,
+      "end": 309.08,
+      "text": "and so on.",
+      "chapter": null
+    },
+    {
+      "id": 134,
+      "start": 310.1,
+      "end": 311.6,
+      "text": "Vienna's incredible transformation",
+      "chapter": null
+    },
+    {
+      "id": 135,
+      "start": 311.6,
+      "end": 313.42,
+      "text": "was overseen by three people,",
+      "chapter": null
+    },
+    {
+      "id": 136,
+      "start": 313.98,
+      "end": 315.06,
+      "text": "Emperor Franz Josef,",
+      "chapter": null
+    },
+    {
+      "id": 137,
+      "start": 315.1,
+      "end": 316.6,
+      "text": "who ruled for 68 years",
+      "chapter": null
+    },
+    {
+      "id": 138,
+      "start": 316.6,
+      "end": 317.94,
+      "text": "during Vienna's Golden Age,",
+      "chapter": null
+    },
+    {
+      "id": 139,
+      "start": 318.46,
+      "end": 319.52,
+      "text": "Mayor Karl Ludwig,",
+      "chapter": null
+    },
+    {
+      "id": 140,
+      "start": 319.52,
+      "end": 322.14,
+      "text": "and Chief Architect Otto Wagner.",
+      "chapter": null
+    },
+    {
+      "id": 141,
+      "start": 322.82,
+      "end": 324.26,
+      "text": "In a few short decades,",
+      "chapter": null
+    },
+    {
+      "id": 142,
+      "start": 324.7,
+      "end": 325.98,
+      "text": "they turned the Ringstrasse",
+      "chapter": null
+    },
+    {
+      "id": 143,
+      "start": 325.98,
+      "end": 327.96,
+      "text": "into the wonder of Europe.",
+      "chapter": null
+    },
+    {
+      "id": 144,
+      "start": 329.0,
+      "end": 330.72,
+      "text": "We're almost ready to roll.",
+      "chapter": null
+    },
+    {
+      "id": 145,
+      "start": 331.2,
+      "end": 333.14,
+      "text": "But don't actually get on board",
+      "chapter": null
+    },
+    {
+      "id": 146,
+      "start": 333.14,
+      "end": 334.66,
+      "text": "until we say so.",
+      "chapter": null
+    },
+    {
+      "id": 147,
+      "start": 335.22,
+      "end": 337.76,
+      "text": "Remember, we're catching tram number two",
+      "chapter": null
+    },
+    {
+      "id": 148,
+      "start": 337.76,
+      "end": 339.4,
+      "text": "at the Opera Ring tram stop.",
+      "chapter": null
+    },
+    {
+      "id": 149,
+      "start": 339.74,
+      "end": 342.32,
+      "text": "The stop is in the middle of the Ringstrasse,",
+      "chapter": null
+    },
+    {
+      "id": 150,
+      "start": 342.58,
+      "end": 344.0,
+      "text": "in front of the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 151,
+      "start": 344.48,
+      "end": 345.92,
+      "text": "Catch the tram that's going",
+      "chapter": null
+    },
+    {
+      "id": 152,
+      "start": 345.92,
+      "end": 347.88,
+      "text": "counterclockwise around the ring.",
+      "chapter": null
+    },
+    {
+      "id": 153,
+      "start": 347.88,
+      "end": 349.64,
+      "text": "That's to the right,",
+      "chapter": null
+    },
+    {
+      "id": 154,
+      "start": 349.84,
+      "end": 350.92,
+      "text": "as you face the opera.",
+      "chapter": null
+    },
+    {
+      "id": 155,
+      "start": 351.26,
+      "end": 352.8,
+      "text": "Against the car traffic.",
+      "chapter": null
+    },
+    {
+      "id": 156,
+      "start": 353.18,
+      "end": 355.84,
+      "text": "In direction of Friedrich Engels' plots.",
+      "chapter": null
+    },
+    {
+      "id": 157,
+      "start": 356.1,
+      "end": 357.16,
+      "text": "Okay, okay.",
+      "chapter": null
+    },
+    {
+      "id": 158,
+      "start": 357.5,
+      "end": 358.66,
+      "text": "I think they get it.",
+      "chapter": null
+    },
+    {
+      "id": 159,
+      "start": 359.56,
+      "end": 361.0,
+      "text": "Are you ready to board?",
+      "chapter": null
+    },
+    {
+      "id": 160,
+      "start": 361.46,
+      "end": 363.04,
+      "text": "I'm ready already.",
+      "chapter": null
+    },
+    {
+      "id": 161,
+      "start": 363.68,
+      "end": 365.82,
+      "text": "To synchronize this tour with the tram,",
+      "chapter": null
+    },
+    {
+      "id": 162,
+      "start": 366.06,
+      "end": 367.82,
+      "text": "you'll want to start the next track",
+      "chapter": null
+    },
+    {
+      "id": 163,
+      "start": 367.82,
+      "end": 369.3,
+      "text": "once you're on board",
+      "chapter": null
+    },
+    {
+      "id": 164,
+      "start": 369.3,
+      "end": 370.86,
+      "text": "and the tram is pulling out.",
+      "chapter": null
+    },
+    {
+      "id": 165,
+      "start": 371.28,
+      "end": 373.1,
+      "text": "On board and pulling out.",
+      "chapter": null
+    },
+    {
+      "id": 166,
+      "start": 373.46,
+      "end": 373.84,
+      "text": "Got it.",
+      "chapter": null
+    },
+    {
+      "id": 167,
+      "start": 373.84,
+      "end": 375.98,
+      "text": "So, pause the audio tour,",
+      "chapter": null
+    },
+    {
+      "id": 168,
+      "start": 376.46,
+      "end": 377.24,
+      "text": "board the tram,",
+      "chapter": null
+    },
+    {
+      "id": 169,
+      "start": 377.46,
+      "end": 380.18,
+      "text": "and restart it as soon as the tram starts moving.",
+      "chapter": null
+    },
+    {
+      "id": 170,
+      "start": 380.9,
+      "end": 381.86,
+      "text": "See you on board.",
+      "chapter": null
+    },
+    {
+      "id": 171,
+      "start": 388.68,
+      "end": 390.42,
+      "text": "Opera and Ring tram stop.",
+      "chapter": null
+    },
+    {
+      "id": 172,
+      "start": 391.22,
+      "end": 393.58,
+      "text": "By now, you should be on board",
+      "chapter": null
+    },
+    {
+      "id": 173,
+      "start": 393.58,
+      "end": 396.04,
+      "text": "with your tram pulling out of Opera Ring.",
+      "chapter": null
+    },
+    {
+      "id": 174,
+      "start": 396.04,
+      "end": 398.28,
+      "text": "Just past the Opera House,",
+      "chapter": null
+    },
+    {
+      "id": 175,
+      "start": 398.5,
+      "end": 401.6,
+      "text": "look left down the city's main pedestrian drag,",
+      "chapter": null
+    },
+    {
+      "id": 176,
+      "start": 402.0,
+      "end": 402.96,
+      "text": "Kärntnerstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 177,
+      "start": 403.68,
+      "end": 405.96,
+      "text": "This leads to St. Stephen's Cathedral",
+      "chapter": null
+    },
+    {
+      "id": 178,
+      "start": 405.96,
+      "end": 407.78,
+      "text": "with its zigzag mosaic roof.",
+      "chapter": null
+    },
+    {
+      "id": 179,
+      "start": 408.68,
+      "end": 411.76,
+      "text": "This tram tour makes a 360-degree circle",
+      "chapter": null
+    },
+    {
+      "id": 180,
+      "start": 411.76,
+      "end": 413.08,
+      "text": "around that cathedral.",
+      "chapter": null
+    },
+    {
+      "id": 181,
+      "start": 414.02,
+      "end": 414.56,
+      "text": "On the way,",
+      "chapter": null
+    },
+    {
+      "id": 182,
+      "start": 414.8,
+      "end": 417.3,
+      "text": "we'll always stay just about this same distance",
+      "chapter": null
+    },
+    {
+      "id": 183,
+      "start": 417.3,
+      "end": 419.58,
+      "text": "from the great church that marks Vienna's center.",
+      "chapter": null
+    },
+    {
+      "id": 184,
+      "start": 419.58,
+      "end": 421.96,
+      "text": "As the tram starts up,",
+      "chapter": null
+    },
+    {
+      "id": 185,
+      "start": 422.28,
+      "end": 423.46,
+      "text": "look out the right-hand side.",
+      "chapter": null
+    },
+    {
+      "id": 186,
+      "start": 424.2,
+      "end": 427.28,
+      "text": "You'll be passing a string of Vienna's finest five-star hotels.",
+      "chapter": null
+    },
+    {
+      "id": 187,
+      "start": 428.66,
+      "end": 429.72,
+      "text": "After a few blocks,",
+      "chapter": null
+    },
+    {
+      "id": 188,
+      "start": 429.8,
+      "end": 431.88,
+      "text": "on the right is Hotel Imperial.",
+      "chapter": null
+    },
+    {
+      "id": 189,
+      "start": 432.7,
+      "end": 435.44,
+      "text": "It's been the choice of every visiting big shot",
+      "chapter": null
+    },
+    {
+      "id": 190,
+      "start": 435.44,
+      "end": 437.94,
+      "text": "from Queen Elizabeth to the Rolling Stones.",
+      "chapter": null
+    },
+    {
+      "id": 191,
+      "start": 439.28,
+      "end": 440.1,
+      "text": "Around the corner,",
+      "chapter": null
+    },
+    {
+      "id": 192,
+      "start": 440.36,
+      "end": 441.7,
+      "text": "just before the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 193,
+      "start": 441.76,
+      "end": 442.68,
+      "text": "is a big square",
+      "chapter": null
+    },
+    {
+      "id": 194,
+      "start": 442.68,
+      "end": 444.06,
+      "text": "with an equestrian statue",
+      "chapter": null
+    },
+    {
+      "id": 195,
+      "start": 444.06,
+      "end": 446.18,
+      "text": "of Prince Charles Schwarzenberg,",
+      "chapter": null
+    },
+    {
+      "id": 196,
+      "start": 446.18,
+      "end": 449.2,
+      "text": "an Austrian military hero who fought Napoleon.",
+      "chapter": null
+    },
+    {
+      "id": 197,
+      "start": 450.78,
+      "end": 452.18,
+      "text": "In the distance beyond the prince,",
+      "chapter": null
+    },
+    {
+      "id": 198,
+      "start": 452.18,
+      "end": 453.8,
+      "text": "at the far end of the long square,",
+      "chapter": null
+    },
+    {
+      "id": 199,
+      "start": 454.18,
+      "end": 457.02,
+      "text": "stands a fountain with a big colonnade just behind it.",
+      "chapter": null
+    },
+    {
+      "id": 200,
+      "start": 457.42,
+      "end": 458.94,
+      "text": "This is the Russian monument.",
+      "chapter": null
+    },
+    {
+      "id": 201,
+      "start": 459.4,
+      "end": 460.74,
+      "text": "It was built in 1945",
+      "chapter": null
+    },
+    {
+      "id": 202,
+      "start": 460.74,
+      "end": 462.72,
+      "text": "as a forced thank you to the Soviets",
+      "chapter": null
+    },
+    {
+      "id": 203,
+      "start": 462.72,
+      "end": 465.0,
+      "text": "for liberating Austria from the Nazis.",
+      "chapter": null
+    },
+    {
+      "id": 204,
+      "start": 466.12,
+      "end": 467.16,
+      "text": "Formerly a sore point,",
+      "chapter": null
+    },
+    {
+      "id": 205,
+      "start": 467.4,
+      "end": 469.32,
+      "text": "now the monument is just ignored.",
+      "chapter": null
+    },
+    {
+      "id": 206,
+      "start": 469.32,
+      "end": 473.8,
+      "text": "Our next stop is Schwarzenberg Plots.",
+      "chapter": null
+    },
+    {
+      "id": 207,
+      "start": 474.26,
+      "end": 475.7,
+      "text": "That's where we'll pick up our tour",
+      "chapter": null
+    },
+    {
+      "id": 208,
+      "start": 475.7,
+      "end": 476.9,
+      "text": "on the next track.",
+      "chapter": null
+    },
+    {
+      "id": 209,
+      "start": 477.4,
+      "end": 478.42,
+      "text": "If you're not there yet,",
+      "chapter": null
+    },
+    {
+      "id": 210,
+      "start": 478.74,
+      "end": 480.08,
+      "text": "pause the audio tour now",
+      "chapter": null
+    },
+    {
+      "id": 211,
+      "start": 480.08,
+      "end": 482.54,
+      "text": "and restart it at Schwarzenberg Plots",
+      "chapter": null
+    },
+    {
+      "id": 212,
+      "start": 482.54,
+      "end": 484.48,
+      "text": "as soon as the tram starts leaving.",
+      "chapter": null
+    },
+    {
+      "id": 213,
+      "start": 484.98,
+      "end": 485.62,
+      "text": "See you then.",
+      "chapter": null
+    },
+    {
+      "id": 214,
+      "start": 492.38,
+      "end": 493.34,
+      "text": "Schwarzenberg Plots",
+      "chapter": null
+    },
+    {
+      "id": 215,
+      "start": 493.34,
+      "end": 496.48,
+      "text": "As the tram leaves the stop,",
+      "chapter": null
+    },
+    {
+      "id": 216,
+      "start": 496.88,
+      "end": 498.32,
+      "text": "look out the right-hand side.",
+      "chapter": null
+    },
+    {
+      "id": 217,
+      "start": 498.58,
+      "end": 500.46,
+      "text": "Three blocks past the stop,",
+      "chapter": null
+    },
+    {
+      "id": 218,
+      "start": 500.66,
+      "end": 502.52,
+      "text": "you reach the huge Stadtpark,",
+      "chapter": null
+    },
+    {
+      "id": 219,
+      "start": 502.68,
+      "end": 503.54,
+      "text": "or City Park.",
+      "chapter": null
+    },
+    {
+      "id": 220,
+      "start": 504.48,
+      "end": 505.56,
+      "text": "At the beginning of the park,",
+      "chapter": null
+    },
+    {
+      "id": 221,
+      "start": 505.78,
+      "end": 508.08,
+      "text": "you'll see a gold and cream concert hall",
+      "chapter": null
+    },
+    {
+      "id": 222,
+      "start": 508.08,
+      "end": 509.02,
+      "text": "behind the trees.",
+      "chapter": null
+    },
+    {
+      "id": 223,
+      "start": 510.02,
+      "end": 511.34,
+      "text": "This is the Coorsalon,",
+      "chapter": null
+    },
+    {
+      "id": 224,
+      "start": 512.02,
+      "end": 513.44,
+      "text": "opened in 1867,",
+      "chapter": null
+    },
+    {
+      "id": 225,
+      "start": 513.82,
+      "end": 516.36,
+      "text": "where the Strauss brothers hosted many waltzes.",
+      "chapter": null
+    },
+    {
+      "id": 226,
+      "start": 517.22,
+      "end": 520.06,
+      "text": "Today, touristy Strauss concerts are held here.",
+      "chapter": null
+    },
+    {
+      "id": 227,
+      "start": 520.06,
+      "end": 521.52,
+      "text": "If the weather's nice,",
+      "chapter": null
+    },
+    {
+      "id": 228,
+      "start": 521.76,
+      "end": 523.3,
+      "text": "consider hopping off at the next stop",
+      "chapter": null
+    },
+    {
+      "id": 229,
+      "start": 523.3,
+      "end": 524.4,
+      "text": "for a stroll in the park.",
+      "chapter": null
+    },
+    {
+      "id": 230,
+      "start": 525.2,
+      "end": 526.72,
+      "text": "But we're continuing on.",
+      "chapter": null
+    },
+    {
+      "id": 231,
+      "start": 527.52,
+      "end": 530.3,
+      "text": "Our next stop is Vyberggasse,",
+      "chapter": null
+    },
+    {
+      "id": 232,
+      "start": 530.74,
+      "end": 532.54,
+      "text": "so pause the audio tour now",
+      "chapter": null
+    },
+    {
+      "id": 233,
+      "start": 532.54,
+      "end": 534.12,
+      "text": "and restart it once the tram",
+      "chapter": null
+    },
+    {
+      "id": 234,
+      "start": 534.12,
+      "end": 535.44,
+      "text": "starts leaving that stop.",
+      "chapter": null
+    },
+    {
+      "id": 235,
+      "start": 542.28,
+      "end": 542.84,
+      "text": "Vyberggasse",
+      "chapter": null
+    },
+    {
+      "id": 236,
+      "start": 542.84,
+      "end": 545.26,
+      "text": "At the tram stop,",
+      "chapter": null
+    },
+    {
+      "id": 237,
+      "start": 545.4,
+      "end": 546.08,
+      "text": "look to the right,",
+      "chapter": null
+    },
+    {
+      "id": 238,
+      "start": 546.34,
+      "end": 546.9,
+      "text": "through the gate,",
+      "chapter": null
+    },
+    {
+      "id": 239,
+      "start": 547.3,
+      "end": 548.16,
+      "text": "into the city park.",
+      "chapter": null
+    },
+    {
+      "id": 240,
+      "start": 548.16,
+      "end": 549.68,
+      "text": "You may catch a glimpse",
+      "chapter": null
+    },
+    {
+      "id": 241,
+      "start": 549.68,
+      "end": 550.96,
+      "text": "of the gilded statue",
+      "chapter": null
+    },
+    {
+      "id": 242,
+      "start": 550.96,
+      "end": 552.32,
+      "text": "of the waltz king,",
+      "chapter": null
+    },
+    {
+      "id": 243,
+      "start": 552.54,
+      "end": 553.64,
+      "text": "Johann Strauss Jr.",
+      "chapter": null
+    },
+    {
+      "id": 244,
+      "start": 554.4,
+      "end": 555.26,
+      "text": "He holds a violin,",
+      "chapter": null
+    },
+    {
+      "id": 245,
+      "start": 555.56,
+      "end": 557.46,
+      "text": "as he did when he conducted his orchestra,",
+      "chapter": null
+    },
+    {
+      "id": 246,
+      "start": 557.74,
+      "end": 558.54,
+      "text": "whipping his fans",
+      "chapter": null
+    },
+    {
+      "id": 247,
+      "start": 558.54,
+      "end": 560.36,
+      "text": "into a three-quarter-time frenzy.",
+      "chapter": null
+    },
+    {
+      "id": 248,
+      "start": 561.22,
+      "end": 562.88,
+      "text": "The inviting greenery of Stadtpark",
+      "chapter": null
+    },
+    {
+      "id": 249,
+      "start": 562.88,
+      "end": 565.06,
+      "text": "honors many great Viennese musicians",
+      "chapter": null
+    },
+    {
+      "id": 250,
+      "start": 565.06,
+      "end": 567.02,
+      "text": "and composers with statues.",
+      "chapter": null
+    },
+    {
+      "id": 251,
+      "start": 568.24,
+      "end": 569.36,
+      "text": "Just kick back",
+      "chapter": null
+    },
+    {
+      "id": 252,
+      "start": 569.36,
+      "end": 571.38,
+      "text": "until we reach the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 253,
+      "start": 571.8,
+      "end": 572.44,
+      "text": "Stubentor.",
+      "chapter": null
+    },
+    {
+      "id": 254,
+      "start": 572.92,
+      "end": 574.42,
+      "text": "So pause the audio tour now",
+      "chapter": null
+    },
+    {
+      "id": 255,
+      "start": 574.42,
+      "end": 575.3,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 256,
+      "start": 575.3,
+      "end": 576.8,
+      "text": "once we leave Stubentor.",
+      "chapter": null
+    },
+    {
+      "id": 257,
+      "start": 578.16,
+      "end": 584.6,
+      "text": "Stubentor.",
+      "chapter": null
+    },
+    {
+      "id": 258,
+      "start": 585.98,
+      "end": 586.94,
+      "text": "Look to the left",
+      "chapter": null
+    },
+    {
+      "id": 259,
+      "start": 586.94,
+      "end": 588.2,
+      "text": "as you pull out from the stop.",
+      "chapter": null
+    },
+    {
+      "id": 260,
+      "start": 588.56,
+      "end": 589.44,
+      "text": "At the end of the park,",
+      "chapter": null
+    },
+    {
+      "id": 261,
+      "start": 589.56,
+      "end": 590.76,
+      "text": "a green statue honors",
+      "chapter": null
+    },
+    {
+      "id": 262,
+      "start": 590.76,
+      "end": 591.7,
+      "text": "the popular mayor",
+      "chapter": null
+    },
+    {
+      "id": 263,
+      "start": 591.7,
+      "end": 592.88,
+      "text": "who reshaped Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 264,
+      "start": 593.1,
+      "end": 594.16,
+      "text": "Dr. Carl Luger.",
+      "chapter": null
+    },
+    {
+      "id": 265,
+      "start": 595.32,
+      "end": 596.3,
+      "text": "Around 1900,",
+      "chapter": null
+    },
+    {
+      "id": 266,
+      "start": 596.76,
+      "end": 597.74,
+      "text": "Luger modernized",
+      "chapter": null
+    },
+    {
+      "id": 267,
+      "start": 597.74,
+      "end": 598.82,
+      "text": "the city's infrastructure,",
+      "chapter": null
+    },
+    {
+      "id": 268,
+      "start": 599.28,
+      "end": 600.88,
+      "text": "including turning the tram system",
+      "chapter": null
+    },
+    {
+      "id": 269,
+      "start": 600.88,
+      "end": 602.56,
+      "text": "from horsepower to electricity.",
+      "chapter": null
+    },
+    {
+      "id": 270,
+      "start": 603.08,
+      "end": 604.24,
+      "text": "But in recent years,",
+      "chapter": null
+    },
+    {
+      "id": 271,
+      "start": 604.34,
+      "end": 605.5,
+      "text": "he's fallen out of favor",
+      "chapter": null
+    },
+    {
+      "id": 272,
+      "start": 605.5,
+      "end": 606.52,
+      "text": "with the Viennese.",
+      "chapter": null
+    },
+    {
+      "id": 273,
+      "start": 606.96,
+      "end": 608.18,
+      "text": "More on that later.",
+      "chapter": null
+    },
+    {
+      "id": 274,
+      "start": 609.24,
+      "end": 610.72,
+      "text": "For now, look right again.",
+      "chapter": null
+    },
+    {
+      "id": 275,
+      "start": 611.0,
+      "end": 612.28,
+      "text": "The big red brick building",
+      "chapter": null
+    },
+    {
+      "id": 276,
+      "start": 612.28,
+      "end": 613.78,
+      "text": "is the Museum of Applied Art,",
+      "chapter": null
+    },
+    {
+      "id": 277,
+      "start": 614.06,
+      "end": 615.16,
+      "text": "which displays furniture",
+      "chapter": null
+    },
+    {
+      "id": 278,
+      "start": 615.16,
+      "end": 616.5,
+      "text": "and design through the ages.",
+      "chapter": null
+    },
+    {
+      "id": 279,
+      "start": 617.34,
+      "end": 618.44,
+      "text": "A block further on the right,",
+      "chapter": null
+    },
+    {
+      "id": 280,
+      "start": 618.54,
+      "end": 619.64,
+      "text": "the long, white building,",
+      "chapter": null
+    },
+    {
+      "id": 281,
+      "start": 619.72,
+      "end": 621.36,
+      "text": "was the Austrian Ministry of War.",
+      "chapter": null
+    },
+    {
+      "id": 282,
+      "start": 621.76,
+      "end": 623.32,
+      "text": "This was the Austrian Pentagon,",
+      "chapter": null
+    },
+    {
+      "id": 283,
+      "start": 623.56,
+      "end": 624.42,
+      "text": "back when the country",
+      "chapter": null
+    },
+    {
+      "id": 284,
+      "start": 624.42,
+      "end": 625.38,
+      "text": "was a major power.",
+      "chapter": null
+    },
+    {
+      "id": 285,
+      "start": 625.94,
+      "end": 627.7,
+      "text": "The equestrian statue at the entrance",
+      "chapter": null
+    },
+    {
+      "id": 286,
+      "start": 627.7,
+      "end": 629.48,
+      "text": "is Field Marshal Radetzky.",
+      "chapter": null
+    },
+    {
+      "id": 287,
+      "start": 629.96,
+      "end": 631.7,
+      "text": "He was Franz Josef's top general",
+      "chapter": null
+    },
+    {
+      "id": 288,
+      "start": 631.7,
+      "end": 632.7,
+      "text": "and was immortalized",
+      "chapter": null
+    },
+    {
+      "id": 289,
+      "start": 632.7,
+      "end": 634.1,
+      "text": "by Johann Strauss Sr.'s",
+      "chapter": null
+    },
+    {
+      "id": 290,
+      "start": 634.1,
+      "end": 635.14,
+      "text": "Radetzky March.",
+      "chapter": null
+    },
+    {
+      "id": 291,
+      "start": 636.0,
+      "end": 637.88,
+      "text": "Radetzky is pointing across the street",
+      "chapter": null
+    },
+    {
+      "id": 292,
+      "start": 637.88,
+      "end": 638.92,
+      "text": "toward the Art Nouveau",
+      "chapter": null
+    },
+    {
+      "id": 293,
+      "start": 638.92,
+      "end": 640.38,
+      "text": "Post Office Savings Bank.",
+      "chapter": null
+    },
+    {
+      "id": 294,
+      "start": 640.8,
+      "end": 641.5,
+      "text": "It's on the left,",
+      "chapter": null
+    },
+    {
+      "id": 295,
+      "start": 641.68,
+      "end": 642.96,
+      "text": "set back on a little square.",
+      "chapter": null
+    },
+    {
+      "id": 296,
+      "start": 643.54,
+      "end": 644.74,
+      "text": "Designed by Otto Wagner,",
+      "chapter": null
+    },
+    {
+      "id": 297,
+      "start": 645.0,
+      "end": 646.76,
+      "text": "it's the only secessionist building",
+      "chapter": null
+    },
+    {
+      "id": 298,
+      "start": 646.76,
+      "end": 647.52,
+      "text": "on the ring.",
+      "chapter": null
+    },
+    {
+      "id": 299,
+      "start": 648.26,
+      "end": 650.02,
+      "text": "More on Wagner later,",
+      "chapter": null
+    },
+    {
+      "id": 300,
+      "start": 650.26,
+      "end": 650.92,
+      "text": "but for now,",
+      "chapter": null
+    },
+    {
+      "id": 301,
+      "start": 651.08,
+      "end": 652.5,
+      "text": "you can pause the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 302,
+      "start": 652.5,
+      "end": 653.68,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 303,
+      "start": 653.68,
+      "end": 655.7,
+      "text": "as you leave the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 304,
+      "start": 655.7,
+      "end": 657.8,
+      "text": "Julius Robb Platts.",
+      "chapter": null
+    },
+    {
+      "id": 305,
+      "start": 664.12,
+      "end": 665.62,
+      "text": "Julius Robb Platts.",
+      "chapter": null
+    },
+    {
+      "id": 306,
+      "start": 666.86,
+      "end": 668.56,
+      "text": "Warning, we'll be hopping off the tram",
+      "chapter": null
+    },
+    {
+      "id": 307,
+      "start": 668.56,
+      "end": 669.36,
+      "text": "at the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 308,
+      "start": 669.84,
+      "end": 671.32,
+      "text": "For now, look to the right.",
+      "chapter": null
+    },
+    {
+      "id": 309,
+      "start": 671.86,
+      "end": 673.1,
+      "text": "Immediately past the stop,",
+      "chapter": null
+    },
+    {
+      "id": 310,
+      "start": 673.18,
+      "end": 674.86,
+      "text": "where the tram makes a sharp left turn,",
+      "chapter": null
+    },
+    {
+      "id": 311,
+      "start": 675.18,
+      "end": 676.62,
+      "text": "is a white-domed building",
+      "chapter": null
+    },
+    {
+      "id": 312,
+      "start": 676.62,
+      "end": 677.54,
+      "text": "on your right.",
+      "chapter": null
+    },
+    {
+      "id": 313,
+      "start": 678.12,
+      "end": 679.54,
+      "text": "This is the Urania,",
+      "chapter": null
+    },
+    {
+      "id": 314,
+      "start": 679.72,
+      "end": 682.04,
+      "text": "Franz Josef's 1910 observatory.",
+      "chapter": null
+    },
+    {
+      "id": 315,
+      "start": 682.92,
+      "end": 683.84,
+      "text": "Behind the Urania,",
+      "chapter": null
+    },
+    {
+      "id": 316,
+      "start": 684.16,
+      "end": 685.46,
+      "text": "look to the distant horizon",
+      "chapter": null
+    },
+    {
+      "id": 317,
+      "start": 685.46,
+      "end": 687.24,
+      "text": "visually tracing the line of the canal.",
+      "chapter": null
+    },
+    {
+      "id": 318,
+      "start": 687.84,
+      "end": 689.72,
+      "text": "You may glimpse the huge red cars",
+      "chapter": null
+    },
+    {
+      "id": 319,
+      "start": 689.72,
+      "end": 690.98,
+      "text": "of a giant Ferris wheel.",
+      "chapter": null
+    },
+    {
+      "id": 320,
+      "start": 691.6,
+      "end": 692.62,
+      "text": "The 100-year-old wheel",
+      "chapter": null
+    },
+    {
+      "id": 321,
+      "start": 692.62,
+      "end": 693.84,
+      "text": "dominates Vienna's",
+      "chapter": null
+    },
+    {
+      "id": 322,
+      "start": 693.84,
+      "end": 695.22,
+      "text": "Prater Amusement Park,",
+      "chapter": null
+    },
+    {
+      "id": 323,
+      "start": 695.52,
+      "end": 697.18,
+      "text": "a fun and characteristically",
+      "chapter": null
+    },
+    {
+      "id": 324,
+      "start": 697.18,
+      "end": 698.22,
+      "text": "Viennese place.",
+      "chapter": null
+    },
+    {
+      "id": 325,
+      "start": 698.78,
+      "end": 700.4,
+      "text": "Now, get ready to hop off.",
+      "chapter": null
+    },
+    {
+      "id": 326,
+      "start": 701.12,
+      "end": 702.96,
+      "text": "Yes, prepare to get off the tram.",
+      "chapter": null
+    },
+    {
+      "id": 327,
+      "start": 703.46,
+      "end": 705.44,
+      "text": "The next stop, Schwedenplatz.",
+      "chapter": null
+    },
+    {
+      "id": 328,
+      "start": 706.0,
+      "end": 707.28,
+      "text": "You'll get off the tram there",
+      "chapter": null
+    },
+    {
+      "id": 329,
+      "start": 707.28,
+      "end": 709.06,
+      "text": "to change to tram number one.",
+      "chapter": null
+    },
+    {
+      "id": 330,
+      "start": 709.5,
+      "end": 710.54,
+      "text": "We'll see you on the platform.",
+      "chapter": null
+    },
+    {
+      "id": 331,
+      "start": 710.54,
+      "end": 721.3,
+      "text": "Transfer at Schwedenplatz tram stop.",
+      "chapter": null
+    },
+    {
+      "id": 332,
+      "start": 722.26,
+      "end": 723.32,
+      "text": "Sightsee the Danube",
+      "chapter": null
+    },
+    {
+      "id": 333,
+      "start": 723.32,
+      "end": 725.22,
+      "text": "while you wait for your next tram.",
+      "chapter": null
+    },
+    {
+      "id": 334,
+      "start": 726.36,
+      "end": 728.28,
+      "text": "Hopefully, you're off the tram",
+      "chapter": null
+    },
+    {
+      "id": 335,
+      "start": 728.28,
+      "end": 730.2,
+      "text": "at the Schwedenplatz stop.",
+      "chapter": null
+    },
+    {
+      "id": 336,
+      "start": 730.68,
+      "end": 731.12,
+      "text": "No!",
+      "chapter": null
+    },
+    {
+      "id": 337,
+      "start": 731.8,
+      "end": 733.32,
+      "text": "I forgot to get off,",
+      "chapter": null
+    },
+    {
+      "id": 338,
+      "start": 733.32,
+      "end": 735.08,
+      "text": "and now I'm pulling away!",
+      "chapter": null
+    },
+    {
+      "id": 339,
+      "start": 735.08,
+      "end": 735.44,
+      "text": "Yay!",
+      "chapter": null
+    },
+    {
+      "id": 340,
+      "start": 736.86,
+      "end": 738.06,
+      "text": "Good grief.",
+      "chapter": null
+    },
+    {
+      "id": 341,
+      "start": 738.9,
+      "end": 740.9,
+      "text": "We'll do a little sightseeing here",
+      "chapter": null
+    },
+    {
+      "id": 342,
+      "start": 740.9,
+      "end": 742.2,
+      "text": "before we continue on",
+      "chapter": null
+    },
+    {
+      "id": 343,
+      "start": 742.2,
+      "end": 744.16,
+      "text": "transferring to tram number one.",
+      "chapter": null
+    },
+    {
+      "id": 344,
+      "start": 744.96,
+      "end": 745.4,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 345,
+      "start": 745.52,
+      "end": 747.2,
+      "text": "tram number one is on track B,",
+      "chapter": null
+    },
+    {
+      "id": 346,
+      "start": 747.36,
+      "end": 748.3,
+      "text": "the next track over",
+      "chapter": null
+    },
+    {
+      "id": 347,
+      "start": 748.3,
+      "end": 749.42,
+      "text": "from where you got off.",
+      "chapter": null
+    },
+    {
+      "id": 348,
+      "start": 749.86,
+      "end": 751.36,
+      "text": "You could check the electronic board",
+      "chapter": null
+    },
+    {
+      "id": 349,
+      "start": 751.36,
+      "end": 752.82,
+      "text": "to see when the next tram arrives,",
+      "chapter": null
+    },
+    {
+      "id": 350,
+      "start": 752.96,
+      "end": 753.52,
+      "text": "but really,",
+      "chapter": null
+    },
+    {
+      "id": 351,
+      "start": 753.78,
+      "end": 754.34,
+      "text": "they come along",
+      "chapter": null
+    },
+    {
+      "id": 352,
+      "start": 754.34,
+      "end": 755.5,
+      "text": "every five or ten minutes,",
+      "chapter": null
+    },
+    {
+      "id": 353,
+      "start": 755.64,
+      "end": 756.96,
+      "text": "so I wouldn't worry about it.",
+      "chapter": null
+    },
+    {
+      "id": 354,
+      "start": 757.64,
+      "end": 759.04,
+      "text": "Let's take some time here.",
+      "chapter": null
+    },
+    {
+      "id": 355,
+      "start": 760.0,
+      "end": 761.5,
+      "text": "Start walking toward the river.",
+      "chapter": null
+    },
+    {
+      "id": 356,
+      "start": 761.5,
+      "end": 762.84,
+      "text": "You'll need to cross",
+      "chapter": null
+    },
+    {
+      "id": 357,
+      "start": 762.84,
+      "end": 764.08,
+      "text": "that five-lane street.",
+      "chapter": null
+    },
+    {
+      "id": 358,
+      "start": 764.54,
+      "end": 765.18,
+      "text": "Take your time.",
+      "chapter": null
+    },
+    {
+      "id": 359,
+      "start": 765.56,
+      "end": 766.66,
+      "text": "There's a crosswalk nearby.",
+      "chapter": null
+    },
+    {
+      "id": 360,
+      "start": 767.44,
+      "end": 768.64,
+      "text": "We're headed for a nice",
+      "chapter": null
+    },
+    {
+      "id": 361,
+      "start": 768.64,
+      "end": 769.84,
+      "text": "outdoor viewpoint",
+      "chapter": null
+    },
+    {
+      "id": 362,
+      "start": 769.84,
+      "end": 771.06,
+      "text": "above the restaurant",
+      "chapter": null
+    },
+    {
+      "id": 363,
+      "start": 771.06,
+      "end": 772.32,
+      "text": "and the ferry dock.",
+      "chapter": null
+    },
+    {
+      "id": 364,
+      "start": 772.8,
+      "end": 774.88,
+      "text": "So cross the multi-lane street.",
+      "chapter": null
+    },
+    {
+      "id": 365,
+      "start": 775.5,
+      "end": 776.52,
+      "text": "Once on the other side,",
+      "chapter": null
+    },
+    {
+      "id": 366,
+      "start": 776.7,
+      "end": 778.2,
+      "text": "you'll find a wooden ramp",
+      "chapter": null
+    },
+    {
+      "id": 367,
+      "start": 778.2,
+      "end": 779.14,
+      "text": "that takes you up",
+      "chapter": null
+    },
+    {
+      "id": 368,
+      "start": 779.14,
+      "end": 779.82,
+      "text": "to the viewpoint.",
+      "chapter": null
+    },
+    {
+      "id": 369,
+      "start": 780.38,
+      "end": 782.1,
+      "text": "We're headed to the Danube River,",
+      "chapter": null
+    },
+    {
+      "id": 370,
+      "start": 782.24,
+      "end": 784.06,
+      "text": "one of Europe's greatest waterways,",
+      "chapter": null
+    },
+    {
+      "id": 371,
+      "start": 784.18,
+      "end": 786.9,
+      "text": "which Vienna is famously situated on.",
+      "chapter": null
+    },
+    {
+      "id": 372,
+      "start": 788.0,
+      "end": 789.78,
+      "text": "Da-da-da-dum!",
+      "chapter": null
+    },
+    {
+      "id": 373,
+      "start": 790.18,
+      "end": 790.82,
+      "text": "Bing-bing!",
+      "chapter": null
+    },
+    {
+      "id": 374,
+      "start": 790.82,
+      "end": 791.88,
+      "text": "Bing-bing!",
+      "chapter": null
+    },
+    {
+      "id": 375,
+      "start": 791.88,
+      "end": 795.18,
+      "text": "Da-da-da-dum-dum!",
+      "chapter": null
+    },
+    {
+      "id": 376,
+      "start": 795.74,
+      "end": 796.9,
+      "text": "Ah, yes.",
+      "chapter": null
+    },
+    {
+      "id": 377,
+      "start": 797.22,
+      "end": 799.1,
+      "text": "The Blue Danube Waltz.",
+      "chapter": null
+    },
+    {
+      "id": 378,
+      "start": 799.7,
+      "end": 801.24,
+      "text": "Keep climbing that wooden ramp",
+      "chapter": null
+    },
+    {
+      "id": 379,
+      "start": 801.24,
+      "end": 802.24,
+      "text": "until you get a view",
+      "chapter": null
+    },
+    {
+      "id": 380,
+      "start": 802.24,
+      "end": 804.4,
+      "text": "of the famed Blue Danube.",
+      "chapter": null
+    },
+    {
+      "id": 381,
+      "start": 804.94,
+      "end": 806.32,
+      "text": "Which, as you'll see,",
+      "chapter": null
+    },
+    {
+      "id": 382,
+      "start": 806.38,
+      "end": 807.6,
+      "text": "is not very blue.",
+      "chapter": null
+    },
+    {
+      "id": 383,
+      "start": 808.08,
+      "end": 808.46,
+      "text": "In fact,",
+      "chapter": null
+    },
+    {
+      "id": 384,
+      "start": 808.6,
+      "end": 810.14,
+      "text": "it isn't even technically",
+      "chapter": null
+    },
+    {
+      "id": 385,
+      "start": 810.14,
+      "end": 811.52,
+      "text": "the Danube River,",
+      "chapter": null
+    },
+    {
+      "id": 386,
+      "start": 811.88,
+      "end": 812.96,
+      "text": "but a stretch called",
+      "chapter": null
+    },
+    {
+      "id": 387,
+      "start": 812.96,
+      "end": 814.22,
+      "text": "the Danube Canal,",
+      "chapter": null
+    },
+    {
+      "id": 388,
+      "start": 814.98,
+      "end": 815.72,
+      "text": "a.k.a.",
+      "chapter": null
+    },
+    {
+      "id": 389,
+      "start": 815.72,
+      "end": 817.22,
+      "text": "the Baby Danube.",
+      "chapter": null
+    },
+    {
+      "id": 390,
+      "start": 817.94,
+      "end": 819.66,
+      "text": "This is one of the many arms",
+      "chapter": null
+    },
+    {
+      "id": 391,
+      "start": 819.66,
+      "end": 820.66,
+      "text": "of the Danube River.",
+      "chapter": null
+    },
+    {
+      "id": 392,
+      "start": 821.14,
+      "end": 824.3,
+      "text": "Here in Vienna, modern engineers channeled the rest of the river",
+      "chapter": null
+    },
+    {
+      "id": 393,
+      "start": 824.3,
+      "end": 826.66,
+      "text": "into a mightier stream further away.",
+      "chapter": null
+    },
+    {
+      "id": 394,
+      "start": 827.6,
+      "end": 831.74,
+      "text": "By now, you should have a full view of the Danube Canal,",
+      "chapter": null
+    },
+    {
+      "id": 395,
+      "start": 832.26,
+      "end": 836.08,
+      "text": "the squat skyscrapers across the way, and the surrounding area.",
+      "chapter": null
+    },
+    {
+      "id": 396,
+      "start": 846.34,
+      "end": 850.04,
+      "text": "From the Black Forest in Germany all the way to the Black Sea in Romania,",
+      "chapter": null
+    },
+    {
+      "id": 397,
+      "start": 850.04,
+      "end": 854.34,
+      "text": "the Danube flows 1,770 miles through 10 countries.",
+      "chapter": null
+    },
+    {
+      "id": 398,
+      "start": 854.94,
+      "end": 857.84,
+      "text": "It's Western Europe's longest river, twice as long as the Rhine.",
+      "chapter": null
+    },
+    {
+      "id": 399,
+      "start": 858.28,
+      "end": 861.52,
+      "text": "It's also the only major river flowing west to east,",
+      "chapter": null
+    },
+    {
+      "id": 400,
+      "start": 861.88,
+      "end": 864.42,
+      "text": "making it invaluable for commercial transportation.",
+      "chapter": null
+    },
+    {
+      "id": 401,
+      "start": 865.3,
+      "end": 867.78,
+      "text": "The river was, of course, immortalized",
+      "chapter": null
+    },
+    {
+      "id": 402,
+      "start": 867.78,
+      "end": 870.74,
+      "text": "by Johann Strauss Jr.'s Blue Danube Waltz.",
+      "chapter": null
+    },
+    {
+      "id": 403,
+      "start": 880.04,
+      "end": 883.8,
+      "text": "This southern bank was once the original Roman town called Vindobona.",
+      "chapter": null
+    },
+    {
+      "id": 404,
+      "start": 884.72,
+      "end": 888.54,
+      "text": "Back then, the Danube marked the northern border of civilization itself.",
+      "chapter": null
+    },
+    {
+      "id": 405,
+      "start": 889.24,
+      "end": 893.48,
+      "text": "Venturing beyond the Danube put you in the Germanic land of the barbarians.",
+      "chapter": null
+    },
+    {
+      "id": 406,
+      "start": 893.48,
+      "end": 903.78,
+      "text": "The Danube flows eastward through upper Austria.",
+      "chapter": null
+    },
+    {
+      "id": 407,
+      "start": 904.44,
+      "end": 908.28,
+      "text": "It's at its romantic best just upstream from Vienna to the west.",
+      "chapter": null
+    },
+    {
+      "id": 408,
+      "start": 908.94,
+      "end": 912.26,
+      "text": "There, it's lined with ruined castles, small towns, vineyards,",
+      "chapter": null
+    },
+    {
+      "id": 409,
+      "start": 912.4,
+      "end": 914.02,
+      "text": "and the glorious Melk Abbey.",
+      "chapter": null
+    },
+    {
+      "id": 410,
+      "start": 914.68,
+      "end": 916.96,
+      "text": "The modern boat station you see from here",
+      "chapter": null
+    },
+    {
+      "id": 411,
+      "start": 916.96,
+      "end": 921.12,
+      "text": "is where fast boats depart heading east to Bratislava, Slovakia's capital.",
+      "chapter": null
+    },
+    {
+      "id": 412,
+      "start": 921.12,
+      "end": 922.42,
+      "text": "It's just an hour downstream.",
+      "chapter": null
+    },
+    {
+      "id": 413,
+      "start": 936.3,
+      "end": 939.02,
+      "text": "Now look to the left, way in the distance.",
+      "chapter": null
+    },
+    {
+      "id": 414,
+      "start": 939.46,
+      "end": 941.88,
+      "text": "These are the foothills of the mighty Alps,",
+      "chapter": null
+    },
+    {
+      "id": 415,
+      "start": 941.98,
+      "end": 945.16,
+      "text": "which arc from here all the way to the French Riviera,",
+      "chapter": null
+    },
+    {
+      "id": 416,
+      "start": 945.34,
+      "end": 947.08,
+      "text": "where they plunge into the Mediterranean.",
+      "chapter": null
+    },
+    {
+      "id": 417,
+      "start": 947.08,
+      "end": 951.94,
+      "text": "Those hills are also the northern tip of the Vienna woods,",
+      "chapter": null
+    },
+    {
+      "id": 418,
+      "start": 952.44,
+      "end": 956.68,
+      "text": "the famed forest where Austrians love to hike and commune with nature.",
+      "chapter": null
+    },
+    {
+      "id": 419,
+      "start": 957.64,
+      "end": 961.32,
+      "text": "Another way the Viennese commune with nature is in a Heuriger.",
+      "chapter": null
+    },
+    {
+      "id": 420,
+      "start": 961.96,
+      "end": 965.4,
+      "text": "Though Heuriger is usually translated as wine tavern,",
+      "chapter": null
+    },
+    {
+      "id": 421,
+      "start": 965.8,
+      "end": 967.6,
+      "text": "to locals it's much more.",
+      "chapter": null
+    },
+    {
+      "id": 422,
+      "start": 968.22,
+      "end": 972.4,
+      "text": "They originated as casual wine tastings at vineyards in the countryside,",
+      "chapter": null
+    },
+    {
+      "id": 423,
+      "start": 972.4,
+      "end": 976.48,
+      "text": "where they served the wines made this year, or Heuriger.",
+      "chapter": null
+    },
+    {
+      "id": 424,
+      "start": 977.18,
+      "end": 982.3,
+      "text": "But nowadays, even city folk can enjoy these relaxed wine gardens in the city.",
+      "chapter": null
+    },
+    {
+      "id": 425,
+      "start": 982.96,
+      "end": 984.44,
+      "text": "They're cozy places.",
+      "chapter": null
+    },
+    {
+      "id": 426,
+      "start": 984.8,
+      "end": 986.64,
+      "text": "The German word is gemütlich.",
+      "chapter": null
+    },
+    {
+      "id": 427,
+      "start": 987.08,
+      "end": 991.42,
+      "text": "With rustic wood-beamed interiors and peaceful garden-like courtyards,",
+      "chapter": null
+    },
+    {
+      "id": 428,
+      "start": 991.68,
+      "end": 995.58,
+      "text": "where locals can enjoy fine wines, traditional food,",
+      "chapter": null
+    },
+    {
+      "id": 429,
+      "start": 995.9,
+      "end": 999.4,
+      "text": "sausages, cheeses, bread, cold cuts,",
+      "chapter": null
+    },
+    {
+      "id": 430,
+      "start": 999.4,
+      "end": 1003.46,
+      "text": "and maybe an accordion playing old folk songs,",
+      "chapter": null
+    },
+    {
+      "id": 431,
+      "start": 1003.68,
+      "end": 1007.02,
+      "text": "served by waiters in lederhosen and dirndls.",
+      "chapter": null
+    },
+    {
+      "id": 432,
+      "start": 1007.46,
+      "end": 1012.18,
+      "text": "Kind of like a German beer garden, but more laid-back and wine-centered.",
+      "chapter": null
+    },
+    {
+      "id": 433,
+      "start": 1012.74,
+      "end": 1013.9,
+      "text": "That makes sense.",
+      "chapter": null
+    },
+    {
+      "id": 434,
+      "start": 1014.48,
+      "end": 1018.74,
+      "text": "Heuriger are one more way the modern Viennese can stay in touch",
+      "chapter": null
+    },
+    {
+      "id": 435,
+      "start": 1018.74,
+      "end": 1021.38,
+      "text": "with their common Austrian heritage.",
+      "chapter": null
+    },
+    {
+      "id": 436,
+      "start": 1022.48,
+      "end": 1024.68,
+      "text": "Now look across the Danube Canal.",
+      "chapter": null
+    },
+    {
+      "id": 437,
+      "start": 1025.22,
+      "end": 1028.06,
+      "text": "If some of the buildings across the canal seem a bit drab,",
+      "chapter": null
+    },
+    {
+      "id": 438,
+      "start": 1028.06,
+      "end": 1031.18,
+      "text": "it's because this neighborhood was thoroughly bombed in World War II.",
+      "chapter": null
+    },
+    {
+      "id": 439,
+      "start": 1031.86,
+      "end": 1035.74,
+      "text": "These post-war buildings were constructed in the 1950s on the cheap.",
+      "chapter": null
+    },
+    {
+      "id": 440,
+      "start": 1036.74,
+      "end": 1038.44,
+      "text": "Now, in a much more prosperous era,",
+      "chapter": null
+    },
+    {
+      "id": 441,
+      "start": 1038.58,
+      "end": 1041.2,
+      "text": "they're being replaced by sleek, futuristic buildings.",
+      "chapter": null
+    },
+    {
+      "id": 442,
+      "start": 1042.06,
+      "end": 1044.12,
+      "text": "They include the OPEC headquarters,",
+      "chapter": null
+    },
+    {
+      "id": 443,
+      "start": 1044.34,
+      "end": 1046.88,
+      "text": "where oil ministers often meet to set prices.",
+      "chapter": null
+    },
+    {
+      "id": 444,
+      "start": 1047.88,
+      "end": 1049.22,
+      "text": "When you're ready to move on,",
+      "chapter": null
+    },
+    {
+      "id": 445,
+      "start": 1049.52,
+      "end": 1050.7,
+      "text": "turn your back to the water,",
+      "chapter": null
+    },
+    {
+      "id": 446,
+      "start": 1051.2,
+      "end": 1052.24,
+      "text": "retrace your steps,",
+      "chapter": null
+    },
+    {
+      "id": 447,
+      "start": 1052.44,
+      "end": 1055.32,
+      "text": "and start returning to the Swedenplatz tram stop.",
+      "chapter": null
+    },
+    {
+      "id": 448,
+      "start": 1055.32,
+      "end": 1059.52,
+      "text": "By the way, this is called Sweden Square, Swedenplatz.",
+      "chapter": null
+    },
+    {
+      "id": 449,
+      "start": 1059.84,
+      "end": 1062.42,
+      "text": "That's because they're thanking the Swedes for a good deed.",
+      "chapter": null
+    },
+    {
+      "id": 450,
+      "start": 1063.02,
+      "end": 1066.4,
+      "text": "After World War I, Vienna was overwhelmed with hungry orphans.",
+      "chapter": null
+    },
+    {
+      "id": 451,
+      "start": 1067.1,
+      "end": 1068.78,
+      "text": "The Swedes took in several thousand,",
+      "chapter": null
+    },
+    {
+      "id": 452,
+      "start": 1069.04,
+      "end": 1071.44,
+      "text": "raised them and fed them well and sent them home healthy.",
+      "chapter": null
+    },
+    {
+      "id": 453,
+      "start": 1072.44,
+      "end": 1074.32,
+      "text": "And speaking of well-fed,",
+      "chapter": null
+    },
+    {
+      "id": 454,
+      "start": 1074.72,
+      "end": 1076.52,
+      "text": "isn't that a gelato place over there?",
+      "chapter": null
+    },
+    {
+      "id": 455,
+      "start": 1076.96,
+      "end": 1077.78,
+      "text": "It sure is.",
+      "chapter": null
+    },
+    {
+      "id": 456,
+      "start": 1078.0,
+      "end": 1079.84,
+      "text": "Gelato fans may want to pass a little time",
+      "chapter": null
+    },
+    {
+      "id": 457,
+      "start": 1079.84,
+      "end": 1082.04,
+      "text": "at the Eiselein am Swedenplatz.",
+      "chapter": null
+    },
+    {
+      "id": 458,
+      "start": 1082.44,
+      "end": 1083.36,
+      "text": "It's a local favorite.",
+      "chapter": null
+    },
+    {
+      "id": 459,
+      "start": 1084.2,
+      "end": 1085.68,
+      "text": "Once back at Swedenplatz,",
+      "chapter": null
+    },
+    {
+      "id": 460,
+      "start": 1086.06,
+      "end": 1087.46,
+      "text": "let's take a few more minutes",
+      "chapter": null
+    },
+    {
+      "id": 461,
+      "start": 1087.46,
+      "end": 1089.04,
+      "text": "before we get back on the tram.",
+      "chapter": null
+    },
+    {
+      "id": 462,
+      "start": 1089.62,
+      "end": 1090.38,
+      "text": "Grab a gelato,",
+      "chapter": null
+    },
+    {
+      "id": 463,
+      "start": 1090.84,
+      "end": 1093.34,
+      "text": "check the upcoming departure times for tram number one,",
+      "chapter": null
+    },
+    {
+      "id": 464,
+      "start": 1093.9,
+      "end": 1096.02,
+      "text": "or just take a seat on a bench",
+      "chapter": null
+    },
+    {
+      "id": 465,
+      "start": 1096.02,
+      "end": 1097.62,
+      "text": "and watch the world go by.",
+      "chapter": null
+    },
+    {
+      "id": 466,
+      "start": 1098.36,
+      "end": 1099.82,
+      "text": "Find a place to relax",
+      "chapter": null
+    },
+    {
+      "id": 467,
+      "start": 1099.82,
+      "end": 1101.82,
+      "text": "while I talk a little more about the development",
+      "chapter": null
+    },
+    {
+      "id": 468,
+      "start": 1101.82,
+      "end": 1103.66,
+      "text": "of Vienna's Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 469,
+      "start": 1104.44,
+      "end": 1104.88,
+      "text": "Remember,",
+      "chapter": null
+    },
+    {
+      "id": 470,
+      "start": 1105.22,
+      "end": 1106.34,
+      "text": "Emperor Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 471,
+      "start": 1106.34,
+      "end": 1108.88,
+      "text": "had created the road back in the 1860s",
+      "chapter": null
+    },
+    {
+      "id": 472,
+      "start": 1108.88,
+      "end": 1110.98,
+      "text": "by tearing down the old city wall.",
+      "chapter": null
+    },
+    {
+      "id": 473,
+      "start": 1111.8,
+      "end": 1113.36,
+      "text": "Many buildings along this ring road",
+      "chapter": null
+    },
+    {
+      "id": 474,
+      "start": 1113.36,
+      "end": 1115.18,
+      "text": "were built in a retro style",
+      "chapter": null
+    },
+    {
+      "id": 475,
+      "start": 1115.18,
+      "end": 1116.7,
+      "text": "called historicism.",
+      "chapter": null
+    },
+    {
+      "id": 476,
+      "start": 1117.36,
+      "end": 1120.0,
+      "text": "It's all neo-this and neo-that.",
+      "chapter": null
+    },
+    {
+      "id": 477,
+      "start": 1120.58,
+      "end": 1121.22,
+      "text": "But frankly,",
+      "chapter": null
+    },
+    {
+      "id": 478,
+      "start": 1121.34,
+      "end": 1122.76,
+      "text": "you can't really see many here,",
+      "chapter": null
+    },
+    {
+      "id": 479,
+      "start": 1122.96,
+      "end": 1123.56,
+      "text": "near the canal.",
+      "chapter": null
+    },
+    {
+      "id": 480,
+      "start": 1123.98,
+      "end": 1126.1,
+      "text": "That's because so many buildings here",
+      "chapter": null
+    },
+    {
+      "id": 481,
+      "start": 1126.1,
+      "end": 1127.68,
+      "text": "were bombed in World War II",
+      "chapter": null
+    },
+    {
+      "id": 482,
+      "start": 1127.68,
+      "end": 1130.94,
+      "text": "and rebuilt plain and cheap in the 1950s.",
+      "chapter": null
+    },
+    {
+      "id": 483,
+      "start": 1131.3,
+      "end": 1133.62,
+      "text": "But we'll see lots more later,",
+      "chapter": null
+    },
+    {
+      "id": 484,
+      "start": 1134.0,
+      "end": 1134.62,
+      "text": "so go on.",
+      "chapter": null
+    },
+    {
+      "id": 485,
+      "start": 1135.78,
+      "end": 1137.38,
+      "text": "Historicism takes design elements",
+      "chapter": null
+    },
+    {
+      "id": 486,
+      "start": 1137.38,
+      "end": 1138.74,
+      "text": "from past Greek columns,",
+      "chapter": null
+    },
+    {
+      "id": 487,
+      "start": 1139.2,
+      "end": 1140.08,
+      "text": "Renaissance arches,",
+      "chapter": null
+    },
+    {
+      "id": 488,
+      "start": 1140.32,
+      "end": 1140.98,
+      "text": "Baroque frills,",
+      "chapter": null
+    },
+    {
+      "id": 489,
+      "start": 1141.24,
+      "end": 1143.14,
+      "text": "and plasters them on the facade",
+      "chapter": null
+    },
+    {
+      "id": 490,
+      "start": 1143.14,
+      "end": 1145.48,
+      "text": "to simulate a building from the past.",
+      "chapter": null
+    },
+    {
+      "id": 491,
+      "start": 1146.56,
+      "end": 1148.84,
+      "text": "We'll see plenty of textbook examples of this",
+      "chapter": null
+    },
+    {
+      "id": 492,
+      "start": 1148.84,
+      "end": 1150.94,
+      "text": "coming up in the last half of this audio tour.",
+      "chapter": null
+    },
+    {
+      "id": 493,
+      "start": 1152.0,
+      "end": 1153.76,
+      "text": "Generally, the style fits the purpose",
+      "chapter": null
+    },
+    {
+      "id": 494,
+      "start": 1153.76,
+      "end": 1155.04,
+      "text": "of the particular building.",
+      "chapter": null
+    },
+    {
+      "id": 495,
+      "start": 1155.6,
+      "end": 1156.1,
+      "text": "For example,",
+      "chapter": null
+    },
+    {
+      "id": 496,
+      "start": 1156.3,
+      "end": 1156.72,
+      "text": "coming up,",
+      "chapter": null
+    },
+    {
+      "id": 497,
+      "start": 1156.72,
+      "end": 1157.96,
+      "text": "you'll see the Parliament Building.",
+      "chapter": null
+    },
+    {
+      "id": 498,
+      "start": 1158.32,
+      "end": 1159.82,
+      "text": "It's neo-classical",
+      "chapter": null
+    },
+    {
+      "id": 499,
+      "start": 1159.82,
+      "end": 1162.02,
+      "text": "to celebrate ancient Greek democracy.",
+      "chapter": null
+    },
+    {
+      "id": 500,
+      "start": 1162.74,
+      "end": 1164.0,
+      "text": "The neo-Gothic City Hall",
+      "chapter": null
+    },
+    {
+      "id": 501,
+      "start": 1164.0,
+      "end": 1165.7,
+      "text": "recalls the medieval burghers",
+      "chapter": null
+    },
+    {
+      "id": 502,
+      "start": 1165.7,
+      "end": 1166.5,
+      "text": "who ran the city.",
+      "chapter": null
+    },
+    {
+      "id": 503,
+      "start": 1167.28,
+      "end": 1168.26,
+      "text": "Museums such as",
+      "chapter": null
+    },
+    {
+      "id": 504,
+      "start": 1168.26,
+      "end": 1169.74,
+      "text": "the Kunsthistorisches Museum",
+      "chapter": null
+    },
+    {
+      "id": 505,
+      "start": 1169.74,
+      "end": 1171.0,
+      "text": "and the Natural History Museum",
+      "chapter": null
+    },
+    {
+      "id": 506,
+      "start": 1171.0,
+      "end": 1172.76,
+      "text": "are neo-Renaissance.",
+      "chapter": null
+    },
+    {
+      "id": 507,
+      "start": 1173.14,
+      "end": 1174.66,
+      "text": "That's because they celebrate learning.",
+      "chapter": null
+    },
+    {
+      "id": 508,
+      "start": 1175.3,
+      "end": 1177.56,
+      "text": "And the neo-Baroque National Theater",
+      "chapter": null
+    },
+    {
+      "id": 509,
+      "start": 1177.56,
+      "end": 1178.68,
+      "text": "remembers the age",
+      "chapter": null
+    },
+    {
+      "id": 510,
+      "start": 1178.68,
+      "end": 1180.76,
+      "text": "when opera and theater flourished.",
+      "chapter": null
+    },
+    {
+      "id": 511,
+      "start": 1181.86,
+      "end": 1182.7,
+      "text": "By 1900,",
+      "chapter": null
+    },
+    {
+      "id": 512,
+      "start": 1182.92,
+      "end": 1184.7,
+      "text": "Vienna needed yet another makeover.",
+      "chapter": null
+    },
+    {
+      "id": 513,
+      "start": 1184.7,
+      "end": 1187.58,
+      "text": "It was in the midst of an incredible growth spurt.",
+      "chapter": null
+    },
+    {
+      "id": 514,
+      "start": 1188.26,
+      "end": 1189.1,
+      "text": "In 1850,",
+      "chapter": null
+    },
+    {
+      "id": 515,
+      "start": 1189.36,
+      "end": 1191.24,
+      "text": "the city had 500,000 residents.",
+      "chapter": null
+    },
+    {
+      "id": 516,
+      "start": 1191.88,
+      "end": 1192.56,
+      "text": "By 1900,",
+      "chapter": null
+    },
+    {
+      "id": 517,
+      "start": 1192.98,
+      "end": 1194.94,
+      "text": "it was 2.2 million.",
+      "chapter": null
+    },
+    {
+      "id": 518,
+      "start": 1195.64,
+      "end": 1197.44,
+      "text": "That's about 20% more",
+      "chapter": null
+    },
+    {
+      "id": 519,
+      "start": 1197.44,
+      "end": 1198.84,
+      "text": "than the city's current population.",
+      "chapter": null
+    },
+    {
+      "id": 520,
+      "start": 1199.92,
+      "end": 1200.72,
+      "text": "Vienna had become",
+      "chapter": null
+    },
+    {
+      "id": 521,
+      "start": 1200.72,
+      "end": 1202.76,
+      "text": "the fifth biggest city in the world.",
+      "chapter": null
+    },
+    {
+      "id": 522,
+      "start": 1203.76,
+      "end": 1204.78,
+      "text": "Emperor Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 523,
+      "start": 1204.78,
+      "end": 1205.88,
+      "text": "put the mayor to work,",
+      "chapter": null
+    },
+    {
+      "id": 524,
+      "start": 1206.08,
+      "end": 1207.06,
+      "text": "Dr. Karl Luger.",
+      "chapter": null
+    },
+    {
+      "id": 525,
+      "start": 1207.22,
+      "end": 1208.44,
+      "text": "We saw his statue earlier.",
+      "chapter": null
+    },
+    {
+      "id": 526,
+      "start": 1209.14,
+      "end": 1211.08,
+      "text": "Luger worked with the architect Otto Wagner,",
+      "chapter": null
+    },
+    {
+      "id": 527,
+      "start": 1211.3,
+      "end": 1213.14,
+      "text": "known as the father of modern Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 528,
+      "start": 1213.14,
+      "end": 1215.64,
+      "text": "They and a staff of 60 architects",
+      "chapter": null
+    },
+    {
+      "id": 529,
+      "start": 1215.64,
+      "end": 1217.56,
+      "text": "rapidly transformed the city",
+      "chapter": null
+    },
+    {
+      "id": 530,
+      "start": 1217.56,
+      "end": 1220.08,
+      "text": "into the modern capital we see today.",
+      "chapter": null
+    },
+    {
+      "id": 531,
+      "start": 1220.8,
+      "end": 1221.26,
+      "text": "Hey, Rick,",
+      "chapter": null
+    },
+    {
+      "id": 532,
+      "start": 1221.7,
+      "end": 1223.34,
+      "text": "you promised us an update",
+      "chapter": null
+    },
+    {
+      "id": 533,
+      "start": 1223.34,
+      "end": 1225.14,
+      "text": "on that early 1900s mayor,",
+      "chapter": null
+    },
+    {
+      "id": 534,
+      "start": 1225.36,
+      "end": 1225.94,
+      "text": "Karl Luger.",
+      "chapter": null
+    },
+    {
+      "id": 535,
+      "start": 1226.44,
+      "end": 1227.4,
+      "text": "That's right.",
+      "chapter": null
+    },
+    {
+      "id": 536,
+      "start": 1227.88,
+      "end": 1229.54,
+      "text": "As popular as Luger was",
+      "chapter": null
+    },
+    {
+      "id": 537,
+      "start": 1229.54,
+      "end": 1230.54,
+      "text": "during his lifetime,",
+      "chapter": null
+    },
+    {
+      "id": 538,
+      "start": 1230.88,
+      "end": 1232.16,
+      "text": "he's recently been criticized",
+      "chapter": null
+    },
+    {
+      "id": 539,
+      "start": 1232.16,
+      "end": 1234.18,
+      "text": "as being anti-Semitic.",
+      "chapter": null
+    },
+    {
+      "id": 540,
+      "start": 1234.8,
+      "end": 1236.4,
+      "text": "Some Viennese have even demanded",
+      "chapter": null
+    },
+    {
+      "id": 541,
+      "start": 1236.4,
+      "end": 1237.9,
+      "text": "tearing down his statue",
+      "chapter": null
+    },
+    {
+      "id": 542,
+      "start": 1237.9,
+      "end": 1239.22,
+      "text": "and renaming the square.",
+      "chapter": null
+    },
+    {
+      "id": 543,
+      "start": 1239.22,
+      "end": 1241.94,
+      "text": "His once-progressive reputation",
+      "chapter": null
+    },
+    {
+      "id": 544,
+      "start": 1241.94,
+      "end": 1243.34,
+      "text": "took a serious hit",
+      "chapter": null
+    },
+    {
+      "id": 545,
+      "start": 1243.34,
+      "end": 1245.04,
+      "text": "when, long after his death,",
+      "chapter": null
+    },
+    {
+      "id": 546,
+      "start": 1245.38,
+      "end": 1246.08,
+      "text": "he was praised",
+      "chapter": null
+    },
+    {
+      "id": 547,
+      "start": 1246.08,
+      "end": 1247.98,
+      "text": "by none other than Adolf Hitler,",
+      "chapter": null
+    },
+    {
+      "id": 548,
+      "start": 1248.3,
+      "end": 1249.32,
+      "text": "who lived in Vienna",
+      "chapter": null
+    },
+    {
+      "id": 549,
+      "start": 1249.32,
+      "end": 1250.58,
+      "text": "during Luger's time.",
+      "chapter": null
+    },
+    {
+      "id": 550,
+      "start": 1251.7,
+      "end": 1253.32,
+      "text": "Regardless of the politics,",
+      "chapter": null
+    },
+    {
+      "id": 551,
+      "start": 1253.86,
+      "end": 1255.4,
+      "text": "Luger's physical legacy",
+      "chapter": null
+    },
+    {
+      "id": 552,
+      "start": 1255.4,
+      "end": 1257.24,
+      "text": "lives on in the infrastructure",
+      "chapter": null
+    },
+    {
+      "id": 553,
+      "start": 1257.24,
+      "end": 1258.68,
+      "text": "of this great city.",
+      "chapter": null
+    },
+    {
+      "id": 554,
+      "start": 1259.56,
+      "end": 1260.98,
+      "text": "Imagine the dramatic changes.",
+      "chapter": null
+    },
+    {
+      "id": 555,
+      "start": 1261.64,
+      "end": 1262.28,
+      "text": "In the generation",
+      "chapter": null
+    },
+    {
+      "id": 556,
+      "start": 1262.28,
+      "end": 1263.54,
+      "text": "before Luger and Wagner,",
+      "chapter": null
+    },
+    {
+      "id": 557,
+      "start": 1263.96,
+      "end": 1265.24,
+      "text": "Vienna still got its water",
+      "chapter": null
+    },
+    {
+      "id": 558,
+      "start": 1265.24,
+      "end": 1266.88,
+      "text": "from Roman-style aqueducts,",
+      "chapter": null
+    },
+    {
+      "id": 559,
+      "start": 1266.88,
+      "end": 1268.02,
+      "text": "bringing fresh spring water",
+      "chapter": null
+    },
+    {
+      "id": 560,
+      "start": 1268.02,
+      "end": 1268.92,
+      "text": "in from the Alps.",
+      "chapter": null
+    },
+    {
+      "id": 561,
+      "start": 1269.46,
+      "end": 1270.38,
+      "text": "By the 20th century,",
+      "chapter": null
+    },
+    {
+      "id": 562,
+      "start": 1270.72,
+      "end": 1272.04,
+      "text": "the city had modern plumbing.",
+      "chapter": null
+    },
+    {
+      "id": 563,
+      "start": 1272.82,
+      "end": 1274.02,
+      "text": "Thomas Edison himself",
+      "chapter": null
+    },
+    {
+      "id": 564,
+      "start": 1274.02,
+      "end": 1275.7,
+      "text": "supervised the electrical lighting",
+      "chapter": null
+    },
+    {
+      "id": 565,
+      "start": 1275.7,
+      "end": 1277.5,
+      "text": "of the Habsburg Summer Palace.",
+      "chapter": null
+    },
+    {
+      "id": 566,
+      "start": 1278.26,
+      "end": 1279.1,
+      "text": "Shortly after that,",
+      "chapter": null
+    },
+    {
+      "id": 567,
+      "start": 1279.46,
+      "end": 1280.44,
+      "text": "gaslights brightened",
+      "chapter": null
+    },
+    {
+      "id": 568,
+      "start": 1280.44,
+      "end": 1281.88,
+      "text": "the entire Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 569,
+      "start": 1282.48,
+      "end": 1283.82,
+      "text": "The Danube was tamed",
+      "chapter": null
+    },
+    {
+      "id": 570,
+      "start": 1283.82,
+      "end": 1284.78,
+      "text": "with solid banks",
+      "chapter": null
+    },
+    {
+      "id": 571,
+      "start": 1284.78,
+      "end": 1286.36,
+      "text": "built up for flood control.",
+      "chapter": null
+    },
+    {
+      "id": 572,
+      "start": 1287.34,
+      "end": 1288.54,
+      "text": "Otto Wagner constructed",
+      "chapter": null
+    },
+    {
+      "id": 573,
+      "start": 1288.54,
+      "end": 1289.28,
+      "text": "new buildings",
+      "chapter": null
+    },
+    {
+      "id": 574,
+      "start": 1289.28,
+      "end": 1291.16,
+      "text": "that broke the historicist mold.",
+      "chapter": null
+    },
+    {
+      "id": 575,
+      "start": 1291.66,
+      "end": 1292.8,
+      "text": "His post office building,",
+      "chapter": null
+    },
+    {
+      "id": 576,
+      "start": 1292.92,
+      "end": 1293.8,
+      "text": "which we saw earlier,",
+      "chapter": null
+    },
+    {
+      "id": 577,
+      "start": 1293.9,
+      "end": 1294.42,
+      "text": "was simpler",
+      "chapter": null
+    },
+    {
+      "id": 578,
+      "start": 1294.42,
+      "end": 1295.88,
+      "text": "without all the frilly decoration.",
+      "chapter": null
+    },
+    {
+      "id": 579,
+      "start": 1295.88,
+      "end": 1297.58,
+      "text": "Wagner belonged",
+      "chapter": null
+    },
+    {
+      "id": 580,
+      "start": 1297.58,
+      "end": 1299.16,
+      "text": "to the secessionist movement,",
+      "chapter": null
+    },
+    {
+      "id": 581,
+      "start": 1299.54,
+      "end": 1301.18,
+      "text": "named for turn-of-the-century artists",
+      "chapter": null
+    },
+    {
+      "id": 582,
+      "start": 1301.18,
+      "end": 1303.02,
+      "text": "who wanted to secede",
+      "chapter": null
+    },
+    {
+      "id": 583,
+      "start": 1303.02,
+      "end": 1304.6,
+      "text": "from traditional convention.",
+      "chapter": null
+    },
+    {
+      "id": 584,
+      "start": 1305.6,
+      "end": 1307.28,
+      "text": "The circular tram route",
+      "chapter": null
+    },
+    {
+      "id": 585,
+      "start": 1307.28,
+      "end": 1308.14,
+      "text": "you're riding today",
+      "chapter": null
+    },
+    {
+      "id": 586,
+      "start": 1308.14,
+      "end": 1309.5,
+      "text": "is part of Wagner's",
+      "chapter": null
+    },
+    {
+      "id": 587,
+      "start": 1309.5,
+      "end": 1310.62,
+      "text": "vision of Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 588,
+      "start": 1311.26,
+      "end": 1313.54,
+      "text": "So it's Wagner's Ring?",
+      "chapter": null
+    },
+    {
+      "id": 589,
+      "start": 1314.08,
+      "end": 1315.88,
+      "text": "Yes, and you can do it by bike.",
+      "chapter": null
+    },
+    {
+      "id": 590,
+      "start": 1316.32,
+      "end": 1318.84,
+      "text": "Ah, Wagner's Ring Cycle.",
+      "chapter": null
+    },
+    {
+      "id": 591,
+      "start": 1319.64,
+      "end": 1321.58,
+      "text": "As Vienna grew and sprawled,",
+      "chapter": null
+    },
+    {
+      "id": 592,
+      "start": 1321.6,
+      "end": 1322.72,
+      "text": "it became decentralized",
+      "chapter": null
+    },
+    {
+      "id": 593,
+      "start": 1322.72,
+      "end": 1323.96,
+      "text": "with city centers",
+      "chapter": null
+    },
+    {
+      "id": 594,
+      "start": 1323.96,
+      "end": 1325.12,
+      "text": "all over the place.",
+      "chapter": null
+    },
+    {
+      "id": 595,
+      "start": 1325.72,
+      "end": 1326.74,
+      "text": "To tie it all together,",
+      "chapter": null
+    },
+    {
+      "id": 596,
+      "start": 1327.12,
+      "end": 1327.66,
+      "text": "the new Vienna",
+      "chapter": null
+    },
+    {
+      "id": 597,
+      "start": 1327.66,
+      "end": 1328.6,
+      "text": "needed a modern",
+      "chapter": null
+    },
+    {
+      "id": 598,
+      "start": 1328.6,
+      "end": 1329.8,
+      "text": "public transit system.",
+      "chapter": null
+    },
+    {
+      "id": 599,
+      "start": 1330.26,
+      "end": 1331.76,
+      "text": "The metro system was begun.",
+      "chapter": null
+    },
+    {
+      "id": 600,
+      "start": 1332.74,
+      "end": 1333.94,
+      "text": "Surviving original stops",
+      "chapter": null
+    },
+    {
+      "id": 601,
+      "start": 1333.94,
+      "end": 1335.32,
+      "text": "are still Art Nouveau",
+      "chapter": null
+    },
+    {
+      "id": 602,
+      "start": 1335.32,
+      "end": 1336.86,
+      "text": "or secessionist in design.",
+      "chapter": null
+    },
+    {
+      "id": 603,
+      "start": 1337.46,
+      "end": 1339.24,
+      "text": "And then, in 1898,",
+      "chapter": null
+    },
+    {
+      "id": 604,
+      "start": 1339.64,
+      "end": 1340.88,
+      "text": "Wagner took the existing",
+      "chapter": null
+    },
+    {
+      "id": 605,
+      "start": 1340.88,
+      "end": 1342.06,
+      "text": "horse-drawn tramline",
+      "chapter": null
+    },
+    {
+      "id": 606,
+      "start": 1342.06,
+      "end": 1343.12,
+      "text": "around the Ringstrasse",
+      "chapter": null
+    },
+    {
+      "id": 607,
+      "start": 1343.12,
+      "end": 1345.02,
+      "text": "and switched on the electricity.",
+      "chapter": null
+    },
+    {
+      "id": 608,
+      "start": 1345.94,
+      "end": 1346.64,
+      "text": "As you travel",
+      "chapter": null
+    },
+    {
+      "id": 609,
+      "start": 1346.64,
+      "end": 1347.8,
+      "text": "the rest of the Ringstrasse,",
+      "chapter": null
+    },
+    {
+      "id": 610,
+      "start": 1348.1,
+      "end": 1349.16,
+      "text": "think of how quickly",
+      "chapter": null
+    },
+    {
+      "id": 611,
+      "start": 1349.16,
+      "end": 1350.62,
+      "text": "modern Vienna was created.",
+      "chapter": null
+    },
+    {
+      "id": 612,
+      "start": 1350.62,
+      "end": 1352.5,
+      "text": "Under Emperor Franz Josef?",
+      "chapter": null
+    },
+    {
+      "id": 613,
+      "start": 1352.72,
+      "end": 1353.48,
+      "text": "Mayor Luger",
+      "chapter": null
+    },
+    {
+      "id": 614,
+      "start": 1353.48,
+      "end": 1355.26,
+      "text": "and Architect Wagner.",
+      "chapter": null
+    },
+    {
+      "id": 615,
+      "start": 1356.26,
+      "end": 1357.74,
+      "text": "It's time to board our tram,",
+      "chapter": null
+    },
+    {
+      "id": 616,
+      "start": 1358.08,
+      "end": 1359.0,
+      "text": "and this time,",
+      "chapter": null
+    },
+    {
+      "id": 617,
+      "start": 1359.1,
+      "end": 1360.32,
+      "text": "it's tram number one.",
+      "chapter": null
+    },
+    {
+      "id": 618,
+      "start": 1361.04,
+      "end": 1361.54,
+      "text": "This time,",
+      "chapter": null
+    },
+    {
+      "id": 619,
+      "start": 1361.8,
+      "end": 1362.58,
+      "text": "try to grab a seat",
+      "chapter": null
+    },
+    {
+      "id": 620,
+      "start": 1362.58,
+      "end": 1364.04,
+      "text": "on the left side if you can.",
+      "chapter": null
+    },
+    {
+      "id": 621,
+      "start": 1364.84,
+      "end": 1366.16,
+      "text": "Pause the audio tour now,",
+      "chapter": null
+    },
+    {
+      "id": 622,
+      "start": 1366.32,
+      "end": 1366.9,
+      "text": "get on board,",
+      "chapter": null
+    },
+    {
+      "id": 623,
+      "start": 1367.08,
+      "end": 1367.76,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 624,
+      "start": 1367.76,
+      "end": 1368.78,
+      "text": "as soon as the tram",
+      "chapter": null
+    },
+    {
+      "id": 625,
+      "start": 1368.78,
+      "end": 1369.9,
+      "text": "starts pulling out",
+      "chapter": null
+    },
+    {
+      "id": 626,
+      "start": 1369.9,
+      "end": 1370.74,
+      "text": "of Schwedenplatz.",
+      "chapter": null
+    },
+    {
+      "id": 627,
+      "start": 1371.26,
+      "end": 1371.96,
+      "text": "All aboard!",
+      "chapter": null
+    },
+    {
+      "id": 628,
+      "start": 1377.96,
+      "end": 1379.22,
+      "text": "Tram number one,",
+      "chapter": null
+    },
+    {
+      "id": 629,
+      "start": 1379.6,
+      "end": 1380.66,
+      "text": "leaving Schwedenplatz.",
+      "chapter": null
+    },
+    {
+      "id": 630,
+      "start": 1380.66,
+      "end": 1384.16,
+      "text": "Now that you're on tram number one,",
+      "chapter": null
+    },
+    {
+      "id": 631,
+      "start": 1384.44,
+      "end": 1385.46,
+      "text": "keep an eye to the left,",
+      "chapter": null
+    },
+    {
+      "id": 632,
+      "start": 1385.68,
+      "end": 1386.74,
+      "text": "toward the old city center.",
+      "chapter": null
+    },
+    {
+      "id": 633,
+      "start": 1387.66,
+      "end": 1388.62,
+      "text": "After three blocks,",
+      "chapter": null
+    },
+    {
+      "id": 634,
+      "start": 1388.94,
+      "end": 1390.1,
+      "text": "you'll reach a gas station",
+      "chapter": null
+    },
+    {
+      "id": 635,
+      "start": 1390.1,
+      "end": 1390.72,
+      "text": "on the right.",
+      "chapter": null
+    },
+    {
+      "id": 636,
+      "start": 1391.18,
+      "end": 1391.52,
+      "text": "From there,",
+      "chapter": null
+    },
+    {
+      "id": 637,
+      "start": 1391.68,
+      "end": 1392.2,
+      "text": "look left,",
+      "chapter": null
+    },
+    {
+      "id": 638,
+      "start": 1392.36,
+      "end": 1393.18,
+      "text": "opposite the station,",
+      "chapter": null
+    },
+    {
+      "id": 639,
+      "start": 1393.36,
+      "end": 1394.36,
+      "text": "to catch a quick glimpse",
+      "chapter": null
+    },
+    {
+      "id": 640,
+      "start": 1394.36,
+      "end": 1395.64,
+      "text": "of ivy-covered walls",
+      "chapter": null
+    },
+    {
+      "id": 641,
+      "start": 1395.64,
+      "end": 1397.02,
+      "text": "and round Romanesque arches.",
+      "chapter": null
+    },
+    {
+      "id": 642,
+      "start": 1397.2,
+      "end": 1399.64,
+      "text": "This is St. Ruprichts,",
+      "chapter": null
+    },
+    {
+      "id": 643,
+      "start": 1399.8,
+      "end": 1401.34,
+      "text": "the oldest church in Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 644,
+      "start": 1402.08,
+      "end": 1402.7,
+      "text": "It was built",
+      "chapter": null
+    },
+    {
+      "id": 645,
+      "start": 1402.7,
+      "end": 1403.94,
+      "text": "in the 11th century",
+      "chapter": null
+    },
+    {
+      "id": 646,
+      "start": 1403.94,
+      "end": 1405.72,
+      "text": "on a bit of Roman ruins.",
+      "chapter": null
+    },
+    {
+      "id": 647,
+      "start": 1405.72,
+      "end": 1408.5,
+      "text": "There's also a low-profile,",
+      "chapter": null
+    },
+    {
+      "id": 648,
+      "start": 1408.72,
+      "end": 1410.26,
+      "text": "modern-looking concrete monument",
+      "chapter": null
+    },
+    {
+      "id": 649,
+      "start": 1410.26,
+      "end": 1411.54,
+      "text": "in the corner of the park,",
+      "chapter": null
+    },
+    {
+      "id": 650,
+      "start": 1411.9,
+      "end": 1412.98,
+      "text": "near the tram on the left.",
+      "chapter": null
+    },
+    {
+      "id": 651,
+      "start": 1413.88,
+      "end": 1415.16,
+      "text": "This commemorates the victims",
+      "chapter": null
+    },
+    {
+      "id": 652,
+      "start": 1415.16,
+      "end": 1416.08,
+      "text": "of the Gestapo.",
+      "chapter": null
+    },
+    {
+      "id": 653,
+      "start": 1416.82,
+      "end": 1417.46,
+      "text": "The headquarters",
+      "chapter": null
+    },
+    {
+      "id": 654,
+      "start": 1417.46,
+      "end": 1418.78,
+      "text": "of the Vienna Gestapo",
+      "chapter": null
+    },
+    {
+      "id": 655,
+      "start": 1418.78,
+      "end": 1420.04,
+      "text": "was located right here.",
+      "chapter": null
+    },
+    {
+      "id": 656,
+      "start": 1421.3,
+      "end": 1421.76,
+      "text": "By the way,",
+      "chapter": null
+    },
+    {
+      "id": 657,
+      "start": 1421.94,
+      "end": 1423.3,
+      "text": "if you haven't noticed by now,",
+      "chapter": null
+    },
+    {
+      "id": 658,
+      "start": 1423.62,
+      "end": 1424.7,
+      "text": "check out the tram you're on.",
+      "chapter": null
+    },
+    {
+      "id": 659,
+      "start": 1425.16,
+      "end": 1426.26,
+      "text": "Though the system is old,",
+      "chapter": null
+    },
+    {
+      "id": 660,
+      "start": 1426.56,
+      "end": 1428.02,
+      "text": "most of the cars are new.",
+      "chapter": null
+    },
+    {
+      "id": 661,
+      "start": 1428.54,
+      "end": 1429.74,
+      "text": "They're designed by Porsche.",
+      "chapter": null
+    },
+    {
+      "id": 662,
+      "start": 1430.4,
+      "end": 1432.08,
+      "text": "So-called backpack technology",
+      "chapter": null
+    },
+    {
+      "id": 663,
+      "start": 1432.08,
+      "end": 1433.88,
+      "text": "puts the engines on the roofs",
+      "chapter": null
+    },
+    {
+      "id": 664,
+      "start": 1433.88,
+      "end": 1435.04,
+      "text": "for a lower ride",
+      "chapter": null
+    },
+    {
+      "id": 665,
+      "start": 1435.04,
+      "end": 1436.16,
+      "text": "and easier entry.",
+      "chapter": null
+    },
+    {
+      "id": 666,
+      "start": 1436.86,
+      "end": 1438.22,
+      "text": "A few quaint older cars",
+      "chapter": null
+    },
+    {
+      "id": 667,
+      "start": 1438.22,
+      "end": 1439.94,
+      "text": "are still clickety-clacking along.",
+      "chapter": null
+    },
+    {
+      "id": 668,
+      "start": 1440.84,
+      "end": 1442.0,
+      "text": "Whatever the technology,",
+      "chapter": null
+    },
+    {
+      "id": 669,
+      "start": 1442.48,
+      "end": 1443.3,
+      "text": "just keep cruising",
+      "chapter": null
+    },
+    {
+      "id": 670,
+      "start": 1443.3,
+      "end": 1444.72,
+      "text": "to our next stop,",
+      "chapter": null
+    },
+    {
+      "id": 671,
+      "start": 1445.2,
+      "end": 1446.06,
+      "text": "Salt Store Bruca.",
+      "chapter": null
+    },
+    {
+      "id": 672,
+      "start": 1446.74,
+      "end": 1448.04,
+      "text": "Pause the audio tour now",
+      "chapter": null
+    },
+    {
+      "id": 673,
+      "start": 1448.04,
+      "end": 1449.1,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 674,
+      "start": 1449.1,
+      "end": 1450.72,
+      "text": "once you're leaving that stop.",
+      "chapter": null
+    },
+    {
+      "id": 675,
+      "start": 1456.78,
+      "end": 1458.2,
+      "text": "Salt Store Bruca.",
+      "chapter": null
+    },
+    {
+      "id": 676,
+      "start": 1459.14,
+      "end": 1460.84,
+      "text": "Since there's not much to see",
+      "chapter": null
+    },
+    {
+      "id": 677,
+      "start": 1460.84,
+      "end": 1461.94,
+      "text": "until the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 678,
+      "start": 1462.08,
+      "end": 1463.44,
+      "text": "why don't we just take a break?",
+      "chapter": null
+    },
+    {
+      "id": 679,
+      "start": 1463.88,
+      "end": 1464.5,
+      "text": "Why don't we not?",
+      "chapter": null
+    },
+    {
+      "id": 680,
+      "start": 1464.6,
+      "end": 1465.38,
+      "text": "I've got some more stories",
+      "chapter": null
+    },
+    {
+      "id": 681,
+      "start": 1465.38,
+      "end": 1466.2,
+      "text": "about the Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 682,
+      "start": 1466.76,
+      "end": 1467.7,
+      "text": "That's what I meant.",
+      "chapter": null
+    },
+    {
+      "id": 683,
+      "start": 1467.86,
+      "end": 1469.12,
+      "text": "Why don't we hear more history",
+      "chapter": null
+    },
+    {
+      "id": 684,
+      "start": 1469.12,
+      "end": 1470.16,
+      "text": "about the Ringstrasse?",
+      "chapter": null
+    },
+    {
+      "id": 685,
+      "start": 1470.6,
+      "end": 1471.42,
+      "text": "Danke schön, Lisa.",
+      "chapter": null
+    },
+    {
+      "id": 686,
+      "start": 1471.92,
+      "end": 1472.14,
+      "text": "Bitte.",
+      "chapter": null
+    },
+    {
+      "id": 687,
+      "start": 1473.2,
+      "end": 1474.66,
+      "text": "Remember that the Ringstrasse",
+      "chapter": null
+    },
+    {
+      "id": 688,
+      "start": 1474.66,
+      "end": 1475.92,
+      "text": "marks where mighty walls",
+      "chapter": null
+    },
+    {
+      "id": 689,
+      "start": 1475.92,
+      "end": 1477.1,
+      "text": "once protected Vienna",
+      "chapter": null
+    },
+    {
+      "id": 690,
+      "start": 1477.1,
+      "end": 1478.62,
+      "text": "from external enemies.",
+      "chapter": null
+    },
+    {
+      "id": 691,
+      "start": 1479.5,
+      "end": 1480.62,
+      "text": "When Emperor Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 692,
+      "start": 1480.62,
+      "end": 1481.76,
+      "text": "realized his real threat",
+      "chapter": null
+    },
+    {
+      "id": 693,
+      "start": 1481.76,
+      "end": 1482.82,
+      "text": "was from within,",
+      "chapter": null
+    },
+    {
+      "id": 694,
+      "start": 1483.34,
+      "end": 1484.82,
+      "text": "he rid the city of its walls.",
+      "chapter": null
+    },
+    {
+      "id": 695,
+      "start": 1485.5,
+      "end": 1486.66,
+      "text": "The emperor had come to power",
+      "chapter": null
+    },
+    {
+      "id": 696,
+      "start": 1486.66,
+      "end": 1487.72,
+      "text": "as an 18-year-old",
+      "chapter": null
+    },
+    {
+      "id": 697,
+      "start": 1487.72,
+      "end": 1489.14,
+      "text": "in the year 1848.",
+      "chapter": null
+    },
+    {
+      "id": 698,
+      "start": 1489.72,
+      "end": 1491.38,
+      "text": "That was when people's revolts",
+      "chapter": null
+    },
+    {
+      "id": 699,
+      "start": 1491.38,
+      "end": 1492.34,
+      "text": "against autocracy",
+      "chapter": null
+    },
+    {
+      "id": 700,
+      "start": 1492.34,
+      "end": 1494.18,
+      "text": "were sweeping all across Europe.",
+      "chapter": null
+    },
+    {
+      "id": 701,
+      "start": 1494.8,
+      "end": 1496.06,
+      "text": "A nervous Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 702,
+      "start": 1496.06,
+      "end": 1497.08,
+      "text": "built this boulevard",
+      "chapter": null
+    },
+    {
+      "id": 703,
+      "start": 1497.08,
+      "end": 1498.56,
+      "text": "partly for strategic",
+      "chapter": null
+    },
+    {
+      "id": 704,
+      "start": 1498.56,
+      "end": 1499.8,
+      "text": "self-defense purposes.",
+      "chapter": null
+    },
+    {
+      "id": 705,
+      "start": 1500.66,
+      "end": 1502.08,
+      "text": "It worked for moving citizens",
+      "chapter": null
+    },
+    {
+      "id": 706,
+      "start": 1502.08,
+      "end": 1503.24,
+      "text": "around in good times,",
+      "chapter": null
+    },
+    {
+      "id": 707,
+      "start": 1503.4,
+      "end": 1504.56,
+      "text": "and it also worked",
+      "chapter": null
+    },
+    {
+      "id": 708,
+      "start": 1504.56,
+      "end": 1506.32,
+      "text": "for moving soldiers around",
+      "chapter": null
+    },
+    {
+      "id": 709,
+      "start": 1506.32,
+      "end": 1507.1,
+      "text": "in bad.",
+      "chapter": null
+    },
+    {
+      "id": 710,
+      "start": 1508.06,
+      "end": 1509.26,
+      "text": "He was inspired",
+      "chapter": null
+    },
+    {
+      "id": 711,
+      "start": 1509.26,
+      "end": 1511.34,
+      "text": "by a recent remodel of Paris.",
+      "chapter": null
+    },
+    {
+      "id": 712,
+      "start": 1512.12,
+      "end": 1513.48,
+      "text": "Napoleon III had discovered",
+      "chapter": null
+    },
+    {
+      "id": 713,
+      "start": 1513.48,
+      "end": 1514.62,
+      "text": "that wide boulevards",
+      "chapter": null
+    },
+    {
+      "id": 714,
+      "start": 1514.62,
+      "end": 1515.56,
+      "text": "made it impossible",
+      "chapter": null
+    },
+    {
+      "id": 715,
+      "start": 1515.56,
+      "end": 1516.58,
+      "text": "for revolutionaries",
+      "chapter": null
+    },
+    {
+      "id": 716,
+      "start": 1516.58,
+      "end": 1517.6,
+      "text": "to erect barricades",
+      "chapter": null
+    },
+    {
+      "id": 717,
+      "start": 1517.6,
+      "end": 1518.74,
+      "text": "to occupy the streets.",
+      "chapter": null
+    },
+    {
+      "id": 718,
+      "start": 1519.66,
+      "end": 1520.66,
+      "text": "With the Ringstrasse,",
+      "chapter": null
+    },
+    {
+      "id": 719,
+      "start": 1520.88,
+      "end": 1521.9,
+      "text": "Franz Josef's troops",
+      "chapter": null
+    },
+    {
+      "id": 720,
+      "start": 1521.9,
+      "end": 1522.62,
+      "text": "could move through",
+      "chapter": null
+    },
+    {
+      "id": 721,
+      "start": 1522.62,
+      "end": 1523.44,
+      "text": "the city at will,",
+      "chapter": null
+    },
+    {
+      "id": 722,
+      "start": 1523.72,
+      "end": 1524.42,
+      "text": "and as you'll see",
+      "chapter": null
+    },
+    {
+      "id": 723,
+      "start": 1524.42,
+      "end": 1524.88,
+      "text": "in a moment,",
+      "chapter": null
+    },
+    {
+      "id": 724,
+      "start": 1525.16,
+      "end": 1526.02,
+      "text": "it also moved",
+      "chapter": null
+    },
+    {
+      "id": 725,
+      "start": 1526.02,
+      "end": 1527.38,
+      "text": "his army closer.",
+      "chapter": null
+    },
+    {
+      "id": 726,
+      "start": 1528.22,
+      "end": 1529.62,
+      "text": "And as we get closer",
+      "chapter": null
+    },
+    {
+      "id": 727,
+      "start": 1529.62,
+      "end": 1530.86,
+      "text": "to the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 728,
+      "start": 1531.24,
+      "end": 1531.86,
+      "text": "Schattenring,",
+      "chapter": null
+    },
+    {
+      "id": 729,
+      "start": 1532.28,
+      "end": 1532.98,
+      "text": "you should...",
+      "chapter": null
+    },
+    {
+      "id": 730,
+      "start": 1532.98,
+      "end": 1533.52,
+      "text": "Yeah, yeah,",
+      "chapter": null
+    },
+    {
+      "id": 731,
+      "start": 1533.58,
+      "end": 1534.54,
+      "text": "we all know the drill",
+      "chapter": null
+    },
+    {
+      "id": 732,
+      "start": 1534.54,
+      "end": 1535.08,
+      "text": "by now.",
+      "chapter": null
+    },
+    {
+      "id": 733,
+      "start": 1535.7,
+      "end": 1537.08,
+      "text": "Pause the audio tour...",
+      "chapter": null
+    },
+    {
+      "id": 734,
+      "start": 1537.08,
+      "end": 1538.92,
+      "text": "...and restart it",
+      "chapter": null
+    },
+    {
+      "id": 735,
+      "start": 1538.92,
+      "end": 1539.62,
+      "text": "when you leave",
+      "chapter": null
+    },
+    {
+      "id": 736,
+      "start": 1539.62,
+      "end": 1540.7,
+      "text": "the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 737,
+      "start": 1540.7,
+      "end": 1548.36,
+      "text": "Schattenring.",
+      "chapter": null
+    },
+    {
+      "id": 738,
+      "start": 1549.68,
+      "end": 1550.86,
+      "text": "Leaving the canal",
+      "chapter": null
+    },
+    {
+      "id": 739,
+      "start": 1550.86,
+      "end": 1551.78,
+      "text": "after the stop,",
+      "chapter": null
+    },
+    {
+      "id": 740,
+      "start": 1552.12,
+      "end": 1553.54,
+      "text": "as the tram turns left,",
+      "chapter": null
+    },
+    {
+      "id": 741,
+      "start": 1554.04,
+      "end": 1554.8,
+      "text": "look right",
+      "chapter": null
+    },
+    {
+      "id": 742,
+      "start": 1554.8,
+      "end": 1556.12,
+      "text": "after two blocks.",
+      "chapter": null
+    },
+    {
+      "id": 743,
+      "start": 1556.94,
+      "end": 1557.44,
+      "text": "Through a gap",
+      "chapter": null
+    },
+    {
+      "id": 744,
+      "start": 1557.44,
+      "end": 1558.0,
+      "text": "in the buildings,",
+      "chapter": null
+    },
+    {
+      "id": 745,
+      "start": 1558.12,
+      "end": 1558.86,
+      "text": "you'll catch a glimpse",
+      "chapter": null
+    },
+    {
+      "id": 746,
+      "start": 1558.86,
+      "end": 1560.7,
+      "text": "of a huge red-brick castle.",
+      "chapter": null
+    },
+    {
+      "id": 747,
+      "start": 1561.36,
+      "end": 1562.9,
+      "text": "This was the high-profile",
+      "chapter": null
+    },
+    {
+      "id": 748,
+      "start": 1562.9,
+      "end": 1564.34,
+      "text": "barracks for the emperor's army.",
+      "chapter": null
+    },
+    {
+      "id": 749,
+      "start": 1565.28,
+      "end": 1566.28,
+      "text": "It was built here",
+      "chapter": null
+    },
+    {
+      "id": 750,
+      "start": 1566.28,
+      "end": 1566.92,
+      "text": "at the command",
+      "chapter": null
+    },
+    {
+      "id": 751,
+      "start": 1566.92,
+      "end": 1567.9,
+      "text": "of Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 752,
+      "start": 1567.9,
+      "end": 1569.84,
+      "text": "to remind popular dissenters",
+      "chapter": null
+    },
+    {
+      "id": 753,
+      "start": 1569.84,
+      "end": 1571.08,
+      "text": "who had the real power.",
+      "chapter": null
+    },
+    {
+      "id": 754,
+      "start": 1572.16,
+      "end": 1572.62,
+      "text": "Coming up",
+      "chapter": null
+    },
+    {
+      "id": 755,
+      "start": 1572.62,
+      "end": 1573.54,
+      "text": "after the next stop",
+      "chapter": null
+    },
+    {
+      "id": 756,
+      "start": 1573.54,
+      "end": 1574.66,
+      "text": "is a great stretch",
+      "chapter": null
+    },
+    {
+      "id": 757,
+      "start": 1574.66,
+      "end": 1576.46,
+      "text": "of classic Neo-style buildings",
+      "chapter": null
+    },
+    {
+      "id": 758,
+      "start": 1576.46,
+      "end": 1577.98,
+      "text": "from the late 19th-century",
+      "chapter": null
+    },
+    {
+      "id": 759,
+      "start": 1577.98,
+      "end": 1579.74,
+      "text": "age of historicism.",
+      "chapter": null
+    },
+    {
+      "id": 760,
+      "start": 1580.68,
+      "end": 1582.1,
+      "text": "So pause the audio tour now",
+      "chapter": null
+    },
+    {
+      "id": 761,
+      "start": 1582.1,
+      "end": 1583.0,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 762,
+      "start": 1583.0,
+      "end": 1583.86,
+      "text": "after you leave",
+      "chapter": null
+    },
+    {
+      "id": 763,
+      "start": 1583.86,
+      "end": 1584.68,
+      "text": "the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 764,
+      "start": 1591.1,
+      "end": 1592.1,
+      "text": "Bursa Gasse.",
+      "chapter": null
+    },
+    {
+      "id": 765,
+      "start": 1593.36,
+      "end": 1594.82,
+      "text": "Look left from the stop",
+      "chapter": null
+    },
+    {
+      "id": 766,
+      "start": 1594.82,
+      "end": 1596.34,
+      "text": "at the orange-and-white Bursa,",
+      "chapter": null
+    },
+    {
+      "id": 767,
+      "start": 1596.78,
+      "end": 1598.06,
+      "text": "Vienna's stock exchange.",
+      "chapter": null
+    },
+    {
+      "id": 768,
+      "start": 1598.06,
+      "end": 1600.56,
+      "text": "It's Neo-Renaissance,",
+      "chapter": null
+    },
+    {
+      "id": 769,
+      "start": 1600.84,
+      "end": 1601.86,
+      "text": "a temple of money",
+      "chapter": null
+    },
+    {
+      "id": 770,
+      "start": 1601.86,
+      "end": 1602.44,
+      "text": "from the era",
+      "chapter": null
+    },
+    {
+      "id": 771,
+      "start": 1602.44,
+      "end": 1603.16,
+      "text": "when capitalism",
+      "chapter": null
+    },
+    {
+      "id": 772,
+      "start": 1603.16,
+      "end": 1603.88,
+      "text": "was invented.",
+      "chapter": null
+    },
+    {
+      "id": 773,
+      "start": 1604.94,
+      "end": 1605.7,
+      "text": "The next block",
+      "chapter": null
+    },
+    {
+      "id": 774,
+      "start": 1605.7,
+      "end": 1606.36,
+      "text": "is Austria's",
+      "chapter": null
+    },
+    {
+      "id": 775,
+      "start": 1606.36,
+      "end": 1607.28,
+      "text": "financial district,",
+      "chapter": null
+    },
+    {
+      "id": 776,
+      "start": 1607.46,
+      "end": 1608.34,
+      "text": "lined with banks",
+      "chapter": null
+    },
+    {
+      "id": 777,
+      "start": 1608.34,
+      "end": 1609.46,
+      "text": "and insurance companies.",
+      "chapter": null
+    },
+    {
+      "id": 778,
+      "start": 1610.68,
+      "end": 1611.38,
+      "text": "As you approach",
+      "chapter": null
+    },
+    {
+      "id": 779,
+      "start": 1611.38,
+      "end": 1612.12,
+      "text": "the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 780,
+      "start": 1612.42,
+      "end": 1613.62,
+      "text": "get ready for two sites",
+      "chapter": null
+    },
+    {
+      "id": 781,
+      "start": 1613.62,
+      "end": 1614.94,
+      "text": "located right at the stop.",
+      "chapter": null
+    },
+    {
+      "id": 782,
+      "start": 1615.68,
+      "end": 1616.46,
+      "text": "As you arrive,",
+      "chapter": null
+    },
+    {
+      "id": 783,
+      "start": 1616.84,
+      "end": 1617.92,
+      "text": "look ahead and left",
+      "chapter": null
+    },
+    {
+      "id": 784,
+      "start": 1617.92,
+      "end": 1618.86,
+      "text": "down the long,",
+      "chapter": null
+    },
+    {
+      "id": 785,
+      "start": 1619.0,
+      "end": 1619.66,
+      "text": "straight stretch",
+      "chapter": null
+    },
+    {
+      "id": 786,
+      "start": 1619.66,
+      "end": 1620.42,
+      "text": "of the boulevard.",
+      "chapter": null
+    },
+    {
+      "id": 787,
+      "start": 1621.0,
+      "end": 1622.24,
+      "text": "Imagine when this road",
+      "chapter": null
+    },
+    {
+      "id": 788,
+      "start": 1622.24,
+      "end": 1623.1,
+      "text": "was the city's",
+      "chapter": null
+    },
+    {
+      "id": 789,
+      "start": 1623.1,
+      "end": 1624.16,
+      "text": "impressive wall.",
+      "chapter": null
+    },
+    {
+      "id": 790,
+      "start": 1625.3,
+      "end": 1626.36,
+      "text": "Also at the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 791,
+      "start": 1626.48,
+      "end": 1627.2,
+      "text": "look to the right.",
+      "chapter": null
+    },
+    {
+      "id": 792,
+      "start": 1627.2,
+      "end": 1628.48,
+      "text": "The huge, frilly,",
+      "chapter": null
+    },
+    {
+      "id": 793,
+      "start": 1628.62,
+      "end": 1629.58,
+      "text": "neo-Gothic church",
+      "chapter": null
+    },
+    {
+      "id": 794,
+      "start": 1629.58,
+      "end": 1631.0,
+      "text": "just across the small park",
+      "chapter": null
+    },
+    {
+      "id": 795,
+      "start": 1631.0,
+      "end": 1632.1,
+      "text": "is a votive church.",
+      "chapter": null
+    },
+    {
+      "id": 796,
+      "start": 1632.6,
+      "end": 1633.18,
+      "text": "It was built",
+      "chapter": null
+    },
+    {
+      "id": 797,
+      "start": 1633.18,
+      "end": 1634.08,
+      "text": "to fulfill a vow",
+      "chapter": null
+    },
+    {
+      "id": 798,
+      "start": 1634.08,
+      "end": 1635.46,
+      "text": "in thanks for God's help,",
+      "chapter": null
+    },
+    {
+      "id": 799,
+      "start": 1635.84,
+      "end": 1636.54,
+      "text": "in this case",
+      "chapter": null
+    },
+    {
+      "id": 800,
+      "start": 1636.54,
+      "end": 1637.9,
+      "text": "when Emperor Franz Josef",
+      "chapter": null
+    },
+    {
+      "id": 801,
+      "start": 1637.9,
+      "end": 1639.08,
+      "text": "survived an assassination",
+      "chapter": null
+    },
+    {
+      "id": 802,
+      "start": 1639.08,
+      "end": 1640.78,
+      "text": "attempt in 1853.",
+      "chapter": null
+    },
+    {
+      "id": 803,
+      "start": 1641.58,
+      "end": 1642.8,
+      "text": "Enjoy the ride",
+      "chapter": null
+    },
+    {
+      "id": 804,
+      "start": 1642.8,
+      "end": 1643.76,
+      "text": "to the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 805,
+      "start": 1643.98,
+      "end": 1644.52,
+      "text": "Schatten Tour,",
+      "chapter": null
+    },
+    {
+      "id": 806,
+      "start": 1644.84,
+      "end": 1646.36,
+      "text": "and restart the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 807,
+      "start": 1646.36,
+      "end": 1647.5,
+      "text": "once you leave it.",
+      "chapter": null
+    },
+    {
+      "id": 808,
+      "start": 1647.5,
+      "end": 1656.54,
+      "text": "Schatten Tour.",
+      "chapter": null
+    },
+    {
+      "id": 809,
+      "start": 1657.82,
+      "end": 1658.66,
+      "text": "On the right,",
+      "chapter": null
+    },
+    {
+      "id": 810,
+      "start": 1658.82,
+      "end": 1659.82,
+      "text": "just after the stop,",
+      "chapter": null
+    },
+    {
+      "id": 811,
+      "start": 1659.88,
+      "end": 1661.12,
+      "text": "is the University of Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 812,
+      "start": 1661.48,
+      "end": 1663.6,
+      "text": "established in 1365.",
+      "chapter": null
+    },
+    {
+      "id": 813,
+      "start": 1664.72,
+      "end": 1666.02,
+      "text": "Sigmund Freud studied here.",
+      "chapter": null
+    },
+    {
+      "id": 814,
+      "start": 1666.52,
+      "end": 1667.72,
+      "text": "So did Gustav Mahler,",
+      "chapter": null
+    },
+    {
+      "id": 815,
+      "start": 1668.22,
+      "end": 1669.06,
+      "text": "Gregor Mendel,",
+      "chapter": null
+    },
+    {
+      "id": 816,
+      "start": 1669.66,
+      "end": 1670.8,
+      "text": "UN Secretary General",
+      "chapter": null
+    },
+    {
+      "id": 817,
+      "start": 1670.8,
+      "end": 1671.62,
+      "text": "Kurt Waldheim,",
+      "chapter": null
+    },
+    {
+      "id": 818,
+      "start": 1672.0,
+      "end": 1673.06,
+      "text": "and movie director",
+      "chapter": null
+    },
+    {
+      "id": 819,
+      "start": 1673.06,
+      "end": 1674.04,
+      "text": "Otto Preminger.",
+      "chapter": null
+    },
+    {
+      "id": 820,
+      "start": 1675.24,
+      "end": 1675.88,
+      "text": "On the left,",
+      "chapter": null
+    },
+    {
+      "id": 821,
+      "start": 1675.88,
+      "end": 1676.84,
+      "text": "immediately opposite,",
+      "chapter": null
+    },
+    {
+      "id": 822,
+      "start": 1677.1,
+      "end": 1677.58,
+      "text": "is a chunk",
+      "chapter": null
+    },
+    {
+      "id": 823,
+      "start": 1677.58,
+      "end": 1678.74,
+      "text": "of the old city wall.",
+      "chapter": null
+    },
+    {
+      "id": 824,
+      "start": 1679.02,
+      "end": 1679.46,
+      "text": "It's behind",
+      "chapter": null
+    },
+    {
+      "id": 825,
+      "start": 1679.46,
+      "end": 1680.3,
+      "text": "the Gilded Angel.",
+      "chapter": null
+    },
+    {
+      "id": 826,
+      "start": 1681.04,
+      "end": 1681.96,
+      "text": "And above the wall",
+      "chapter": null
+    },
+    {
+      "id": 827,
+      "start": 1681.96,
+      "end": 1682.84,
+      "text": "is an apartment",
+      "chapter": null
+    },
+    {
+      "id": 828,
+      "start": 1682.84,
+      "end": 1684.0,
+      "text": "where Beethoven lived",
+      "chapter": null
+    },
+    {
+      "id": 829,
+      "start": 1684.0,
+      "end": 1684.86,
+      "text": "and composed,",
+      "chapter": null
+    },
+    {
+      "id": 830,
+      "start": 1685.28,
+      "end": 1686.86,
+      "text": "one of 60 in Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 831,
+      "start": 1687.86,
+      "end": 1688.42,
+      "text": "Musicians.",
+      "chapter": null
+    },
+    {
+      "id": 832,
+      "start": 1689.3,
+      "end": 1690.9,
+      "text": "Our next stop",
+      "chapter": null
+    },
+    {
+      "id": 833,
+      "start": 1690.9,
+      "end": 1692.08,
+      "text": "is Rathaus.",
+      "chapter": null
+    },
+    {
+      "id": 834,
+      "start": 1692.72,
+      "end": 1694.0,
+      "text": "So pause the audio tour.",
+      "chapter": null
+    },
+    {
+      "id": 835,
+      "start": 1694.48,
+      "end": 1695.34,
+      "text": "And this time,",
+      "chapter": null
+    },
+    {
+      "id": 836,
+      "start": 1695.54,
+      "end": 1697.04,
+      "text": "restart it not as you leave,",
+      "chapter": null
+    },
+    {
+      "id": 837,
+      "start": 1697.3,
+      "end": 1698.76,
+      "text": "but as soon as you arrive.",
+      "chapter": null
+    },
+    {
+      "id": 838,
+      "start": 1698.76,
+      "end": 1706.78,
+      "text": "Rathaus Plotts",
+      "chapter": null
+    },
+    {
+      "id": 839,
+      "start": 1706.78,
+      "end": 1708.1,
+      "text": "and Berg Theater.",
+      "chapter": null
+    },
+    {
+      "id": 840,
+      "start": 1709.22,
+      "end": 1710.94,
+      "text": "At the stop on the right",
+      "chapter": null
+    },
+    {
+      "id": 841,
+      "start": 1710.94,
+      "end": 1712.78,
+      "text": "is the Neo-Gothic City Hall,",
+      "chapter": null
+    },
+    {
+      "id": 842,
+      "start": 1713.04,
+      "end": 1713.9,
+      "text": "or Rathaus.",
+      "chapter": null
+    },
+    {
+      "id": 843,
+      "start": 1714.62,
+      "end": 1716.34,
+      "text": "It flies both the flag of Europe",
+      "chapter": null
+    },
+    {
+      "id": 844,
+      "start": 1716.34,
+      "end": 1717.7,
+      "text": "and the flag of Austria.",
+      "chapter": null
+    },
+    {
+      "id": 845,
+      "start": 1718.56,
+      "end": 1719.38,
+      "text": "The square in front",
+      "chapter": null
+    },
+    {
+      "id": 846,
+      "start": 1719.38,
+      "end": 1721.02,
+      "text": "is a festive site in the summer.",
+      "chapter": null
+    },
+    {
+      "id": 847,
+      "start": 1721.78,
+      "end": 1723.22,
+      "text": "There's a thriving food circus",
+      "chapter": null
+    },
+    {
+      "id": 848,
+      "start": 1723.22,
+      "end": 1724.5,
+      "text": "with a huge screen",
+      "chapter": null
+    },
+    {
+      "id": 849,
+      "start": 1724.5,
+      "end": 1725.76,
+      "text": "showing outdoor movies,",
+      "chapter": null
+    },
+    {
+      "id": 850,
+      "start": 1726.08,
+      "end": 1727.32,
+      "text": "operas, and concerts.",
+      "chapter": null
+    },
+    {
+      "id": 851,
+      "start": 1727.32,
+      "end": 1728.86,
+      "text": "In December,",
+      "chapter": null
+    },
+    {
+      "id": 852,
+      "start": 1729.24,
+      "end": 1729.72,
+      "text": "the City Hall",
+      "chapter": null
+    },
+    {
+      "id": 853,
+      "start": 1729.72,
+      "end": 1731.52,
+      "text": "becomes a huge advent calendar",
+      "chapter": null
+    },
+    {
+      "id": 854,
+      "start": 1731.52,
+      "end": 1733.48,
+      "text": "with 24 windows opening,",
+      "chapter": null
+    },
+    {
+      "id": 855,
+      "start": 1733.68,
+      "end": 1734.4,
+      "text": "one each day,",
+      "chapter": null
+    },
+    {
+      "id": 856,
+      "start": 1734.6,
+      "end": 1735.74,
+      "text": "as Christmas approaches.",
+      "chapter": null
+    },
+    {
+      "id": 857,
+      "start": 1736.66,
+      "end": 1737.62,
+      "text": "On the left,",
+      "chapter": null
+    },
+    {
+      "id": 858,
+      "start": 1737.74,
+      "end": 1738.8,
+      "text": "immediately across the street,",
+      "chapter": null
+    },
+    {
+      "id": 859,
+      "start": 1739.0,
+      "end": 1740.12,
+      "text": "is the Berg Theater,",
+      "chapter": null
+    },
+    {
+      "id": 860,
+      "start": 1740.4,
+      "end": 1741.7,
+      "text": "Austria's national theater.",
+      "chapter": null
+    },
+    {
+      "id": 861,
+      "start": 1742.46,
+      "end": 1743.12,
+      "text": "Locals brag,",
+      "chapter": null
+    },
+    {
+      "id": 862,
+      "start": 1743.26,
+      "end": 1744.34,
+      "text": "it's the leading theater",
+      "chapter": null
+    },
+    {
+      "id": 863,
+      "start": 1744.34,
+      "end": 1745.94,
+      "text": "in the German-speaking world.",
+      "chapter": null
+    },
+    {
+      "id": 864,
+      "start": 1746.98,
+      "end": 1747.5,
+      "text": "Next door",
+      "chapter": null
+    },
+    {
+      "id": 865,
+      "start": 1747.5,
+      "end": 1749.0,
+      "text": "is Café Landmann.",
+      "chapter": null
+    },
+    {
+      "id": 866,
+      "start": 1749.4,
+      "end": 1750.96,
+      "text": "This is the only cafe",
+      "chapter": null
+    },
+    {
+      "id": 867,
+      "start": 1750.96,
+      "end": 1752.78,
+      "text": "from the original Ringstrasse,",
+      "chapter": null
+    },
+    {
+      "id": 868,
+      "start": 1752.98,
+      "end": 1753.9,
+      "text": "and it's still",
+      "chapter": null
+    },
+    {
+      "id": 869,
+      "start": 1753.9,
+      "end": 1755.32,
+      "text": "one of the city's finest.",
+      "chapter": null
+    },
+    {
+      "id": 870,
+      "start": 1755.32,
+      "end": 1757.6,
+      "text": "As you cruise",
+      "chapter": null
+    },
+    {
+      "id": 871,
+      "start": 1757.6,
+      "end": 1758.86,
+      "text": "to the next stop,",
+      "chapter": null
+    },
+    {
+      "id": 872,
+      "start": 1759.18,
+      "end": 1760.04,
+      "text": "Stadiongasse,",
+      "chapter": null
+    },
+    {
+      "id": 873,
+      "start": 1760.28,
+      "end": 1761.08,
+      "text": "slash Parliament,",
+      "chapter": null
+    },
+    {
+      "id": 874,
+      "start": 1761.6,
+      "end": 1762.68,
+      "text": "just a heads up.",
+      "chapter": null
+    },
+    {
+      "id": 875,
+      "start": 1763.26,
+      "end": 1765.24,
+      "text": "We're only a few more stops",
+      "chapter": null
+    },
+    {
+      "id": 876,
+      "start": 1765.24,
+      "end": 1766.48,
+      "text": "from the end of our tour",
+      "chapter": null
+    },
+    {
+      "id": 877,
+      "start": 1766.48,
+      "end": 1767.98,
+      "text": "back at the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 878,
+      "start": 1768.62,
+      "end": 1769.26,
+      "text": "But for now,",
+      "chapter": null
+    },
+    {
+      "id": 879,
+      "start": 1769.78,
+      "end": 1770.78,
+      "text": "pause the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 880,
+      "start": 1770.78,
+      "end": 1771.88,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 881,
+      "start": 1771.88,
+      "end": 1773.3,
+      "text": "when you leave the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 882,
+      "start": 1781.24,
+      "end": 1782.92,
+      "text": "Stadiongasse, Parliament.",
+      "chapter": null
+    },
+    {
+      "id": 883,
+      "start": 1782.92,
+      "end": 1785.78,
+      "text": "Just after the stop,",
+      "chapter": null
+    },
+    {
+      "id": 884,
+      "start": 1785.9,
+      "end": 1786.58,
+      "text": "look to the right.",
+      "chapter": null
+    },
+    {
+      "id": 885,
+      "start": 1786.96,
+      "end": 1788.84,
+      "text": "The Neo-Greek Temple of Democracy",
+      "chapter": null
+    },
+    {
+      "id": 886,
+      "start": 1788.84,
+      "end": 1790.66,
+      "text": "houses the Austrian Parliament.",
+      "chapter": null
+    },
+    {
+      "id": 887,
+      "start": 1791.38,
+      "end": 1792.64,
+      "text": "The lady with the golden helmet",
+      "chapter": null
+    },
+    {
+      "id": 888,
+      "start": 1792.64,
+      "end": 1793.62,
+      "text": "is Athena,",
+      "chapter": null
+    },
+    {
+      "id": 889,
+      "start": 1794.04,
+      "end": 1794.78,
+      "text": "goddess of wisdom.",
+      "chapter": null
+    },
+    {
+      "id": 890,
+      "start": 1795.82,
+      "end": 1796.44,
+      "text": "On the left,",
+      "chapter": null
+    },
+    {
+      "id": 891,
+      "start": 1796.66,
+      "end": 1797.46,
+      "text": "opposite the Parliament,",
+      "chapter": null
+    },
+    {
+      "id": 892,
+      "start": 1797.84,
+      "end": 1799.06,
+      "text": "is the Imperial Park",
+      "chapter": null
+    },
+    {
+      "id": 893,
+      "start": 1799.06,
+      "end": 1800.56,
+      "text": "called the Volksgarten,",
+      "chapter": null
+    },
+    {
+      "id": 894,
+      "start": 1801.04,
+      "end": 1802.76,
+      "text": "with a fine public rose garden.",
+      "chapter": null
+    },
+    {
+      "id": 895,
+      "start": 1803.76,
+      "end": 1804.8,
+      "text": "We've sure enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 896,
+      "start": 1804.8,
+      "end": 1805.84,
+      "text": "a lot of great sights",
+      "chapter": null
+    },
+    {
+      "id": 897,
+      "start": 1805.84,
+      "end": 1806.7,
+      "text": "on the Ringstrasse.",
+      "chapter": null
+    },
+    {
+      "id": 898,
+      "start": 1806.94,
+      "end": 1807.72,
+      "text": "The gardens,",
+      "chapter": null
+    },
+    {
+      "id": 899,
+      "start": 1808.04,
+      "end": 1808.96,
+      "text": "historic buildings,",
+      "chapter": null
+    },
+    {
+      "id": 900,
+      "start": 1809.2,
+      "end": 1809.9,
+      "text": "the Danube.",
+      "chapter": null
+    },
+    {
+      "id": 901,
+      "start": 1809.9,
+      "end": 1810.78,
+      "text": "And there are some",
+      "chapter": null
+    },
+    {
+      "id": 902,
+      "start": 1810.78,
+      "end": 1812.14,
+      "text": "great museums coming up",
+      "chapter": null
+    },
+    {
+      "id": 903,
+      "start": 1812.14,
+      "end": 1813.06,
+      "text": "that I'll point out.",
+      "chapter": null
+    },
+    {
+      "id": 904,
+      "start": 1813.28,
+      "end": 1814.22,
+      "text": "But for now,",
+      "chapter": null
+    },
+    {
+      "id": 905,
+      "start": 1814.78,
+      "end": 1816.22,
+      "text": "pause the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 906,
+      "start": 1816.22,
+      "end": 1817.6,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 907,
+      "start": 1817.6,
+      "end": 1819.56,
+      "text": "after leaving the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 908,
+      "start": 1825.88,
+      "end": 1827.66,
+      "text": "Dr. Carl Renner Ring.",
+      "chapter": null
+    },
+    {
+      "id": 909,
+      "start": 1828.82,
+      "end": 1829.8,
+      "text": "On the right,",
+      "chapter": null
+    },
+    {
+      "id": 910,
+      "start": 1830.0,
+      "end": 1830.98,
+      "text": "just after the stop,",
+      "chapter": null
+    },
+    {
+      "id": 911,
+      "start": 1831.2,
+      "end": 1832.14,
+      "text": "are twin buildings",
+      "chapter": null
+    },
+    {
+      "id": 912,
+      "start": 1832.14,
+      "end": 1833.1,
+      "text": "facing each other.",
+      "chapter": null
+    },
+    {
+      "id": 913,
+      "start": 1833.52,
+      "end": 1835.04,
+      "text": "The Natural History Museum",
+      "chapter": null
+    },
+    {
+      "id": 914,
+      "start": 1835.04,
+      "end": 1836.34,
+      "text": "features rocks, bones,",
+      "chapter": null
+    },
+    {
+      "id": 915,
+      "start": 1836.46,
+      "end": 1837.42,
+      "text": "and the history of evolution.",
+      "chapter": null
+    },
+    {
+      "id": 916,
+      "start": 1837.42,
+      "end": 1839.68,
+      "text": "The Kunsthistorisches Museum",
+      "chapter": null
+    },
+    {
+      "id": 917,
+      "start": 1839.68,
+      "end": 1840.78,
+      "text": "contains the city's",
+      "chapter": null
+    },
+    {
+      "id": 918,
+      "start": 1840.78,
+      "end": 1841.62,
+      "text": "greatest collection",
+      "chapter": null
+    },
+    {
+      "id": 919,
+      "start": 1841.62,
+      "end": 1842.24,
+      "text": "of paintings.",
+      "chapter": null
+    },
+    {
+      "id": 920,
+      "start": 1843.26,
+      "end": 1844.18,
+      "text": "A hefty statue",
+      "chapter": null
+    },
+    {
+      "id": 921,
+      "start": 1844.18,
+      "end": 1845.78,
+      "text": "of Empress Maria Theresa",
+      "chapter": null
+    },
+    {
+      "id": 922,
+      "start": 1845.78,
+      "end": 1847.58,
+      "text": "squats between these",
+      "chapter": null
+    },
+    {
+      "id": 923,
+      "start": 1847.58,
+      "end": 1848.76,
+      "text": "hefty museums.",
+      "chapter": null
+    },
+    {
+      "id": 924,
+      "start": 1849.76,
+      "end": 1850.64,
+      "text": "On the left,",
+      "chapter": null
+    },
+    {
+      "id": 925,
+      "start": 1850.74,
+      "end": 1851.46,
+      "text": "across the boulevard,",
+      "chapter": null
+    },
+    {
+      "id": 926,
+      "start": 1851.58,
+      "end": 1852.74,
+      "text": "opposite Maria Theresa,",
+      "chapter": null
+    },
+    {
+      "id": 927,
+      "start": 1853.18,
+      "end": 1854.04,
+      "text": "the arched gate",
+      "chapter": null
+    },
+    {
+      "id": 928,
+      "start": 1854.04,
+      "end": 1855.58,
+      "text": "is the only surviving gate",
+      "chapter": null
+    },
+    {
+      "id": 929,
+      "start": 1855.58,
+      "end": 1856.8,
+      "text": "of the Old Town Wall.",
+      "chapter": null
+    },
+    {
+      "id": 930,
+      "start": 1857.46,
+      "end": 1858.9,
+      "text": "It leads to the Hofburg,",
+      "chapter": null
+    },
+    {
+      "id": 931,
+      "start": 1859.08,
+      "end": 1860.18,
+      "text": "the Emperor's Palace.",
+      "chapter": null
+    },
+    {
+      "id": 932,
+      "start": 1860.9,
+      "end": 1861.88,
+      "text": "Of the five arches,",
+      "chapter": null
+    },
+    {
+      "id": 933,
+      "start": 1861.88,
+      "end": 1862.82,
+      "text": "the center one",
+      "chapter": null
+    },
+    {
+      "id": 934,
+      "start": 1862.82,
+      "end": 1863.8,
+      "text": "was used only",
+      "chapter": null
+    },
+    {
+      "id": 935,
+      "start": 1863.8,
+      "end": 1864.54,
+      "text": "by the Emperor.",
+      "chapter": null
+    },
+    {
+      "id": 936,
+      "start": 1864.54,
+      "end": 1867.46,
+      "text": "Your tour is nearly finished,",
+      "chapter": null
+    },
+    {
+      "id": 937,
+      "start": 1867.7,
+      "end": 1868.94,
+      "text": "so consider hopping off",
+      "chapter": null
+    },
+    {
+      "id": 938,
+      "start": 1868.94,
+      "end": 1869.6,
+      "text": "at the next stop",
+      "chapter": null
+    },
+    {
+      "id": 939,
+      "start": 1869.6,
+      "end": 1870.32,
+      "text": "if you want to visit",
+      "chapter": null
+    },
+    {
+      "id": 940,
+      "start": 1870.32,
+      "end": 1870.92,
+      "text": "the Hofburg",
+      "chapter": null
+    },
+    {
+      "id": 941,
+      "start": 1870.92,
+      "end": 1872.92,
+      "text": "or the Kunsthistorisches Museum",
+      "chapter": null
+    },
+    {
+      "id": 942,
+      "start": 1872.92,
+      "end": 1874.7,
+      "text": "or the Natural History Museum.",
+      "chapter": null
+    },
+    {
+      "id": 943,
+      "start": 1875.66,
+      "end": 1876.98,
+      "text": "Sounds great,",
+      "chapter": null
+    },
+    {
+      "id": 944,
+      "start": 1877.24,
+      "end": 1878.24,
+      "text": "but I'm continuing",
+      "chapter": null
+    },
+    {
+      "id": 945,
+      "start": 1878.24,
+      "end": 1879.4,
+      "text": "on to the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 946,
+      "start": 1879.94,
+      "end": 1881.1,
+      "text": "Your next stop",
+      "chapter": null
+    },
+    {
+      "id": 947,
+      "start": 1881.1,
+      "end": 1882.08,
+      "text": "is Bergring.",
+      "chapter": null
+    },
+    {
+      "id": 948,
+      "start": 1882.74,
+      "end": 1883.94,
+      "text": "Pause the audio tour",
+      "chapter": null
+    },
+    {
+      "id": 949,
+      "start": 1883.94,
+      "end": 1885.08,
+      "text": "and restart it",
+      "chapter": null
+    },
+    {
+      "id": 950,
+      "start": 1885.08,
+      "end": 1885.76,
+      "text": "when you leave",
+      "chapter": null
+    },
+    {
+      "id": 951,
+      "start": 1885.76,
+      "end": 1887.02,
+      "text": "the Bergring stop.",
+      "chapter": null
+    },
+    {
+      "id": 952,
+      "start": 1887.02,
+      "end": 1893.9,
+      "text": "Bergring.",
+      "chapter": null
+    },
+    {
+      "id": 953,
+      "start": 1895.3,
+      "end": 1895.8,
+      "text": "Achtung!",
+      "chapter": null
+    },
+    {
+      "id": 954,
+      "start": 1895.98,
+      "end": 1896.66,
+      "text": "Achtung!",
+      "chapter": null
+    },
+    {
+      "id": 955,
+      "start": 1897.18,
+      "end": 1897.96,
+      "text": "Advanced warning!",
+      "chapter": null
+    },
+    {
+      "id": 956,
+      "start": 1898.42,
+      "end": 1899.46,
+      "text": "Our tour ends",
+      "chapter": null
+    },
+    {
+      "id": 957,
+      "start": 1899.46,
+      "end": 1900.36,
+      "text": "at the next stop.",
+      "chapter": null
+    },
+    {
+      "id": 958,
+      "start": 1900.64,
+      "end": 1901.7,
+      "text": "Be ready to get off.",
+      "chapter": null
+    },
+    {
+      "id": 959,
+      "start": 1902.5,
+      "end": 1903.18,
+      "text": "On the way there,",
+      "chapter": null
+    },
+    {
+      "id": 960,
+      "start": 1903.32,
+      "end": 1903.96,
+      "text": "look to the left",
+      "chapter": null
+    },
+    {
+      "id": 961,
+      "start": 1903.96,
+      "end": 1904.88,
+      "text": "to find the appealing",
+      "chapter": null
+    },
+    {
+      "id": 962,
+      "start": 1904.88,
+      "end": 1905.8,
+      "text": "Berggarten.",
+      "chapter": null
+    },
+    {
+      "id": 963,
+      "start": 1906.48,
+      "end": 1907.68,
+      "text": "Formerly the private garden",
+      "chapter": null
+    },
+    {
+      "id": 964,
+      "start": 1907.68,
+      "end": 1908.28,
+      "text": "of the Emperor,",
+      "chapter": null
+    },
+    {
+      "id": 965,
+      "start": 1908.52,
+      "end": 1909.72,
+      "text": "it's now a public park,",
+      "chapter": null
+    },
+    {
+      "id": 966,
+      "start": 1910.02,
+      "end": 1911.3,
+      "text": "home to a famous statue",
+      "chapter": null
+    },
+    {
+      "id": 967,
+      "start": 1911.3,
+      "end": 1912.06,
+      "text": "of Mozart.",
+      "chapter": null
+    },
+    {
+      "id": 968,
+      "start": 1913.02,
+      "end": 1914.28,
+      "text": "Just past the park,",
+      "chapter": null
+    },
+    {
+      "id": 969,
+      "start": 1914.64,
+      "end": 1915.36,
+      "text": "look to the right,",
+      "chapter": null
+    },
+    {
+      "id": 970,
+      "start": 1915.36,
+      "end": 1917.78,
+      "text": "a statue of the German poet Schiller",
+      "chapter": null
+    },
+    {
+      "id": 971,
+      "start": 1917.78,
+      "end": 1919.6,
+      "text": "marks the Academy of Fine Arts.",
+      "chapter": null
+    },
+    {
+      "id": 972,
+      "start": 1920.3,
+      "end": 1920.84,
+      "text": "Next to that",
+      "chapter": null
+    },
+    {
+      "id": 973,
+      "start": 1920.84,
+      "end": 1922.1,
+      "text": "is the Berg Kino.",
+      "chapter": null
+    },
+    {
+      "id": 974,
+      "start": 1922.58,
+      "end": 1923.66,
+      "text": "This cinema plays",
+      "chapter": null
+    },
+    {
+      "id": 975,
+      "start": 1923.66,
+      "end": 1924.4,
+      "text": "The Third Man,",
+      "chapter": null
+    },
+    {
+      "id": 976,
+      "start": 1924.58,
+      "end": 1925.6,
+      "text": "an English-language film",
+      "chapter": null
+    },
+    {
+      "id": 977,
+      "start": 1925.6,
+      "end": 1926.6,
+      "text": "with a cult following",
+      "chapter": null
+    },
+    {
+      "id": 978,
+      "start": 1926.6,
+      "end": 1928.06,
+      "text": "set in post-war Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 979,
+      "start": 1928.92,
+      "end": 1929.8,
+      "text": "Hey, up on the left,",
+      "chapter": null
+    },
+    {
+      "id": 980,
+      "start": 1929.98,
+      "end": 1930.9,
+      "text": "there's the opera again.",
+      "chapter": null
+    },
+    {
+      "id": 981,
+      "start": 1931.08,
+      "end": 1932.3,
+      "text": "Quick, jump off the tram",
+      "chapter": null
+    },
+    {
+      "id": 982,
+      "start": 1932.3,
+      "end": 1933.84,
+      "text": "and see the rest of the city.",
+      "chapter": null
+    },
+    {
+      "id": 983,
+      "start": 1934.64,
+      "end": 1935.12,
+      "text": "Achtung!",
+      "chapter": null
+    },
+    {
+      "id": 984,
+      "start": 1935.5,
+      "end": 1935.98,
+      "text": "Achtung!",
+      "chapter": null
+    },
+    {
+      "id": 985,
+      "start": 1936.4,
+      "end": 1937.32,
+      "text": "You heard the man.",
+      "chapter": null
+    },
+    {
+      "id": 986,
+      "start": 1937.9,
+      "end": 1939.3,
+      "text": "You're back where you started,",
+      "chapter": null
+    },
+    {
+      "id": 987,
+      "start": 1939.7,
+      "end": 1941.3,
+      "text": "and this is the end",
+      "chapter": null
+    },
+    {
+      "id": 988,
+      "start": 1941.3,
+      "end": 1941.84,
+      "text": "of our tour.",
+      "chapter": null
+    },
+    {
+      "id": 989,
+      "start": 1942.54,
+      "end": 1943.44,
+      "text": "Once you're safely",
+      "chapter": null
+    },
+    {
+      "id": 990,
+      "start": 1943.44,
+      "end": 1944.16,
+      "text": "off the tram,",
+      "chapter": null
+    },
+    {
+      "id": 991,
+      "start": 1944.16,
+      "end": 1946.3,
+      "text": "pause the audio tour,",
+      "chapter": null
+    },
+    {
+      "id": 992,
+      "start": 1946.86,
+      "end": 1949.16,
+      "text": "and enjoy the elegant beauty",
+      "chapter": null
+    },
+    {
+      "id": 993,
+      "start": 1949.16,
+      "end": 1951.06,
+      "text": "that is Vienna.",
+      "chapter": null
+    },
+    {
+      "id": 994,
+      "start": 1953.74,
+      "end": 1955.14,
+      "text": "We hope you enjoyed",
+      "chapter": null
+    },
+    {
+      "id": 995,
+      "start": 1955.14,
+      "end": 1956.84,
+      "text": "this Ringstrasse tram tour.",
+      "chapter": null
+    },
+    {
+      "id": 996,
+      "start": 1957.38,
+      "end": 1958.66,
+      "text": "Thanks to Gene Openshaw,",
+      "chapter": null
+    },
+    {
+      "id": 997,
+      "start": 1958.76,
+      "end": 1959.9,
+      "text": "the co-author of this tour.",
+      "chapter": null
+    },
+    {
+      "id": 998,
+      "start": 1960.58,
+      "end": 1961.86,
+      "text": "If you're up for more sightseeing,",
+      "chapter": null
+    },
+    {
+      "id": 999,
+      "start": 1962.12,
+      "end": 1964.12,
+      "text": "we have other Vienna audio guides.",
+      "chapter": null
+    },
+    {
+      "id": 1000,
+      "start": 1965.1,
+      "end": 1966.14,
+      "text": "The Vienna City Walk",
+      "chapter": null
+    },
+    {
+      "id": 1001,
+      "start": 1966.14,
+      "end": 1967.08,
+      "text": "starts right here",
+      "chapter": null
+    },
+    {
+      "id": 1002,
+      "start": 1967.08,
+      "end": 1968.1,
+      "text": "at the Opera House.",
+      "chapter": null
+    },
+    {
+      "id": 1003,
+      "start": 1968.7,
+      "end": 1969.58,
+      "text": "There's also a tour",
+      "chapter": null
+    },
+    {
+      "id": 1004,
+      "start": 1969.58,
+      "end": 1970.82,
+      "text": "of St. Stephen's Cathedral,",
+      "chapter": null
+    },
+    {
+      "id": 1005,
+      "start": 1971.06,
+      "end": 1972.56,
+      "text": "which is just a few blocks away.",
+      "chapter": null
+    },
+    {
+      "id": 1006,
+      "start": 1972.56,
+      "end": 1974.76,
+      "text": "Remember, this tour was excerpted",
+      "chapter": null
+    },
+    {
+      "id": 1007,
+      "start": 1974.76,
+      "end": 1975.66,
+      "text": "from the Rick Steves",
+      "chapter": null
+    },
+    {
+      "id": 1008,
+      "start": 1975.66,
+      "end": 1976.64,
+      "text": "Vienna Guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1009,
+      "start": 1977.16,
+      "end": 1978.64,
+      "text": "For more details on eating,",
+      "chapter": null
+    },
+    {
+      "id": 1010,
+      "start": 1978.86,
+      "end": 1979.98,
+      "text": "sleeping, and sightseeing",
+      "chapter": null
+    },
+    {
+      "id": 1011,
+      "start": 1979.98,
+      "end": 1980.44,
+      "text": "in Vienna,",
+      "chapter": null
+    },
+    {
+      "id": 1012,
+      "start": 1980.76,
+      "end": 1982.24,
+      "text": "refer to the most recent edition",
+      "chapter": null
+    },
+    {
+      "id": 1013,
+      "start": 1982.24,
+      "end": 1983.16,
+      "text": "of that guidebook.",
+      "chapter": null
+    },
+    {
+      "id": 1014,
+      "start": 1983.98,
+      "end": 1985.44,
+      "text": "For more free audio tours",
+      "chapter": null
+    },
+    {
+      "id": 1015,
+      "start": 1985.44,
+      "end": 1986.18,
+      "text": "and podcasts,",
+      "chapter": null
+    },
+    {
+      "id": 1016,
+      "start": 1986.44,
+      "end": 1987.36,
+      "text": "and for information",
+      "chapter": null
+    },
+    {
+      "id": 1017,
+      "start": 1987.36,
+      "end": 1988.26,
+      "text": "about our guidebooks,",
+      "chapter": null
+    },
+    {
+      "id": 1018,
+      "start": 1988.42,
+      "end": 1989.6,
+      "text": "TV shows, bus tours,",
+      "chapter": null
+    },
+    {
+      "id": 1019,
+      "start": 1989.72,
+      "end": 1990.4,
+      "text": "and travel gear,",
+      "chapter": null
+    },
+    {
+      "id": 1020,
+      "start": 1990.76,
+      "end": 1991.62,
+      "text": "visit our website",
+      "chapter": null
+    },
+    {
+      "id": 1021,
+      "start": 1991.62,
+      "end": 1993.06,
+      "text": "at ricksteves.com.",
+      "chapter": null
+    },
+    {
+      "id": 1022,
+      "start": 1994.04,
+      "end": 1995.26,
+      "text": "This tour was produced",
+      "chapter": null
+    },
+    {
+      "id": 1023,
+      "start": 1995.26,
+      "end": 1997.24,
+      "text": "by Cedar House Audio Productions.",
+      "chapter": null
+    },
+    {
+      "id": 1024,
+      "start": 1997.24,
+      "end": 1998.48,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 1025,
+      "start": 1998.48,
+      "end": 1998.58,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 1026,
+      "start": 1998.58,
+      "end": 1998.78,
+      "text": "Thank you.",
+      "chapter": null
+    },
+    {
+      "id": 1027,
+      "start": 1999.22,
+      "end": 2000.08,
+      "text": "Auf Wiedersehen.",
+      "chapter": null
+    },
+    {
+      "id": 1028,
+      "start": 2000.3,
+      "end": 2001.34,
+      "text": "And goodbye for now.",
+      "chapter": null
+    }
+  ]
+}
