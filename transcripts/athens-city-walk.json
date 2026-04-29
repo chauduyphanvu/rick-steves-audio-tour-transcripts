@@ -1177,7 +1177,7 @@
       "id": 166,
       "start": 282.88,
       "end": 283.98,
-      "text": "the Binaki Museum",
+      "text": "the Benaki Museum",
       "chapter": null
     },
     {
@@ -1268,7 +1268,7 @@
       "id": 179,
       "start": 299.24,
       "end": 299.94,
-      "text": "the Zapion,",
+      "text": "the Zappeion,",
       "chapter": null
     },
     {
@@ -1324,7 +1324,7 @@
       "id": 187,
       "start": 309.0,
       "end": 310.54,
-      "text": "Vasilisi Somalia Street.",
+      "text": "Vasilissis Sofias Street.",
       "chapter": null
     },
     {
@@ -1744,14 +1744,14 @@
       "id": 247,
       "start": 377.88,
       "end": 379.12,
-      "text": "busy Vasalisa",
+      "text": "busy Vasilissis",
       "chapter": null
     },
     {
       "id": 248,
       "start": 379.12,
       "end": 380.2,
-      "text": "Somalius Street.",
+      "text": "Sofias Street.",
       "chapter": null
     },
     {
@@ -2850,7 +2850,7 @@
       "id": 405,
       "start": 585.44,
       "end": 586.12,
-      "text": "of Napplio,",
+      "text": "of Nafplio,",
       "chapter": null
     },
     {
@@ -5251,7 +5251,7 @@
       "id": 748,
       "start": 1022.4,
       "end": 1023.48,
-      "text": "Karamako Cemetery",
+      "text": "Kerameikos Cemetery",
       "chapter": null
     },
     {
@@ -6707,21 +6707,21 @@
       "id": 956,
       "start": 1272.6,
       "end": 1273.0,
-      "text": "of Capnicarea.",
+      "text": "of Kapnikarea.",
       "chapter": null
     },
     {
       "id": 957,
       "start": 1273.0,
       "end": 1273.66,
-      "text": "Capnicarea.",
+      "text": "Kapnikarea.",
       "chapter": null
     },
     {
       "id": 958,
       "start": 1283.66,
       "end": 1285.38,
-      "text": "The Church of Capnicarea.",
+      "text": "The Church of Kapnikarea.",
       "chapter": null
     },
     {
@@ -8009,7 +8009,7 @@
       "id": 1142,
       "start": 1542.0,
       "end": 1543.68,
-      "text": "It's called the Pentakroter,",
+      "text": "It's called the Pantokrator,",
       "chapter": null
     },
     {
@@ -8226,7 +8226,7 @@
       "id": 1173,
       "start": 1593.6,
       "end": 1595.1,
-      "text": "Find Capnicorea Street",
+      "text": "Find Kapnikarea Street",
       "chapter": null
     },
     {
@@ -8247,7 +8247,7 @@
       "id": 1176,
       "start": 1598.76,
       "end": 1599.88,
-      "text": "Capnicorea Street,",
+      "text": "Kapnikarea Street,",
       "chapter": null
     },
     {
@@ -8310,7 +8310,7 @@
       "id": 1185,
       "start": 1610.14,
       "end": 1611.42,
-      "text": "called Pendrosu Street.",
+      "text": "called Pandrossou Street.",
       "chapter": null
     },
     {
@@ -8338,7 +8338,7 @@
       "id": 1189,
       "start": 1616.44,
       "end": 1617.52,
-      "text": "Pandrosu Street.",
+      "text": "Pandrossou Street.",
       "chapter": null
     },
     {
@@ -10004,14 +10004,14 @@
       "id": 1427,
       "start": 1979.98,
       "end": 1981.8,
-      "text": "of Eus Eleftherus.",
+      "text": "of Agios Eleftherios.",
       "chapter": null
     },
     {
       "id": 1428,
       "start": 1981.8,
       "end": 1996.16,
-      "text": "The Church of Eus Eleftherus.",
+      "text": "The Church of Agios Eleftherios.",
       "chapter": null
     },
     {
@@ -10739,7 +10739,7 @@
       "id": 1532,
       "start": 2137.06,
       "end": 2138.14,
-      "text": "Kapnikorea church",
+      "text": "Kapnikarea church",
       "chapter": null
     },
     {
@@ -10830,7 +10830,7 @@
       "id": 1545,
       "start": 2152.24,
       "end": 2153.32,
-      "text": "of Kapnikorea.",
+      "text": "of Kapnikarea.",
       "chapter": null
     },
     {
@@ -10865,7 +10865,7 @@
       "id": 1550,
       "start": 2157.68,
       "end": 2159.52,
-      "text": "called Aia Philotheis.",
+      "text": "called Agia Filotheis.",
       "chapter": null
     },
     {
@@ -10907,7 +10907,7 @@
       "id": 1556,
       "start": 2167.2,
       "end": 2168.84,
-      "text": "of Aia Philotheis Street.",
+      "text": "of Agia Filotheis Street.",
       "chapter": null
     },
     {
@@ -10963,7 +10963,7 @@
       "id": 1564,
       "start": 2185.5,
       "end": 2187.26,
-      "text": "Aia Philotheis Street.",
+      "text": "Agia Filotheis Street.",
       "chapter": null
     },
     {
@@ -11243,7 +11243,7 @@
       "id": 1604,
       "start": 2243.52,
       "end": 2245.18,
-      "text": "of Aia Philotheis Street.",
+      "text": "of Agia Filotheis Street.",
       "chapter": null
     },
     {
@@ -11334,7 +11334,7 @@
       "id": 1617,
       "start": 2261.72,
       "end": 2262.82,
-      "text": "rapouset design.",
+      "text": "repoussé design.",
       "chapter": null
     },
     {
@@ -11516,7 +11516,7 @@
       "id": 1643,
       "start": 2300.76,
       "end": 2302.2,
-      "text": "Aia Philotheis Street,",
+      "text": "Agia Filotheis Street,",
       "chapter": null
     },
     {
@@ -11635,7 +11635,7 @@
       "id": 1660,
       "start": 2327.74,
       "end": 2329.3,
-      "text": "Continue up Aia Philotheis",
+      "text": "Continue up Agia Filotheis",
       "chapter": null
     },
     {
@@ -11656,7 +11656,7 @@
       "id": 1663,
       "start": 2331.94,
       "end": 2333.08,
-      "text": "of Aia Philotheis,",
+      "text": "of Agia Filotheis,",
       "chapter": null
     },
     {
@@ -11740,7 +11740,7 @@
       "id": 1675,
       "start": 2350.56,
       "end": 2353.44,
-      "text": "Continue up Aia Philotheis Street",
+      "text": "Continue up Agia Filotheis Street",
       "chapter": null
     },
     {
@@ -11768,7 +11768,7 @@
       "id": 1679,
       "start": 2358.96,
       "end": 2360.64,
-      "text": "find Adria Noe Street.",
+      "text": "find Adrianou Street.",
       "chapter": null
     },
     {
@@ -11782,7 +11782,7 @@
       "id": 1681,
       "start": 2363.78,
       "end": 2364.76,
-      "text": "Adria Noe Street",
+      "text": "Adrianou Street",
       "chapter": null
     },
     {
@@ -11817,14 +11817,14 @@
       "id": 1686,
       "start": 2372.38,
       "end": 2374.3,
-      "text": "along Adria Noe Street.",
+      "text": "along Adrianou Street.",
       "chapter": null
     },
     {
       "id": 1687,
       "start": 2382.3,
       "end": 2383.5,
-      "text": "Adria Noe Street",
+      "text": "Adrianou Street",
       "chapter": null
     },
     {
@@ -11866,7 +11866,7 @@
       "id": 1693,
       "start": 2392.02,
       "end": 2393.44,
-      "text": "Touristy Adria Noe Street",
+      "text": "Touristy Adrianou Street",
       "chapter": null
     },
     {
@@ -11957,7 +11957,7 @@
       "id": 1706,
       "start": 2410.22,
       "end": 2411.38,
-      "text": "on Adria Noe Street.",
+      "text": "on Adrianou Street.",
       "chapter": null
     },
     {
@@ -12538,7 +12538,7 @@
       "id": 1789,
       "start": 2522.74,
       "end": 2523.88,
-      "text": "Audriano Street",
+      "text": "Adrianou Street",
       "chapter": null
     },
     {
@@ -12566,7 +12566,7 @@
       "id": 1793,
       "start": 2528.48,
       "end": 2529.92,
-      "text": "is Lysocratus Street.",
+      "text": "is Lysicrates Street.",
       "chapter": null
     },
     {
@@ -12594,7 +12594,7 @@
       "id": 1797,
       "start": 2533.32,
       "end": 2534.94,
-      "text": "on Lysocratus Street.",
+      "text": "on Lysicrates Street.",
       "chapter": null
     },
     {
@@ -12783,7 +12783,7 @@
       "id": 1824,
       "start": 2562.34,
       "end": 2563.92,
-      "text": "to the Lysocrates Monument,",
+      "text": "to the Lysicrates Monument,",
       "chapter": null
     },
     {
@@ -12825,7 +12825,7 @@
       "id": 1830,
       "start": 2570.9,
       "end": 2572.56,
-      "text": "walk down Lysocratus Street.",
+      "text": "walk down Lysicrates Street.",
       "chapter": null
     },
     {
@@ -13077,7 +13077,7 @@
       "id": 1866,
       "start": 2621.06,
       "end": 2622.26,
-      "text": "Lissocratus Street",
+      "text": "Lysicrates Street",
       "chapter": null
     },
     {
@@ -13098,7 +13098,7 @@
       "id": 1869,
       "start": 2624.46,
       "end": 2626.86,
-      "text": "called Vasilisas Amelius Avenue.",
+      "text": "called Vasilissis Amalias Avenue.",
       "chapter": null
     },
     {
@@ -13973,7 +13973,7 @@
       "id": 1994,
       "start": 2815.02,
       "end": 2816.8,
-      "text": "back up Lysocratus Street",
+      "text": "back up Lysicrates Street",
       "chapter": null
     },
     {
@@ -13987,7 +13987,7 @@
       "id": 1996,
       "start": 2818.84,
       "end": 2820.44,
-      "text": "with Adriano Street.",
+      "text": "with Adrianou Street.",
       "chapter": null
     },
     {
@@ -14232,7 +14232,7 @@
       "id": 2031,
       "start": 2859.96,
       "end": 2860.96,
-      "text": "Lisocratus Street",
+      "text": "Lysicrates Street",
       "chapter": null
     },
     {
@@ -14274,7 +14274,7 @@
       "id": 2037,
       "start": 2866.86,
       "end": 2867.84,
-      "text": "Lisocratus Street",
+      "text": "Lysicrates Street",
       "chapter": null
     },
     {
@@ -14337,7 +14337,7 @@
       "id": 2046,
       "start": 2876.42,
       "end": 2879.74,
-      "text": "Lisocratus Monument",
+      "text": "Lysicrates Monument",
       "chapter": null
     },
     {
@@ -14351,7 +14351,7 @@
       "id": 2048,
       "start": 2894.34,
       "end": 2895.74,
-      "text": "Lisocratus Monument",
+      "text": "Lysicrates Monument",
       "chapter": null
     },
     {
@@ -14372,7 +14372,7 @@
       "id": 2051,
       "start": 2899.04,
       "end": 2900.16,
-      "text": "Lisocratus Monument",
+      "text": "Lysicrates Monument",
       "chapter": null
     },
     {
@@ -14638,7 +14638,7 @@
       "id": 2089,
       "start": 2945.5,
       "end": 2946.72,
-      "text": "The Lisocrates Monument",
+      "text": "The Lysicrates Monument",
       "chapter": null
     },
     {
@@ -14925,7 +14925,7 @@
       "id": 2130,
       "start": 2995.0,
       "end": 2996.34,
-      "text": "Epimenidu Street.",
+      "text": "Epimenidou Street.",
       "chapter": null
     },
     {
@@ -14967,7 +14967,7 @@
       "id": 2136,
       "start": 3003.72,
       "end": 3005.46,
-      "text": "onto Stratanos Street,",
+      "text": "onto Stratonos Street,",
       "chapter": null
     },
     {
@@ -15002,7 +15002,7 @@
       "id": 2141,
       "start": 3026.26,
       "end": 3028.34,
-      "text": "View of Laikavitos Hill",
+      "text": "View of Lycabettus Hill",
       "chapter": null
     },
     {
@@ -15086,7 +15086,7 @@
       "id": 2153,
       "start": 3039.84,
       "end": 3041.32,
-      "text": "onto Stratanos Street.",
+      "text": "onto Stratonos Street.",
       "chapter": null
     },
     {
@@ -15240,7 +15240,7 @@
       "id": 2175,
       "start": 3067.82,
       "end": 3069.04,
-      "text": "is Laikavitos Hill.",
+      "text": "is Lycabettus Hill.",
       "chapter": null
     },
     {
@@ -15303,7 +15303,7 @@
       "id": 2184,
       "start": 3080.36,
       "end": 3081.38,
-      "text": "The Laikavitos Summit,",
+      "text": "The Lycabettus Summit,",
       "chapter": null
     },
     {
@@ -15352,7 +15352,7 @@
       "id": 2191,
       "start": 3088.22,
       "end": 3089.02,
-      "text": "Laikavitos Hill",
+      "text": "Lycabettus Hill",
       "chapter": null
     },
     {
@@ -15387,7 +15387,7 @@
       "id": 2196,
       "start": 3095.7,
       "end": 3096.74,
-      "text": "Stratanos Street.",
+      "text": "Stratonos Street.",
       "chapter": null
     },
     {
@@ -15478,14 +15478,14 @@
       "id": 2209,
       "start": 3113.86,
       "end": 3115.3,
-      "text": "of Ana Fiotica.",
+      "text": "of Anafiotika.",
       "chapter": null
     },
     {
       "id": 2210,
       "start": 3115.3,
       "end": 3135.82,
-      "text": "Ana Fiotica.",
+      "text": "Anafiotika.",
       "chapter": null
     },
     {
@@ -15653,7 +15653,7 @@
       "id": 2234,
       "start": 3173.34,
       "end": 3174.78,
-      "text": "of Ana Fiotica",
+      "text": "of Anafiotika",
       "chapter": null
     },
     {
@@ -15772,7 +15772,7 @@
       "id": 2251,
       "start": 3196.78,
       "end": 3197.98,
-      "text": "in Ana Fiotica,",
+      "text": "in Anafiotika,",
       "chapter": null
     },
     {
@@ -15926,7 +15926,7 @@
       "id": 2273,
       "start": 3228.28,
       "end": 3229.82,
-      "text": "cyclotic island world.",
+      "text": "Cycladic island world.",
       "chapter": null
     },
     {
@@ -16255,7 +16255,7 @@
       "id": 2320,
       "start": 3290.68,
       "end": 3291.74,
-      "text": "Clepsidrus Lane.",
+      "text": "Clepsidra Lane.",
       "chapter": null
     },
     {
@@ -16304,7 +16304,7 @@
       "id": 2327,
       "start": 3299.58,
       "end": 3301.02,
-      "text": "called Clepsidrus.",
+      "text": "called Clepsidra.",
       "chapter": null
     },
     {
@@ -16346,7 +16346,7 @@
       "id": 2333,
       "start": 3306.0,
       "end": 3307.66,
-      "text": "Clepsidrus staircase.",
+      "text": "Clepsidra staircase.",
       "chapter": null
     },
     {
@@ -16374,7 +16374,7 @@
       "id": 2337,
       "start": 3312.54,
       "end": 3313.32,
-      "text": "called Tholu",
+      "text": "called Tholou",
       "chapter": null
     },
     {
@@ -16395,7 +16395,7 @@
       "id": 2340,
       "start": 3315.18,
       "end": 3316.28,
-      "text": "down Clepsidrus.",
+      "text": "down Clepsidra.",
       "chapter": null
     },
     {
@@ -17529,7 +17529,7 @@
       "id": 2502,
       "start": 3517.24,
       "end": 3518.62,
-      "text": "find Aeolu Street.",
+      "text": "find Aiolou Street.",
       "chapter": null
     },
     {
@@ -17543,7 +17543,7 @@
       "id": 2504,
       "start": 3520.24,
       "end": 3521.1,
-      "text": "Aeolu Street",
+      "text": "Aiolou Street",
       "chapter": null
     },
     {
@@ -18152,7 +18152,7 @@
       "id": 2591,
       "start": 3632.66,
       "end": 3634.26,
-      "text": "along Aeolu Street.",
+      "text": "along Aiolou Street.",
       "chapter": null
     },
     {
@@ -18215,14 +18215,14 @@
       "id": 2600,
       "start": 3644.26,
       "end": 3646.0,
-      "text": "Aeolu Street intersects",
+      "text": "Aiolou Street intersects",
       "chapter": null
     },
     {
       "id": 2601,
       "start": 3646.0,
       "end": 3647.84,
-      "text": "with the Pandrosu Market Street.",
+      "text": "with the Pandrossou Market Street.",
       "chapter": null
     },
     {
@@ -18271,7 +18271,7 @@
       "id": 2608,
       "start": 3656.26,
       "end": 3657.36,
-      "text": "up Pandrosu Street.",
+      "text": "up Pandrossou Street.",
       "chapter": null
     },
     {
@@ -18327,7 +18327,7 @@
       "id": 2616,
       "start": 3667.84,
       "end": 3669.14,
-      "text": "on Pandrosu Street,",
+      "text": "on Pandrossou Street,",
       "chapter": null
     },
     {
@@ -18411,7 +18411,7 @@
       "id": 2628,
       "start": 3681.48,
       "end": 3682.62,
-      "text": "Pandrosu Street,",
+      "text": "Pandrossou Street,",
       "chapter": null
     },
     {
@@ -18824,7 +18824,7 @@
       "id": 2687,
       "start": 3777.72,
       "end": 3778.4,
-      "text": "Ammonia Square,",
+      "text": "Omonia Square,",
       "chapter": null
     },
     {
@@ -18943,14 +18943,14 @@
       "id": 2704,
       "start": 3807.68,
       "end": 3810.06,
-      "text": "is the head of Metropolio Street,",
+      "text": "is the head of Mitropoleos Street,",
       "chapter": null
     },
     {
       "id": 2705,
       "start": 3810.4,
       "end": 3812.44,
-      "text": "also known as Soufflaki Row.",
+      "text": "also known as Souvlaki Row.",
       "chapter": null
     },
     {
@@ -18985,14 +18985,14 @@
       "id": 2710,
       "start": 3818.72,
       "end": 3820.78,
-      "text": "Soufflaki and gyros.",
+      "text": "Souvlaki and gyros.",
       "chapter": null
     },
     {
       "id": 2711,
       "start": 3821.8,
       "end": 3823.12,
-      "text": "Soufflaki is grilled meat",
+      "text": "Souvlaki is grilled meat",
       "chapter": null
     },
     {
@@ -19027,7 +19027,7 @@
       "id": 2716,
       "start": 3829.24,
       "end": 3829.92,
-      "text": "Byraktaris,",
+      "text": "Bairaktaris,",
       "chapter": null
     },
     {
@@ -19069,7 +19069,7 @@
       "id": 2722,
       "start": 3836.8,
       "end": 3837.68,
-      "text": "for their Soufflaki.",
+      "text": "for their Souvlaki.",
       "chapter": null
     },
     {
@@ -19090,7 +19090,7 @@
       "id": 2725,
       "start": 3840.82,
       "end": 3842.24,
-      "text": "Vanassis and Savas,",
+      "text": "Thanassis and Savas,",
       "chapter": null
     },
     {
@@ -19111,7 +19111,7 @@
       "id": 2728,
       "start": 3845.5,
       "end": 3847.74,
-      "text": "or order a cheap Soufflaki sandwich",
+      "text": "or order a cheap Souvlaki sandwich",
       "chapter": null
     },
     {
@@ -19174,7 +19174,7 @@
       "id": 2737,
       "start": 3858.58,
       "end": 3861.32,
-      "text": "Next comes Pandrosu Street,",
+      "text": "Next comes Pandrossou Street,",
       "chapter": null
     },
     {
@@ -19335,7 +19335,7 @@
       "id": 2760,
       "start": 3891.4,
       "end": 3892.36,
-      "text": "Arios Street.",
+      "text": "Areos Street.",
       "chapter": null
     },
     {
@@ -19349,7 +19349,7 @@
       "id": 2762,
       "start": 3894.06,
       "end": 3895.12,
-      "text": "along Arios Street,",
+      "text": "along Areos Street,",
       "chapter": null
     },
     {
@@ -19391,7 +19391,7 @@
       "id": 2768,
       "start": 3903.26,
       "end": 3904.0,
-      "text": "Arios Street",
+      "text": "Areos Street",
       "chapter": null
     },
     {
@@ -19468,7 +19468,7 @@
       "id": 2779,
       "start": 3915.6,
       "end": 3916.72,
-      "text": "Thicio neighborhood,",
+      "text": "Thisio neighborhood,",
       "chapter": null
     },
     {
@@ -19482,7 +19482,7 @@
       "id": 2781,
       "start": 3917.6,
       "end": 3918.76,
-      "text": "Keramikos Cemetery,",
+      "text": "Kerameikos Cemetery,",
       "chapter": null
     },
     {
@@ -19594,7 +19594,7 @@
       "id": 2797,
       "start": 3937.94,
       "end": 3938.86,
-      "text": "Efestu Street",
+      "text": "Ifestou Street",
       "chapter": null
     },
     {
@@ -20056,7 +20056,7 @@
       "id": 2863,
       "start": 4020.36,
       "end": 4021.34,
-      "text": "the Thysio neighborhood,",
+      "text": "the Thisio neighborhood,",
       "chapter": null
     },
     {
@@ -20882,7 +20882,7 @@
       "id": 2981,
       "start": 4163.9,
       "end": 4165.42,
-      "text": "fill up on Souflaki Row.",
+      "text": "fill up on Souvlaki Row.",
       "chapter": null
     },
     {

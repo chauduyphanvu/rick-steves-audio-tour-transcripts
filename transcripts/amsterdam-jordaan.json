@@ -78,7 +78,7 @@
       "id": 9,
       "start": 25.14,
       "end": 27.1,
-      "text": "On this walk, we'll go from Dom Square,",
+      "text": "On this walk, we'll go from Dam Square,",
       "chapter": null
     },
     {
@@ -365,14 +365,14 @@
       "id": 50,
       "start": 133.56,
       "end": 134.16,
-      "text": "Dom Square.",
+      "text": "Dam Square.",
       "chapter": null
     },
     {
       "id": 51,
       "start": 135.3,
       "end": 137.12,
-      "text": "Start on Dom Square.",
+      "text": "Start on Dam Square.",
       "chapter": null
     },
     {
@@ -414,7 +414,7 @@
       "id": 57,
       "start": 149.14,
       "end": 150.32,
-      "text": "or Newarkirk.",
+      "text": "or Nieuwekerk.",
       "chapter": null
     },
     {
@@ -428,7 +428,7 @@
       "id": 59,
       "start": 152.22,
       "end": 154.24,
-      "text": "Dom Square is where the city was born.",
+      "text": "Dam Square is where the city was born.",
       "chapter": null
     },
     {
@@ -491,7 +491,7 @@
       "id": 68,
       "start": 176.16,
       "end": 179.14,
-      "text": "They started reclaiming land to the west of Dom Square,",
+      "text": "They started reclaiming land to the west of Dam Square,",
       "chapter": null
     },
     {
@@ -505,7 +505,7 @@
       "id": 70,
       "start": 180.04,
       "end": 182.8,
-      "text": "They built a new church, the Newarkirk,",
+      "text": "They built a new church, the Nieuwekerk,",
       "chapter": null
     },
     {
@@ -589,7 +589,7 @@
       "id": 82,
       "start": 208.42,
       "end": 210.2,
-      "text": "the Vesterkirk, which we'll see.",
+      "text": "the Westerkerk, which we'll see.",
       "chapter": null
     },
     {
@@ -603,7 +603,7 @@
       "id": 84,
       "start": 212.78,
       "end": 215.6,
-      "text": "that the royal palace was built here on Dom Square.",
+      "text": "that the royal palace was built here on Dam Square.",
       "chapter": null
     },
     {
@@ -778,7 +778,7 @@
       "id": 109,
       "start": 261.4,
       "end": 262.98,
-      "text": "Or Grok de Gordel West.",
+      "text": "Or Grachtengordel-West.",
       "chapter": null
     },
     {
@@ -1009,7 +1009,7 @@
       "id": 142,
       "start": 326.88,
       "end": 329.02,
-      "text": "called Nuvicide's Vorbergval.",
+      "text": "called Nieuwezijds Voorburgwal.",
       "chapter": null
     },
     {
@@ -1044,7 +1044,7 @@
       "id": 147,
       "start": 335.06,
       "end": 337.74,
-      "text": "turn right on Nuvicide's Vorbergval.",
+      "text": "turn right on Nieuwezijds Voorburgwal.",
       "chapter": null
     },
     {
@@ -1471,7 +1471,7 @@
       "id": 208,
       "start": 457.2,
       "end": 458.42,
-      "text": "with Spoustraat.",
+      "text": "with Spuistraat.",
       "chapter": null
     },
     {
@@ -1856,14 +1856,14 @@
       "id": 263,
       "start": 554.06,
       "end": 555.52,
-      "text": "the Torrenslaus Bridge.",
+      "text": "the Torensluis Bridge.",
       "chapter": null
     },
     {
       "id": 264,
       "start": 562.12,
       "end": 563.18,
-      "text": "Torrenslaus Bridge.",
+      "text": "Torensluis Bridge.",
       "chapter": null
     },
     {
@@ -1877,7 +1877,7 @@
       "id": 266,
       "start": 565.82,
       "end": 566.74,
-      "text": "the Yordan yet,",
+      "text": "the Jordaan yet,",
       "chapter": null
     },
     {
@@ -1898,7 +1898,7 @@
       "id": 269,
       "start": 569.12,
       "end": 570.42,
-      "text": "from busy Dom Square.",
+      "text": "from busy Dam Square.",
       "chapter": null
     },
     {
@@ -2535,7 +2535,7 @@
       "id": 360,
       "start": 685.02,
       "end": 685.9,
-      "text": "called the actor house,",
+      "text": "called the achterhuis,",
       "chapter": null
     },
     {
@@ -2871,7 +2871,7 @@
       "id": 408,
       "start": 746.28,
       "end": 746.86,
-      "text": "Multitulli.",
+      "text": "Multatuli.",
       "chapter": null
     },
     {
@@ -2885,7 +2885,7 @@
       "id": 410,
       "start": 749.78,
       "end": 750.98,
-      "text": "Multitulli did what many",
+      "text": "Multatuli did what many",
       "chapter": null
     },
     {
@@ -3004,7 +3004,7 @@
       "id": 427,
       "start": 771.46,
       "end": 772.2,
-      "text": "Max Havilar.",
+      "text": "Max Havelaar.",
       "chapter": null
     },
     {
@@ -3088,7 +3088,7 @@
       "id": 439,
       "start": 786.48,
       "end": 787.66,
-      "text": "Multitulli has been dubbed",
+      "text": "Multatuli has been dubbed",
       "chapter": null
     },
     {
@@ -3704,21 +3704,21 @@
       "id": 527,
       "start": 884.94,
       "end": 886.46,
-      "text": "on Odelele Strat.",
+      "text": "on Oude Leliestraat.",
       "chapter": null
     },
     {
       "id": 528,
       "start": 886.62,
       "end": 887.56,
-      "text": "Odelele Strat!",
+      "text": "Oude Leliestraat!",
       "chapter": null
     },
     {
       "id": 529,
       "start": 887.76,
       "end": 889.08,
-      "text": "Odelele, Odelele, Odelele.",
+      "text": "Oude Leliestraat, Oude Leliestraat, Oude Leliestraat.",
       "chapter": null
     },
     {
@@ -3739,7 +3739,7 @@
       "id": 532,
       "start": 892.62,
       "end": 893.82,
-      "text": "on Odelele Strat",
+      "text": "on Oude Leliestraat",
       "chapter": null
     },
     {
@@ -3760,7 +3760,7 @@
       "id": 535,
       "start": 902.34,
       "end": 903.22,
-      "text": "Odelele Strat.",
+      "text": "Oude Leliestraat.",
       "chapter": null
     },
     {
@@ -4173,7 +4173,7 @@
       "id": 594,
       "start": 974.86,
       "end": 976.0,
-      "text": "is the Herrengrocht.",
+      "text": "is the Herengracht.",
       "chapter": null
     },
     {
@@ -4201,7 +4201,7 @@
       "id": 598,
       "start": 985.42,
       "end": 985.86,
-      "text": "Herrengrocht.",
+      "text": "Herengracht.",
       "chapter": null
     },
     {
@@ -4250,7 +4250,7 @@
       "id": 605,
       "start": 993.88,
       "end": 994.64,
-      "text": "for the Herren,",
+      "text": "for the Heeren,",
       "chapter": null
     },
     {
@@ -4334,7 +4334,7 @@
       "id": 617,
       "start": 1007.38,
       "end": 1008.08,
-      "text": "the Herrengrocht",
+      "text": "the Herengracht",
       "chapter": null
     },
     {
@@ -4383,7 +4383,7 @@
       "id": 624,
       "start": 1015.7,
       "end": 1017.02,
-      "text": "at Herrengrocht 150.",
+      "text": "at Herengracht 150.",
       "chapter": null
     },
     {
@@ -4614,7 +4614,7 @@
       "id": 657,
       "start": 1053.8,
       "end": 1054.52,
-      "text": "actor house",
+      "text": "achterhuis",
       "chapter": null
     },
     {
@@ -4635,7 +4635,7 @@
       "id": 660,
       "start": 1057.36,
       "end": 1059.38,
-      "text": "The word grocht",
+      "text": "The word gracht",
       "chapter": null
     },
     {
@@ -4677,7 +4677,7 @@
       "id": 666,
       "start": 1064.52,
       "end": 1065.42,
-      "text": "like Herrengrocht.",
+      "text": "like Herengracht.",
       "chapter": null
     },
     {
@@ -4726,7 +4726,7 @@
       "id": 673,
       "start": 1073.28,
       "end": 1074.28,
-      "text": "along Herrengrocht.",
+      "text": "along Herengracht.",
       "chapter": null
     },
     {
@@ -4789,14 +4789,14 @@
       "id": 682,
       "start": 1087.0,
       "end": 1089.04,
-      "text": "along the Lely Grok't Canal.",
+      "text": "along the Leliegracht Canal.",
       "chapter": null
     },
     {
       "id": 683,
       "start": 1097.34,
       "end": 1098.56,
-      "text": "Lely Grok't.",
+      "text": "Leliegracht.",
       "chapter": null
     },
     {
@@ -5209,7 +5209,7 @@
       "id": 742,
       "start": 1204.62,
       "end": 1206.32,
-      "text": "This is the Kaisersgracht.",
+      "text": "This is the Keizersgracht.",
       "chapter": null
     },
     {
@@ -5223,7 +5223,7 @@
       "id": 744,
       "start": 1217.26,
       "end": 1217.94,
-      "text": "Kaisersgracht.",
+      "text": "Keizersgracht.",
       "chapter": null
     },
     {
@@ -5510,14 +5510,14 @@
       "id": 785,
       "start": 1285.68,
       "end": 1287.22,
-      "text": "called the Vesterkirk.",
+      "text": "called the Westerkerk.",
       "chapter": null
     },
     {
       "id": 786,
       "start": 1287.7,
       "end": 1289.5,
-      "text": "You can see the Vesterkirk Tower",
+      "text": "You can see the Westerkerk Tower",
       "chapter": null
     },
     {
@@ -5538,7 +5538,7 @@
       "id": 789,
       "start": 1294.02,
       "end": 1296.76,
-      "text": "So, cross the Kaiser's Groct Bridge",
+      "text": "So, cross the Keizersgracht Bridge",
       "chapter": null
     },
     {
@@ -5566,7 +5566,7 @@
       "id": 793,
       "start": 1301.64,
       "end": 1303.34,
-      "text": "along the Kaiser's Groct Canal",
+      "text": "along the Keizersgracht Canal",
       "chapter": null
     },
     {
@@ -5587,7 +5587,7 @@
       "id": 796,
       "start": 1314.1,
       "end": 1316.34,
-      "text": "A detour to the Vesterkirk.",
+      "text": "A detour to the Westerkerk.",
       "chapter": null
     },
     {
@@ -5601,7 +5601,7 @@
       "id": 798,
       "start": 1319.56,
       "end": 1320.76,
-      "text": "along the Kaiser's Groct.",
+      "text": "along the Keizersgracht.",
       "chapter": null
     },
     {
@@ -6196,7 +6196,7 @@
       "id": 883,
       "start": 1422.5,
       "end": 1423.78,
-      "text": "on Westermark Square",
+      "text": "on Westermarkt Square",
       "chapter": null
     },
     {
@@ -6322,7 +6322,7 @@
       "id": 901,
       "start": 1446.92,
       "end": 1447.92,
-      "text": "Westermark Square",
+      "text": "Westermarkt Square",
       "chapter": null
     },
     {
@@ -6343,7 +6343,7 @@
       "id": 904,
       "start": 1449.7,
       "end": 1451.04,
-      "text": "called Radhoostrat.",
+      "text": "called Raadhuisstraat.",
       "chapter": null
     },
     {
@@ -6875,21 +6875,21 @@
       "id": 980,
       "start": 1540.4,
       "end": 1541.24,
-      "text": "Radhusstraat,",
+      "text": "Raadhuisstraat,",
       "chapter": null
     },
     {
       "id": 981,
       "start": 1541.36,
       "end": 1542.42,
-      "text": "past the Westerkirk",
+      "text": "past the Westerkerk",
       "chapter": null
     },
     {
       "id": 982,
       "start": 1542.42,
       "end": 1543.66,
-      "text": "and into Damm Square,",
+      "text": "and into Dam Square,",
       "chapter": null
     },
     {
@@ -6959,7 +6959,7 @@
       "id": 992,
       "start": 1557.02,
       "end": 1557.74,
-      "text": "Westerkirk.",
+      "text": "Westerkerk.",
       "chapter": null
     },
     {
@@ -7050,7 +7050,7 @@
       "id": 1005,
       "start": 1573.12,
       "end": 1573.88,
-      "text": "The Westerkirk,",
+      "text": "The Westerkerk,",
       "chapter": null
     },
     {
@@ -7078,7 +7078,7 @@
       "id": 1009,
       "start": 1577.98,
       "end": 1579.36,
-      "text": "out from Damm Square.",
+      "text": "out from Dam Square.",
       "chapter": null
     },
     {
@@ -7309,7 +7309,7 @@
       "id": 1042,
       "start": 1619.58,
       "end": 1620.58,
-      "text": "the Westerkirk's carillon",
+      "text": "the Westerkerk's carillon",
       "chapter": null
     },
     {
@@ -7407,7 +7407,7 @@
       "id": 1056,
       "start": 1636.04,
       "end": 1637.6,
-      "text": "along the Prinzengrocht Canal.",
+      "text": "along the Prinsengracht Canal.",
       "chapter": null
     },
     {
@@ -7470,7 +7470,7 @@
       "id": 1065,
       "start": 1647.78,
       "end": 1648.58,
-      "text": "Prinzengrocht,",
+      "text": "Prinsengracht,",
       "chapter": null
     },
     {
@@ -7540,7 +7540,7 @@
       "id": 1075,
       "start": 1670.08,
       "end": 1670.96,
-      "text": "at Prinzengrocht,",
+      "text": "at Prinsengracht,",
       "chapter": null
     },
     {
@@ -7827,7 +7827,7 @@
       "id": 1116,
       "start": 1718.82,
       "end": 1720.06,
-      "text": "at the Prinzengrocht canal,",
+      "text": "at the Prinsengracht canal,",
       "chapter": null
     },
     {
@@ -7876,7 +7876,7 @@
       "id": 1123,
       "start": 1729.96,
       "end": 1730.62,
-      "text": "an actorhouse.",
+      "text": "an achterhuis.",
       "chapter": null
     },
     {
@@ -8170,7 +8170,7 @@
       "id": 1165,
       "start": 1779.42,
       "end": 1780.8,
-      "text": "the bells of the Vesterkirk",
+      "text": "the bells of the Westerkerk",
       "chapter": null
     },
     {
@@ -8534,7 +8534,7 @@
       "id": 1217,
       "start": 1838.38,
       "end": 1839.62,
-      "text": "The Actor House.",
+      "text": "The Achterhuis.",
       "chapter": null
     },
     {
@@ -8723,14 +8723,14 @@
       "id": 1244,
       "start": 1869.88,
       "end": 1871.28,
-      "text": "of the Prinzengrocht Canal.",
+      "text": "of the Prinsengracht Canal.",
       "chapter": null
     },
     {
       "id": 1245,
       "start": 1881.04,
       "end": 1881.6,
-      "text": "Prinzengrocht.",
+      "text": "Prinsengracht.",
       "chapter": null
     },
     {
@@ -8744,7 +8744,7 @@
       "id": 1247,
       "start": 1883.68,
       "end": 1884.42,
-      "text": "Prinzengrocht Canal",
+      "text": "Prinsengracht Canal",
       "chapter": null
     },
     {
@@ -9150,7 +9150,7 @@
       "id": 1305,
       "start": 1945.46,
       "end": 1946.64,
-      "text": "The Prinzengrocht Bridge",
+      "text": "The Prinsengracht Bridge",
       "chapter": null
     },
     {
@@ -9276,7 +9276,7 @@
       "id": 1323,
       "start": 1968.08,
       "end": 1969.12,
-      "text": "Jordán cafés.",
+      "text": "Jordaan cafés.",
       "chapter": null
     },
     {
@@ -9290,7 +9290,7 @@
       "id": 1325,
       "start": 1970.44,
       "end": 1971.6,
-      "text": "Café de Prinz",
+      "text": "Café de Prins",
       "chapter": null
     },
     {
@@ -9318,7 +9318,7 @@
       "id": 1329,
       "start": 1975.54,
       "end": 1976.38,
-      "text": "Tveitsfantia,",
+      "text": "Twee Zwaantjes,",
       "chapter": null
     },
     {
@@ -9360,7 +9360,7 @@
       "id": 1335,
       "start": 1982.08,
       "end": 1983.28,
-      "text": "Yanni Jordán.",
+      "text": "Johnny Jordaan.",
       "chapter": null
     },
     {
@@ -9465,7 +9465,7 @@
       "id": 1350,
       "start": 1996.36,
       "end": 1997.18,
-      "text": "the Prinzengrocht,",
+      "text": "the Prinsengracht,",
       "chapter": null
     },
     {
@@ -9486,7 +9486,7 @@
       "id": 1353,
       "start": 1999.28,
       "end": 2000.98,
-      "text": "the Jordán neighborhood.",
+      "text": "the Jordaan neighborhood.",
       "chapter": null
     },
     {
@@ -9500,7 +9500,7 @@
       "id": 1355,
       "start": 2003.64,
       "end": 2004.84,
-      "text": "toward Café de Prinz,",
+      "text": "toward Café de Prins,",
       "chapter": null
     },
     {
@@ -9535,7 +9535,7 @@
       "id": 1360,
       "start": 2009.42,
       "end": 2010.54,
-      "text": "Nua Lelystrat.",
+      "text": "Nieuwe Leliestraat.",
       "chapter": null
     },
     {
@@ -9577,7 +9577,7 @@
       "id": 1366,
       "start": 2022.3,
       "end": 2023.64,
-      "text": "Nua Lelystrat.",
+      "text": "Nieuwe Leliestraat.",
       "chapter": null
     },
     {
@@ -9591,7 +9591,7 @@
       "id": 1368,
       "start": 2025.88,
       "end": 2026.86,
-      "text": "quiet Jordán.",
+      "text": "quiet Jordaan.",
       "chapter": null
     },
     {
@@ -9633,7 +9633,7 @@
       "id": 1374,
       "start": 2034.6,
       "end": 2035.62,
-      "text": "The name Jordán",
+      "text": "The name Jordaan",
       "chapter": null
     },
     {
@@ -10067,7 +10067,7 @@
       "id": 1436,
       "start": 2118.8,
       "end": 2120.56,
-      "text": "on Erstelele Dvarstrad.",
+      "text": "on Eerste Leliedwarsstraat.",
       "chapter": null
     },
     {
@@ -10095,14 +10095,14 @@
       "id": 1440,
       "start": 2123.38,
       "end": 2125.04,
-      "text": "Erstelele...",
+      "text": "Eerste Leliedwarsstraat...",
       "chapter": null
     },
     {
       "id": 1441,
       "start": 2125.04,
       "end": 2126.62,
-      "text": "Erstelele Dvarstrad.",
+      "text": "Eerste Leliedwarsstraat.",
       "chapter": null
     },
     {
@@ -10592,7 +10592,7 @@
       "id": 1511,
       "start": 2221.36,
       "end": 2222.88,
-      "text": "The heart of the Yordan.",
+      "text": "The heart of the Jordaan.",
       "chapter": null
     },
     {
@@ -10627,7 +10627,7 @@
       "id": 1516,
       "start": 2228.12,
       "end": 2228.98,
-      "text": "of the Yordan.",
+      "text": "of the Jordaan.",
       "chapter": null
     },
     {
@@ -10683,7 +10683,7 @@
       "id": 1524,
       "start": 2237.84,
       "end": 2238.98,
-      "text": "Egelentiers canal.",
+      "text": "Egelantiers canal.",
       "chapter": null
     },
     {
@@ -10879,7 +10879,7 @@
       "id": 1552,
       "start": 2267.28,
       "end": 2273.12,
-      "text": "called Tveida Egelentiersdwarstrat.",
+      "text": "called Tweede Egelantiersdwarsstraat.",
       "chapter": null
     },
     {
@@ -10893,7 +10893,7 @@
       "id": 1554,
       "start": 2274.14,
       "end": 2274.5,
-      "text": "Tveida,",
+      "text": "Tweede,",
       "chapter": null
     },
     {
@@ -10921,7 +10921,7 @@
       "id": 1558,
       "start": 2277.56,
       "end": 2278.82,
-      "text": "Yordan neighborhood's",
+      "text": "Jordaan neighborhood's",
       "chapter": null
     },
     {
@@ -11047,7 +11047,7 @@
       "id": 1576,
       "start": 2297.34,
       "end": 2298.96,
-      "text": "alongside the Egelentiersdwarstrat.com.",
+      "text": "alongside the Egelantiersdwarsstraat.",
       "chapter": null
     },
     {
@@ -11082,7 +11082,7 @@
       "id": 1581,
       "start": 2304.36,
       "end": 2314.02,
-      "text": "To St. Andrewshoff",
+      "text": "To St. Andrewshof",
       "chapter": null
     },
     {
@@ -11103,7 +11103,7 @@
       "id": 1584,
       "start": 2318.28,
       "end": 2319.76,
-      "text": "along Egelentiers Canal,",
+      "text": "along Egelantiers Canal,",
       "chapter": null
     },
     {
@@ -11488,7 +11488,7 @@
       "id": 1639,
       "start": 2381.42,
       "end": 2383.44,
-      "text": "Tvede Lely Dvarstraat.",
+      "text": "Tweede Leliedwarsstraat.",
       "chapter": null
     },
     {
@@ -12118,7 +12118,7 @@
       "id": 1729,
       "start": 2501.38,
       "end": 2502.64,
-      "text": "much larger Begeinhof.",
+      "text": "much larger Begijnhof.",
       "chapter": null
     },
     {

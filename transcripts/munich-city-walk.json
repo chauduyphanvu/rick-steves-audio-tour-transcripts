@@ -351,14 +351,14 @@
       "id": 48,
       "start": 128.86,
       "end": 131.16,
-      "text": "dominated by the town hall or rothouse.",
+      "text": "dominated by the town hall or Rathaus.",
       "chapter": null
     },
     {
       "id": 49,
       "start": 132.04,
       "end": 135.28,
-      "text": "The Ubon stop Marienplatz puts you right there.",
+      "text": "The U-Bahn stop Marienplatz puts you right there.",
       "chapter": null
     },
     {
@@ -435,7 +435,7 @@
       "id": 60,
       "start": 157.08,
       "end": 159.32,
-      "text": "The Newtown Hall, or Neues Rathouse,",
+      "text": "The Newtown Hall, or Neues Rathaus,",
       "chapter": null
     },
     {
@@ -883,7 +883,7 @@
       "id": 124,
       "start": 289.28,
       "end": 291.38,
-      "text": "The statue in the center of Morienplatz",
+      "text": "The statue in the center of Marienplatz",
       "chapter": null
     },
     {
@@ -1163,7 +1163,7 @@
       "id": 164,
       "start": 353.52,
       "end": 354.9,
-      "text": "or Altusrathaus.",
+      "text": "or Altes Rathaus.",
       "chapter": null
     },
     {
@@ -1359,7 +1359,7 @@
       "id": 192,
       "start": 397.28,
       "end": 398.36,
-      "text": "that Marianplatz",
+      "text": "that Marienplatz",
       "chapter": null
     },
     {
@@ -1597,7 +1597,7 @@
       "id": 226,
       "start": 437.98,
       "end": 439.52,
-      "text": "called Kalfingerstrasse,",
+      "text": "called Kaufingerstrasse,",
       "chapter": null
     },
     {
@@ -2584,7 +2584,7 @@
       "id": 367,
       "start": 623.26,
       "end": 624.58,
-      "text": "named Manditia.",
+      "text": "named Munditia.",
       "chapter": null
     },
     {
@@ -2703,7 +2703,7 @@
       "id": 384,
       "start": 644.46,
       "end": 645.48,
-      "text": "Manditia's remains",
+      "text": "Munditia's remains",
       "chapter": null
     },
     {
@@ -3333,14 +3333,14 @@
       "id": 474,
       "start": 766.18,
       "end": 767.34,
-      "text": "Victualian Markt.",
+      "text": "Viktualienmarkt.",
       "chapter": null
     },
     {
       "id": 475,
       "start": 767.34,
       "end": 788.36,
-      "text": "The Victualian Markt",
+      "text": "The Viktualienmarkt",
       "chapter": null
     },
     {
@@ -4012,7 +4012,7 @@
       "id": 571,
       "start": 902.68,
       "end": 903.94,
-      "text": "Hoyte im Auschank,",
+      "text": "Heute im Ausschank,",
       "chapter": null
     },
     {
@@ -5097,7 +5097,7 @@
       "id": 726,
       "start": 1090.04,
       "end": 1091.26,
-      "text": "It's the Schranen Hall.",
+      "text": "It's the Schrannenhalle.",
       "chapter": null
     },
     {
@@ -5153,7 +5153,7 @@
       "id": 734,
       "start": 1102.66,
       "end": 1104.0,
-      "text": "Today, the Schranen Hall",
+      "text": "Today, the Schrannenhalle",
       "chapter": null
     },
     {
@@ -5349,7 +5349,7 @@
       "id": 762,
       "start": 1145.22,
       "end": 1146.3,
-      "text": "exit the Schranen Hall",
+      "text": "exit the Schrannenhalle",
       "chapter": null
     },
     {
@@ -6924,7 +6924,7 @@
       "id": 987,
       "start": 1457.5,
       "end": 1458.58,
-      "text": "called a gavate.",
+      "text": "called a gavotte.",
       "chapter": null
     },
     {
@@ -8947,7 +8947,7 @@
       "id": 1276,
       "start": 2099.18,
       "end": 2101.04,
-      "text": "in the middle of Kalfingerstrasse,",
+      "text": "in the middle of Kaufingerstrasse,",
       "chapter": null
     },
     {
@@ -8982,7 +8982,7 @@
       "id": 1281,
       "start": 2108.78,
       "end": 2110.02,
-      "text": "called the Frauenkirk,",
+      "text": "called the Frauenkirche,",
       "chapter": null
     },
     {
@@ -9038,14 +9038,14 @@
       "id": 1289,
       "start": 2121.84,
       "end": 2123.28,
-      "text": "on Kalfingerstrasse?",
+      "text": "on Kaufingerstrasse?",
       "chapter": null
     },
     {
       "id": 1290,
       "start": 2124.48,
       "end": 2125.6,
-      "text": "Kalfingerstrasse set Munich",
+      "text": "Kaufingerstrasse set Munich",
       "chapter": null
     },
     {
@@ -9248,7 +9248,7 @@
       "id": 1319,
       "start": 2170.36,
       "end": 2171.2,
-      "text": "the Frauenkirch.",
+      "text": "the Frauenkirche.",
       "chapter": null
     },
     {
@@ -9283,7 +9283,7 @@
       "id": 1324,
       "start": 2189.3,
       "end": 2190.78,
-      "text": "The Frauenkirch.",
+      "text": "The Frauenkirche.",
       "chapter": null
     },
     {
@@ -9395,7 +9395,7 @@
       "id": 1340,
       "start": 2216.84,
       "end": 2218.94,
-      "text": "The Frauenkirch's twin onion domes",
+      "text": "The Frauenkirche's twin onion domes",
       "chapter": null
     },
     {
@@ -9500,7 +9500,7 @@
       "id": 1355,
       "start": 2239.68,
       "end": 2240.9,
-      "text": "the Frauenkirch's domes",
+      "text": "the Frauenkirche's domes",
       "chapter": null
     },
     {
@@ -9549,7 +9549,7 @@
       "id": 1362,
       "start": 2250.76,
       "end": 2251.42,
-      "text": "The Frauenkirch",
+      "text": "The Frauenkirche",
       "chapter": null
     },
     {
@@ -9850,7 +9850,7 @@
       "id": 1405,
       "start": 2322.38,
       "end": 2323.68,
-      "text": "When the Fraunkerk was built",
+      "text": "When the Frauenkirche was built",
       "chapter": null
     },
     {
@@ -10445,7 +10445,7 @@
       "id": 1490,
       "start": 2455.58,
       "end": 2464.64,
-      "text": "From the Frauenkirk",
+      "text": "From the Frauenkirche",
       "chapter": null
     },
     {
@@ -10466,7 +10466,7 @@
       "id": 1493,
       "start": 2468.48,
       "end": 2469.32,
-      "text": "the Frauenkirk",
+      "text": "the Frauenkirche",
       "chapter": null
     },
     {
@@ -10718,7 +10718,7 @@
       "id": 1529,
       "start": 2514.8,
       "end": 2515.6,
-      "text": "The Frauenkirk,",
+      "text": "The Frauenkirche,",
       "chapter": null
     },
     {
@@ -10893,7 +10893,7 @@
       "id": 1554,
       "start": 2544.14,
       "end": 2544.98,
-      "text": "the Frauenkirk,",
+      "text": "the Frauenkirche,",
       "chapter": null
     },
     {
@@ -12188,7 +12188,7 @@
       "id": 1739,
       "start": 2766.38,
       "end": 2767.9,
-      "text": "Königlich Beirischer",
+      "text": "Königlich Bayerischer",
       "chapter": null
     },
     {
@@ -12244,7 +12244,7 @@
       "id": 1747,
       "start": 2776.66,
       "end": 2777.98,
-      "text": "Königlich Beirischer",
+      "text": "Königlich Bayerischer",
       "chapter": null
     },
     {
@@ -12748,14 +12748,14 @@
       "id": 1819,
       "start": 2868.04,
       "end": 2869.06,
-      "text": "called Platzel.",
+      "text": "called Platzl.",
       "chapter": null
     },
     {
       "id": 1820,
       "start": 2872.66,
       "end": 2879.24,
-      "text": "The Platzel",
+      "text": "The Platzl",
       "chapter": null
     },
     {
@@ -12818,7 +12818,7 @@
       "id": 1829,
       "start": 2890.94,
       "end": 2892.08,
-      "text": "called Platzel.",
+      "text": "called Platzl.",
       "chapter": null
     },
     {
@@ -13119,7 +13119,7 @@
       "id": 1872,
       "start": 2947.26,
       "end": 2948.04,
-      "text": "called Platzel,",
+      "text": "called Platzl,",
       "chapter": null
     },
     {
@@ -13273,7 +13273,7 @@
       "id": 1894,
       "start": 2978.02,
       "end": 2979.06,
-      "text": "the rebuilt Platzel",
+      "text": "the rebuilt Platzl",
       "chapter": null
     },
     {
@@ -13364,7 +13364,7 @@
       "id": 1907,
       "start": 2993.88,
       "end": 2995.4,
-      "text": "at Feasterstrasse 9",
+      "text": "at Pfisterstrasse 9",
       "chapter": null
     },
     {
@@ -13385,7 +13385,7 @@
       "id": 1910,
       "start": 2998.52,
       "end": 2999.32,
-      "text": "At Platzel,",
+      "text": "At Platzl,",
       "chapter": null
     },
     {
@@ -14400,7 +14400,7 @@
       "id": 2055,
       "start": 3184.98,
       "end": 3185.6,
-      "text": "Lohenbrau,",
+      "text": "Löwenbräu,",
       "chapter": null
     },
     {
@@ -14981,7 +14981,7 @@
       "id": 2138,
       "start": 3280.78,
       "end": 3281.74,
-      "text": "back to Platzel.",
+      "text": "back to Platzl.",
       "chapter": null
     },
     {
@@ -15604,7 +15604,7 @@
       "id": 2227,
       "start": 3369.14,
       "end": 3369.9,
-      "text": "of Platzel,",
+      "text": "of Platzl,",
       "chapter": null
     },
     {
@@ -17354,7 +17354,7 @@
       "id": 2477,
       "start": 3752.48,
       "end": 3754.82,
-      "text": "The adjacent and exquisite Cuvier Theater,",
+      "text": "The adjacent and exquisite Cuvilliés Theatre,",
       "chapter": null
     },
     {
@@ -17571,14 +17571,14 @@
       "id": 2508,
       "start": 3824.4,
       "end": 3834.92,
-      "text": "To Odionsplatz,",
+      "text": "To Odeonsplatz,",
       "chapter": null
     },
     {
       "id": 2509,
       "start": 3835.32,
       "end": 3836.56,
-      "text": "via Viskartigasse.",
+      "text": "via Viscardigasse.",
       "chapter": null
     },
     {
@@ -17767,14 +17767,14 @@
       "id": 2536,
       "start": 3901.46,
       "end": 3902.98,
-      "text": "This is Viskartigasse.",
+      "text": "This is Viscardigasse.",
       "chapter": null
     },
     {
       "id": 2537,
       "start": 3903.9,
       "end": 3905.8,
-      "text": "Running down the middle of Viskartigasse",
+      "text": "Running down the middle of Viscardigasse",
       "chapter": null
     },
     {
@@ -17970,7 +17970,7 @@
       "id": 2565,
       "start": 3966.6,
       "end": 3968.1,
-      "text": "spills into Odeon's plots,",
+      "text": "spills into Odeonsplatz,",
       "chapter": null
     },
     {
@@ -18089,7 +18089,7 @@
       "id": 2582,
       "start": 3997.9,
       "end": 3999.94,
-      "text": "he made a memorial here at Odeon's plots",
+      "text": "he made a memorial here at Odeonsplatz",
       "chapter": null
     },
     {
@@ -18152,7 +18152,7 @@
       "id": 2591,
       "start": 4014.04,
       "end": 4015.14,
-      "text": "down Viskardegasse,",
+      "text": "down Viscardigasse,",
       "chapter": null
     },
     {
@@ -18201,14 +18201,14 @@
       "id": 2598,
       "start": 4027.6,
       "end": 4030.28,
-      "text": "So enter the grand square of Odeon's plots.",
+      "text": "So enter the grand square of Odeonsplatz.",
       "chapter": null
     },
     {
       "id": 2599,
       "start": 4038.86,
       "end": 4039.9,
-      "text": "Odeon's plots.",
+      "text": "Odeonsplatz.",
       "chapter": null
     },
     {
@@ -18271,7 +18271,7 @@
       "id": 2608,
       "start": 4053.2,
       "end": 4054.16,
-      "text": "the Teotinerkirche.",
+      "text": "the Theatinerkirche.",
       "chapter": null
     },
     {
@@ -18390,7 +18390,7 @@
       "id": 2625,
       "start": 4086.06,
       "end": 4087.74,
-      "text": "From the center of Odeon's plots,",
+      "text": "From the center of Odeonsplatz,",
       "chapter": null
     },
     {
@@ -18404,7 +18404,7 @@
       "id": 2627,
       "start": 4091.18,
       "end": 4093.44,
-      "text": "Odeon's plots was part of the Wittelsbachs'",
+      "text": "Odeonsplatz was part of the Wittelsbachs'",
       "chapter": null
     },
     {
@@ -18859,7 +18859,7 @@
       "id": 2692,
       "start": 4205.18,
       "end": 4206.06,
-      "text": "from Odeon'splatz",
+      "text": "from Odeonsplatz",
       "chapter": null
     },
     {
@@ -19223,7 +19223,7 @@
       "id": 2744,
       "start": 4274.36,
       "end": 4275.6,
-      "text": "here on Odeon's Plots,",
+      "text": "here on Odeonsplatz,",
       "chapter": null
     },
     {
@@ -19650,7 +19650,7 @@
       "id": 2805,
       "start": 4346.9,
       "end": 4347.82,
-      "text": "Odian's plots.",
+      "text": "Odeonsplatz.",
       "chapter": null
     },
     {
@@ -19699,7 +19699,7 @@
       "id": 2812,
       "start": 4354.82,
       "end": 4355.74,
-      "text": "the Ubon entry.",
+      "text": "the U-Bahn entry.",
       "chapter": null
     },
     {
@@ -20105,7 +20105,7 @@
       "id": 2870,
       "start": 4427.44,
       "end": 4428.64,
-      "text": "facing Odeon's Platz,",
+      "text": "facing Odeonsplatz,",
       "chapter": null
     },
     {
@@ -20231,7 +20231,7 @@
       "id": 2888,
       "start": 4448.08,
       "end": 4449.3,
-      "text": "Catholic Vittlesbox.",
+      "text": "Catholic Wittelsbachs.",
       "chapter": null
     },
     {

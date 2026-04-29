@@ -274,7 +274,7 @@
       "id": 37,
       "start": 95.12,
       "end": 97.44,
-      "text": "of the old town they call Alderiki.",
+      "text": "of the old town they call Auld Reekie.",
       "chapter": null
     },
     {
@@ -526,7 +526,7 @@
       "id": 73,
       "start": 182.22,
       "end": 183.22,
-      "text": "and Cannon Gate,",
+      "text": "and Canongate,",
       "chapter": null
     },
     {
@@ -1023,7 +1023,7 @@
       "id": 144,
       "start": 328.3,
       "end": 330.28,
-      "text": "Nemo me impune la quesit.",
+      "text": "Nemo me impune lacessit.",
       "chapter": null
     },
     {
@@ -1415,7 +1415,7 @@
       "id": 200,
       "start": 420.96,
       "end": 422.16,
-      "text": "atop Colton Hill.",
+      "text": "atop Calton Hill.",
       "chapter": null
     },
     {
@@ -2297,7 +2297,7 @@
       "id": 326,
       "start": 560.54,
       "end": 561.66,
-      "text": "into the Norlock.",
+      "text": "into the Nor Loch.",
       "chapter": null
     },
     {
@@ -3515,7 +3515,7 @@
       "id": 500,
       "start": 751.64,
       "end": 752.24,
-      "text": "Celt-wearing,",
+      "text": "kilt-wearing,",
       "chapter": null
     },
     {
@@ -6112,7 +6112,7 @@
       "id": 871,
       "start": 1289.68,
       "end": 1290.52,
-      "text": "Ald Rieke.",
+      "text": "Auld Reekie.",
       "chapter": null
     },
     {
@@ -6133,7 +6133,7 @@
       "id": 874,
       "start": 1295.56,
       "end": 1296.42,
-      "text": "Ald Rieke.",
+      "text": "Auld Reekie.",
       "chapter": null
     },
     {
@@ -6511,7 +6511,7 @@
       "id": 928,
       "start": 1369.86,
       "end": 1371.42,
-      "text": "and George IV Street,",
+      "text": "and George IV Bridge,",
       "chapter": null
     },
     {
@@ -9969,14 +9969,14 @@
       "id": 1422,
       "start": 2041.04,
       "end": 2043.68,
-      "text": "This is the Marquette Cross.",
+      "text": "This is the Mercat Cross.",
       "chapter": null
     },
     {
       "id": 1423,
       "start": 2059.14,
       "end": 2060.54,
-      "text": "The Marquette Cross",
+      "text": "The Mercat Cross",
       "chapter": null
     },
     {
@@ -9990,7 +9990,7 @@
       "id": 1425,
       "start": 2063.12,
       "end": 2064.06,
-      "text": "the Marquette Cross,",
+      "text": "the Mercat Cross,",
       "chapter": null
     },
     {
@@ -10151,7 +10151,7 @@
       "id": 1448,
       "start": 2091.86,
       "end": 2092.72,
-      "text": "The Marquette Cross",
+      "text": "The Mercat Cross",
       "chapter": null
     },
     {
@@ -10361,7 +10361,7 @@
       "id": 1478,
       "start": 2130.36,
       "end": 2131.1,
-      "text": "Merckot Cross",
+      "text": "Mercat Cross",
       "chapter": null
     },
     {
@@ -11299,7 +11299,7 @@
       "id": 1612,
       "start": 2316.5,
       "end": 2317.68,
-      "text": "is Coburn Street.",
+      "text": "is Cockburn Street.",
       "chapter": null
     },
     {
@@ -11432,7 +11432,7 @@
       "id": 1631,
       "start": 2338.0,
       "end": 2338.96,
-      "text": "from Coburn Street,",
+      "text": "from Cockburn Street,",
       "chapter": null
     },
     {
@@ -11460,7 +11460,7 @@
       "id": 1635,
       "start": 2343.66,
       "end": 2344.26,
-      "text": "Coburn Street",
+      "text": "Cockburn Street",
       "chapter": null
     },
     {
@@ -12601,7 +12601,7 @@
       "id": 1798,
       "start": 2553.76,
       "end": 2554.92,
-      "text": "and Geoffrey Streets.",
+      "text": "and Jeffrey Streets.",
       "chapter": null
     },
     {
@@ -12734,7 +12734,7 @@
       "id": 1817,
       "start": 2590.16,
       "end": 2591.0,
-      "text": "Cannon Gate,",
+      "text": "Canongate,",
       "chapter": null
     },
     {
@@ -13119,14 +13119,14 @@
       "id": 1872,
       "start": 2661.74,
       "end": 2662.96,
-      "text": "of the Colton Cemetery",
+      "text": "of the Calton Cemetery",
       "chapter": null
     },
     {
       "id": 1873,
       "start": 2662.96,
       "end": 2664.22,
-      "text": "on Colton Hill.",
+      "text": "on Calton Hill.",
       "chapter": null
     },
     {
@@ -13273,7 +13273,7 @@
       "id": 1894,
       "start": 2687.94,
       "end": 2688.96,
-      "text": "to go up Colton Hill",
+      "text": "to go up Calton Hill",
       "chapter": null
     },
     {
@@ -13567,7 +13567,7 @@
       "id": 1936,
       "start": 2776.66,
       "end": 2777.96,
-      "text": "The Scots, Gales,",
+      "text": "The Scots, Gaels,",
       "chapter": null
     },
     {
@@ -14169,7 +14169,7 @@
       "id": 2022,
       "start": 2905.3,
       "end": 2906.58,
-      "text": "called Caddenhead's.",
+      "text": "called Cadenhead's.",
       "chapter": null
     },
     {
@@ -14204,7 +14204,7 @@
       "id": 2027,
       "start": 2911.92,
       "end": 2913.16,
-      "text": "Caddenhead's whiskey shop",
+      "text": "Cadenhead's whiskey shop",
       "chapter": null
     },
     {
@@ -14379,7 +14379,7 @@
       "id": 2052,
       "start": 2944.62,
       "end": 2945.32,
-      "text": "Caddenhead's,",
+      "text": "Cadenhead's,",
       "chapter": null
     },
     {
@@ -14554,7 +14554,7 @@
       "id": 2077,
       "start": 2977.96,
       "end": 2979.42,
-      "text": "is Cannon Gate Church,",
+      "text": "is Canongate Kirk,",
       "chapter": null
     },
     {
@@ -14827,7 +14827,7 @@
       "id": 2116,
       "start": 3027.22,
       "end": 3028.38,
-      "text": "the Cannon Gate Church,",
+      "text": "the Canongate Kirk,",
       "chapter": null
     },
     {
@@ -14848,7 +14848,7 @@
       "id": 2119,
       "start": 3031.56,
       "end": 3041.5,
-      "text": "The Cannon Gate Church",
+      "text": "The Canongate Kirk",
       "chapter": null
     },
     {
@@ -15247,7 +15247,7 @@
       "id": 2176,
       "start": 3112.4,
       "end": 3113.16,
-      "text": "of Colton Hill.",
+      "text": "of Calton Hill.",
       "chapter": null
     },
     {
@@ -15436,7 +15436,7 @@
       "id": 2203,
       "start": 3143.8,
       "end": 3144.78,
-      "text": "Robert Ferguson,",
+      "text": "Robert Fergusson,",
       "chapter": null
     },
     {
@@ -16220,7 +16220,7 @@
       "id": 2315,
       "start": 3455.14,
       "end": 3456.18,
-      "text": "Enrique Mirales",
+      "text": "Enric Miralles",
       "chapter": null
     },
     {

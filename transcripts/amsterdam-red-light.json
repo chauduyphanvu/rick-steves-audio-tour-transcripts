@@ -505,14 +505,14 @@
       "id": 70,
       "start": 179.18,
       "end": 183.08,
-      "text": "The tour begins from Dom Square to Vormistrat.",
+      "text": "The tour begins from Dam Square to Warmoesstraat.",
       "chapter": null
     },
     {
       "id": 71,
       "start": 184.3,
       "end": 186.2,
-      "text": "Start on Dom Square.",
+      "text": "Start on Dam Square.",
       "chapter": null
     },
     {
@@ -533,14 +533,14 @@
       "id": 74,
       "start": 193.36,
       "end": 194.76,
-      "text": "called Vormistrat.",
+      "text": "called Warmoesstraat.",
       "chapter": null
     },
     {
       "id": 75,
       "start": 194.76,
       "end": 197.04,
-      "text": "Start walking down Vormistrat,",
+      "text": "Start walking down Warmoesstraat,",
       "chapter": null
     },
     {
@@ -561,7 +561,7 @@
       "id": 78,
       "start": 202.38,
       "end": 204.04,
-      "text": "As you walk down Vormistrat,",
+      "text": "As you walk down Warmoesstraat,",
       "chapter": null
     },
     {
@@ -631,7 +631,7 @@
       "id": 88,
       "start": 223.5,
       "end": 225.98,
-      "text": "It grew up between the harbor and the Dom Square,",
+      "text": "It grew up between the harbor and the Dam Square,",
       "chapter": null
     },
     {
@@ -750,7 +750,7 @@
       "id": 105,
       "start": 257.98,
       "end": 259.88,
-      "text": "At Vormistrat, number 141,",
+      "text": "At Warmoesstraat, number 141,",
       "chapter": null
     },
     {
@@ -841,7 +841,7 @@
       "id": 118,
       "start": 288.4,
       "end": 290.86,
-      "text": "From here, continue along Vormistrat.",
+      "text": "From here, continue along Warmoesstraat.",
       "chapter": null
     },
     {
@@ -1030,7 +1030,7 @@
       "id": 145,
       "start": 355.16,
       "end": 356.98,
-      "text": "Keep walking down Varmistrad.",
+      "text": "Keep walking down Warmoesstraat.",
       "chapter": null
     },
     {
@@ -1114,7 +1114,7 @@
       "id": 157,
       "start": 383.4,
       "end": 385.7,
-      "text": "of Wormistrad and Wiedekerksteg.",
+      "text": "of Warmoesstraat and Wijde Kerksteeg.",
       "chapter": null
     },
     {
@@ -1198,7 +1198,7 @@
       "id": 169,
       "start": 413.82,
       "end": 416.72,
-      "text": "Now continue down Varmistrad a few more steps.",
+      "text": "Now continue down Warmoesstraat a few more steps.",
       "chapter": null
     },
     {
@@ -1408,7 +1408,7 @@
       "id": 199,
       "start": 479.88,
       "end": 481.48,
-      "text": "Continue down, Varmistrad,",
+      "text": "Continue down, Warmoesstraat,",
       "chapter": null
     },
     {
@@ -1555,7 +1555,7 @@
       "id": 220,
       "start": 519.08,
       "end": 520.2,
-      "text": "back at Condomery.",
+      "text": "back at Condomerie.",
       "chapter": null
     },
     {
@@ -1576,7 +1576,7 @@
       "id": 223,
       "start": 524.86,
       "end": 528.34,
-      "text": "Backtrack a few steps up Varmistrad",
+      "text": "Backtrack a few steps up Warmoesstraat",
       "chapter": null
     },
     {
@@ -1597,7 +1597,7 @@
       "id": 226,
       "start": 531.5,
       "end": 532.34,
-      "text": "with Wiedekerksteg,",
+      "text": "with Wijde Kerksteeg,",
       "chapter": null
     },
     {
@@ -1667,7 +1667,7 @@
       "id": 236,
       "start": 549.78,
       "end": 563.38,
-      "text": "The Old Church, or Odekirk.",
+      "text": "The Old Church, or Oude Kerk.",
       "chapter": null
     },
     {
@@ -1786,7 +1786,7 @@
       "id": 253,
       "start": 599.46,
       "end": 601.26,
-      "text": "Amsterdam built the Neuekirk,",
+      "text": "Amsterdam built the Nieuwe Kerk,",
       "chapter": null
     },
     {
@@ -3431,7 +3431,7 @@
       "id": 488,
       "start": 966.68,
       "end": 968.18,
-      "text": "Dalla Begeinensteg.",
+      "text": "Dollebegijnensteeg.",
       "chapter": null
     },
     {
@@ -4523,7 +4523,7 @@
       "id": 644,
       "start": 1201.6,
       "end": 1202.8,
-      "text": "Return to the Odakirk",
+      "text": "Return to the Oude Kerk",
       "chapter": null
     },
     {
@@ -4747,7 +4747,7 @@
       "id": 676,
       "start": 1244.66,
       "end": 1245.48,
-      "text": "Engerkerksteg.",
+      "text": "Enge Kerksteeg.",
       "chapter": null
     },
     {
@@ -5349,7 +5349,7 @@
       "id": 762,
       "start": 1361.48,
       "end": 1362.46,
-      "text": "Odekirk Spline",
+      "text": "Oudekerkssplein",
       "chapter": null
     },
     {
@@ -5405,7 +5405,7 @@
       "id": 770,
       "start": 1383.66,
       "end": 1384.34,
-      "text": "But Davalin",
+      "text": "But De Wallen",
       "chapter": null
     },
     {
@@ -5475,7 +5475,7 @@
       "id": 780,
       "start": 1396.92,
       "end": 1398.18,
-      "text": "at Odekirk Spline",
+      "text": "at Oudekerkssplein",
       "chapter": null
     },
     {
@@ -5930,14 +5930,14 @@
       "id": 845,
       "start": 1483.5,
       "end": 1484.84,
-      "text": "It's at Odezide's",
+      "text": "It's at Oudezijds",
       "chapter": null
     },
     {
       "id": 846,
       "start": 1484.84,
       "end": 1485.66,
-      "text": "Forburg Vault,",
+      "text": "Voorburgwal,",
       "chapter": null
     },
     {
@@ -6343,7 +6343,7 @@
       "id": 904,
       "start": 1569.04,
       "end": 1570.36,
-      "text": "Odezide's Forbergval,",
+      "text": "Oudezijds Voorburgwal,",
       "chapter": null
     },
     {
@@ -6434,7 +6434,7 @@
       "id": 917,
       "start": 1591.98,
       "end": 1592.8,
-      "text": "called Davalen,",
+      "text": "called De Wallen,",
       "chapter": null
     },
     {
@@ -7106,7 +7106,7 @@
       "id": 1013,
       "start": 1706.68,
       "end": 1708.36,
-      "text": "called St. Olfsteg.",
+      "text": "called Sint Olofssteeg.",
       "chapter": null
     },
     {
@@ -7176,14 +7176,14 @@
       "id": 1023,
       "start": 1718.46,
       "end": 1719.76,
-      "text": "with Zdike Street.",
+      "text": "with Zeedijk Street.",
       "chapter": null
     },
     {
       "id": 1024,
       "start": 1720.28,
       "end": 1721.36,
-      "text": "Turn left on Zdike",
+      "text": "Turn left on Zeedijk",
       "chapter": null
     },
     {
@@ -7218,7 +7218,7 @@
       "id": 1029,
       "start": 1726.14,
       "end": 1727.46,
-      "text": "Zdike runs along",
+      "text": "Zeedijk runs along",
       "chapter": null
     },
     {
@@ -7407,7 +7407,7 @@
       "id": 1056,
       "start": 1758.76,
       "end": 1759.76,
-      "text": "soon Zdike Street",
+      "text": "soon Zeedijk Street",
       "chapter": null
     },
     {
@@ -7435,7 +7435,7 @@
       "id": 1060,
       "start": 1763.34,
       "end": 1763.88,
-      "text": "damrack,",
+      "text": "Damrak,",
       "chapter": null
     },
     {
@@ -7456,7 +7456,7 @@
       "id": 1063,
       "start": 1766.44,
       "end": 1767.88,
-      "text": "at Zdike number 1,",
+      "text": "at Zeedijk number 1,",
       "chapter": null
     },
     {
@@ -7939,7 +7939,7 @@
       "id": 1132,
       "start": 1861.06,
       "end": 1862.04,
-      "text": "beyond De Valen,",
+      "text": "beyond De Wallen,",
       "chapter": null
     },
     {
@@ -8030,7 +8030,7 @@
       "id": 1145,
       "start": 1876.94,
       "end": 1877.94,
-      "text": "into Zee Dyke Street.",
+      "text": "into Zeedijk Street.",
       "chapter": null
     },
     {
@@ -8072,7 +8072,7 @@
       "id": 1151,
       "start": 1884.16,
       "end": 1885.42,
-      "text": "at Zee Dyke No. 1,",
+      "text": "at Zeedijk No. 1,",
       "chapter": null
     },
     {
@@ -8128,7 +8128,7 @@
       "id": 1159,
       "start": 1894.74,
       "end": 1895.78,
-      "text": "up Zee Dyke Street.",
+      "text": "up Zeedijk Street.",
       "chapter": null
     },
     {
@@ -8212,14 +8212,14 @@
       "id": 1171,
       "start": 1907.62,
       "end": 1908.52,
-      "text": "of De Valen.",
+      "text": "of De Wallen.",
       "chapter": null
     },
     {
       "id": 1172,
       "start": 1908.52,
       "end": 1916.46,
-      "text": "Walking along Zee Dyke,",
+      "text": "Walking along Zeedijk,",
       "chapter": null
     },
     {
@@ -8247,7 +8247,7 @@
       "id": 1176,
       "start": 1921.24,
       "end": 1921.84,
-      "text": "Zee Dyke Street",
+      "text": "Zeedijk Street",
       "chapter": null
     },
     {
@@ -8352,7 +8352,7 @@
       "id": 1191,
       "start": 1941.68,
       "end": 1942.18,
-      "text": "De Valen",
+      "text": "De Wallen",
       "chapter": null
     },
     {
@@ -8443,7 +8443,7 @@
       "id": 1204,
       "start": 1956.3,
       "end": 1957.56,
-      "text": "down Zee Dyke Street,",
+      "text": "down Zeedijk Street,",
       "chapter": null
     },
     {
@@ -8597,7 +8597,7 @@
       "id": 1226,
       "start": 1982.38,
       "end": 1983.62,
-      "text": "down Zee Dyke Street",
+      "text": "down Zeedijk Street",
       "chapter": null
     },
     {
@@ -8968,7 +8968,7 @@
       "id": 1279,
       "start": 2041.62,
       "end": 2042.52,
-      "text": "that Zee Dyke",
+      "text": "that Zeedijk",
       "chapter": null
     },
     {
@@ -9059,7 +9059,7 @@
       "id": 1292,
       "start": 2058.16,
       "end": 2058.76,
-      "text": "Zee Dyke Street",
+      "text": "Zeedijk Street",
       "chapter": null
     },
     {
@@ -9409,7 +9409,7 @@
       "id": 1342,
       "start": 2110.56,
       "end": 2111.42,
-      "text": "and Ziedijk Street",
+      "text": "and Zeedijk Street",
       "chapter": null
     },
     {
@@ -9451,7 +9451,7 @@
       "id": 1348,
       "start": 2118.54,
       "end": 2119.88,
-      "text": "The Café de Manja",
+      "text": "The Café 't Mandje",
       "chapter": null
     },
     {
@@ -9549,14 +9549,14 @@
       "id": 1362,
       "start": 2135.2,
       "end": 2136.16,
-      "text": "Bette van Barron,",
+      "text": "Bet van Beeren,",
       "chapter": null
     },
     {
       "id": 1363,
       "start": 2136.16,
       "end": 2137.62,
-      "text": "the Queen of Ziedijk.",
+      "text": "the Queen of Zeedijk.",
       "chapter": null
     },
     {
@@ -9731,7 +9731,7 @@
       "id": 1388,
       "start": 2162.6,
       "end": 2163.46,
-      "text": "Ziedijk Street",
+      "text": "Zeedijk Street",
       "chapter": null
     },
     {
@@ -10011,7 +10011,7 @@
       "id": 1428,
       "start": 2205.52,
       "end": 2207.46,
-      "text": "at Korta Stormstegg Street.",
+      "text": "at Korte Stormsteeg Street.",
       "chapter": null
     },
     {
@@ -10060,7 +10060,7 @@
       "id": 1435,
       "start": 2215.32,
       "end": 2217.02,
-      "text": "Odeside's Okterbergvall.",
+      "text": "Oudezijds Achterburgwal.",
       "chapter": null
     },
     {
@@ -10074,14 +10074,14 @@
       "id": 1437,
       "start": 2224.92,
       "end": 2226.48,
-      "text": "along Odeside's",
+      "text": "along Oudezijds",
       "chapter": null
     },
     {
       "id": 1438,
       "start": 2226.48,
       "end": 2227.28,
-      "text": "Okterbergvall.",
+      "text": "Achterburgwal.",
       "chapter": null
     },
     {
@@ -10676,7 +10676,7 @@
       "id": 1523,
       "start": 2327.34,
       "end": 2328.44,
-      "text": "as the one on the dam rack",
+      "text": "as the one on the Damrak",
       "chapter": null
     },
     {
@@ -10851,14 +10851,14 @@
       "id": 1548,
       "start": 2357.84,
       "end": 2359.1,
-      "text": "down Odezide's",
+      "text": "down Oudezijds",
       "chapter": null
     },
     {
       "id": 1549,
       "start": 2359.1,
       "end": 2359.84,
-      "text": "Forbergval.",
+      "text": "Voorburgwal.",
       "chapter": null
     },
     {
@@ -10970,21 +10970,21 @@
       "id": 1565,
       "start": 2383.52,
       "end": 2384.4,
-      "text": "on Odezide's",
+      "text": "on Oudezijds",
       "chapter": null
     },
     {
       "id": 1566,
       "start": 2384.4,
       "end": 2384.48,
-      "text": "Odezide's",
+      "text": "Oudezijds",
       "chapter": null
     },
     {
       "id": 1567,
       "start": 2384.48,
       "end": 2385.48,
-      "text": "Odezide's",
+      "text": "Oudezijds",
       "chapter": null
     },
     {
@@ -13812,7 +13812,7 @@
       "id": 1971,
       "start": 2877.82,
       "end": 2879.06,
-      "text": "Dom Square is just",
+      "text": "Dam Square is just",
       "chapter": null
     },
     {
@@ -13875,7 +13875,7 @@
       "id": 1980,
       "start": 2888.62,
       "end": 2889.62,
-      "text": "on Dom Square.",
+      "text": "on Dam Square.",
       "chapter": null
     },
     {

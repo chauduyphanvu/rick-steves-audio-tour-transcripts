@@ -31,7 +31,7 @@ The city's 2,000-year history.
 Start at the Church of St. Clement Danes.
 The closest tube stop is called Temple.
 It's easiest to just ride the tube there, but some may wish to walk from Trafalgar Square heading east one mile on the busy boulevard called The Strand.
-To reach the Church of St. Clement Danes from the Temple tube stop, walk uphill on Arendelle Street until it intersects with The Strand.
+To reach the Church of St. Clement Danes from the Temple tube stop, walk uphill on Arundel Street until it intersects with The Strand.
 As you make your way to St. Clement Danes, listen to Rick give an overview of the city's history.
 Rick?
 This district, called The City, stretches from near St. Clement Danes to the Tower of London.
@@ -52,7 +52,7 @@ The streets were narrow, winding, unpaved, and unlit.
 Horses and animals jockeyed for space with milkmaids, cobblers, sailors, actors, ladies in velvet dresses, and gentlemen in striped leotards.
 This bustling port town on the Thames was Britain's gateway to the world.
 Businessmen from all around Europe gathered here to trade exotic goods.
-theaters like Shakespeare's Globe drew patrons across the river to Suffolk for an evening's entertainment.
+theaters like Shakespeare's Globe drew patrons across the river to Southwark for an evening's entertainment.
 And a budding publishing industry was making London the center of words and ideas it remains to this day.
 Just when things were going so well, London suffered a catastrophe that would change it forever.
 In 1666, the city of Wood was incinerated by the Great Fire, and it had to be rebuilt nearly from scratch.
@@ -66,7 +66,7 @@ It's a neighborhood of honking horns, modern bank buildings, and retail stores.
 Only about 7,000 people actually live here, but on work days, it's packed with hundreds of thousands of commuters, bankers, lawyers, secretaries, accountants, and coffee shop baristas.
 Yes, it's a concrete jungle, swinging through the streets as if on vines we'll pass desk monkeys, clutching cell phones like bananas.
 Okay, Rick, I better take it from here.
-Our tour starts at the busy intersection of Arendelle Street and the Strand.
+Our tour starts at the busy intersection of Arundel Street and the Strand.
 Find the church with a steeple over its entrance, surrounded by modern traffic, the Church of St. Clement Danes.
 The Church of St. Clement Danes.
 The church, with its wedding cake steeple, sits in the middle of a tangle of traffic.
@@ -192,7 +192,7 @@ The wigs are a remnant of French manners of the 1700s, when every self-respectin
 By now, you should be back on Fleet Street.
 Stand in front of Prince Henry's room and survey the scene.
 Fleet Street has been the notorious haunt of a powerful combination, lawyers and the media.
-First came the lawyers at the ins of court.
+First came the lawyers at the Inns of Court.
 Then, in 1500, a newfangled invention arrived in the city, the printing press.
 Fleet Street became the center of an early information age.
 In 1702, the first daily newspaper appeared.
@@ -263,9 +263,9 @@ Don't worry, we'll soon run into Dr. Johnson's house.
 As you enter Johnson's world, listen to what the writer told his young friend and biographer, James Boswell.
 Sir, he said, Sir, if you wish to have a just notion of the magnitude of this city, you must survey the innumerable little lanes and courts.
 Thank you, good doctor.
-The little lanes and courts eventually spill into the quiet courtyard called Goff Square with Johnson's house.
+The little lanes and courts eventually spill into the quiet courtyard called Gough Square with Johnson's house.
 Dr. Johnson's house is at the top of the square on your left as you enter.
-If you got turned around, Goff Square is located about a block north of Fleet Street.
+If you got turned around, Gough Square is located about a block north of Fleet Street.
 Dr. Johnson's house.
 When a man is tired of London, wrote Samuel Johnson, he is tired of life, for there is in London all that life can afford.
 Samuel Johnson, who lived from 1709 to 1784, loved to wander these twisting lanes.
@@ -276,7 +276,7 @@ He took in the illicit dogfights where terriers battled cornered rats while men 
 Johnson became a well-known eccentric, a man about town, though he always seemed to live on the fringes of poverty.
 A contemporary described the man as, quote, tall, stout, and slovenly in his dress.
 Feel free to stroll around this pleasant courtyard while Rick tells us more about Johnson and his times.
-At the far end of Goff Square is a statue of Johnson's beloved cat, Hodge, who dined on oysters.
+At the far end of Gough Square is a statue of Johnson's beloved cat, Hodge, who dined on oysters.
 Johnson lived in this house from 1748 until 1759.
 He prayed at St. Clement Dane's and drank in the Fleet Street pubs.
 It was here, in the attic of this house, that he produced his most famous work, A Dictionary of the English Language.
@@ -295,7 +295,7 @@ You climb four stories decorated with period furniture.
 There's a first edition of Johnson's Dictionary and pictures of Johnson, Garrick, and Boswell.
 Nothing's roped off or behind glass, and you can browse at will.
 Finally, you arrive at the top-floor garret where literary history was made, the birthplace of the dictionary that standardized our English language.
-Walk to the far end of Goff Square.
+Walk to the far end of Gough Square.
 Many of the square's offices house lawyers.
 They're called barristers or solicitors here in Britain.
 On the doorways, notice the lists of names and titles.
@@ -324,7 +324,7 @@ The Cheshire Cheese is a place to immerse yourself in a world largely unchanged 
 A world of reporters trying to meet a deadline and lawyers trying to crack a case.
 It's also a world of many famous characters who dropped by over the generations.
 Of Alfred Lord Tennyson inventing rhymes, and Arthur Conan Doyle solving crimes.
-Of W.B. Yates, Teddy Roosevelt, and Mark Twain.
+Of W.B. Yeats, Teddy Roosevelt, and Mark Twain.
 Step back out on Fleet Street and take in the stunning view of the dome of St. Paul's Cathedral.
 View of St. Paul's, the Blitz, the Great Fire, the Plague, and Christopher Wren.
 Think of the changes this city has been through.
@@ -373,8 +373,8 @@ You'll find these architectural elements in most of Wren's churches.
 Notice that the pews bear the names of departed journalists.
 St. Brides is nicknamed both the Cathedral of Fleet Street and the Printer's Church.
 It's been home to newspaper reporters, scholars, and literati since 1500.
-That's the year a man named Winken de Ward set up his printing press right here on church property.
-De Ward's press first served the literate clergy of St. Brides, but was soon adopted by secular scholars, bookmakers, and newspapers as Fleet Street became a global center for printed information.
+That's the year a man named Wynkyn de Worde set up his printing press right here on church property.
+De Worde's press first served the literate clergy of St. Brides, but was soon adopted by secular scholars, bookmakers, and newspapers as Fleet Street became a global center for printed information.
 During World War II, St. Brides suffered terribly in the Blitz.
 Today's structure was largely rebuilt after the war.
 But because of Hitler's bombs, the church was instantly excavated, clear down to its 6th-century Saxon foundations, revealing previously unknown history.
@@ -541,7 +541,7 @@ As you walk, you'll pass by Bread Street.
 If you were to detour two blocks south on Bread Street, our walk won't go there, but if you were to take the detour, on the corner of Bread and Cannon Streets, you'd find the site of the Mermaid Tavern.
 This was Shakespeare's favorite haunt.
 Not a trace of it remains today, but that's where it stood.
-In the early 1600s, Sweet Will would meet at the Mermaid along with fellow writers Ben Johnson, Sir Walter Raleigh, and John Donne.
+In the early 1600s, Sweet Will would meet at the Mermaid along with fellow writers Ben Jonson, Sir Walter Raleigh, and John Donne.
 There they'd enjoy food, good ale, and literary conversation.
 One of the group, Francis Beaumont, wrote, What things have we seen done at the Mermaid?
 Heard words that have been so nimble and so full of subtle flame.
@@ -549,7 +549,7 @@ And those words are all that's left of the Mermaid Tavern.
 A little further east along Cheapside is our next stop, the Church of St. Mary Le Bow.
 Locals refer to it as Marley Bow.
 The church is topped by another tall Wren steeple.
-St. Mary Le Bow and Beaulain.
+St. Mary Le Bow and Bow Lane.
 From London's earliest Christian times, a church has stood here.
 The steeple of St. Mary Le Bow, rebuilt after the fire, is one of Wren's most impressive.
 Look at the steeple's midsection.
@@ -575,7 +575,7 @@ The church has not one, but two pulpits.
 These are used today for point-counterpoint debate of moral issues.
 Let's continue on, strolling through the Cockney neighborhood to our next stop.
 So return to Cheapside and continue east.
-Just a few steps past St. Marleybo is the head of Bow Lane.
+Just a few steps past St. Mary le Bow is the head of Bow Lane.
 But we won't stop.
 I know, I know.
 We won't stop here at Bow Lane.
@@ -614,7 +614,7 @@ True, if a bit demeaning.
 Here's another one.
 Hey, Lisa, after the tour, let's head to the pub for some Britneys.
 Um, I don't get that one.
-A Brittany, short for Brittany Spears, which is a phrase that rhymes with beers.
+A Brittany, short for Britney Spears, which is a phrase that rhymes with beers.
 So, let's grab some Britneys.
 Whatever butters your crumpet.
 For now, let's leave the world of the past and enter London's bustling financial district.
@@ -661,7 +661,7 @@ Now look farther in the distance at some of the financial district's impressive 
 Rising up behind the Bank of England is the black-capped skyscraper called Tower 42.
 At 600 feet, it's the city's tallest.
 But it's not London's tallest, which is Canary Wharf further to the east.
-To the right, behind the Royal Exchange, is the tip of the bullet-shaped, spiral-ribbed glass building called 30 St. Mary X.
+To the right, behind the Royal Exchange, is the tip of the bullet-shaped, spiral-ribbed glass building called 30 St. Mary Axe.
 Built in 2003, this 40-story building is probably better known as the Gherkin, or Pickle.
 And just to the right of that is another building that's instantly recognizable by its nickname, the Cheese Grater.
 You're standing next to historic Mansion House.

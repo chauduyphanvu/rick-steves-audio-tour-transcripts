@@ -295,14 +295,14 @@
       "id": 40,
       "start": 130.76,
       "end": 135.26,
-      "text": "Enter the site from the main entrance located on Adria Noe Street.",
+      "text": "Enter the site from the main entrance located on Adrianou Street.",
       "chapter": null
     },
     {
       "id": 41,
       "start": 136.04,
       "end": 138.32,
-      "text": "The closest metro stop is Monasteraki.",
+      "text": "The closest metro stop is Monastiraki.",
       "chapter": null
     },
     {
@@ -883,7 +883,7 @@
       "id": 124,
       "start": 429.54,
       "end": 438.84,
-      "text": "Now turn your attention to the Stoa of Atalos.",
+      "text": "Now turn your attention to the Stoa of Attalos.",
       "chapter": null
     },
     {
@@ -918,7 +918,7 @@
       "id": 129,
       "start": 448.84,
       "end": 467.58,
-      "text": "The Stoa of Atalos",
+      "text": "The Stoa of Attalos",
       "chapter": null
     },
     {
@@ -939,7 +939,7 @@
       "id": 132,
       "start": 474.26,
       "end": 477.02,
-      "text": "by King Atalos II of Pergamum",
+      "text": "by King Attalos II of Pergamum",
       "chapter": null
     },
     {
@@ -960,7 +960,7 @@
       "id": 135,
       "start": 480.94,
       "end": 483.18,
-      "text": "Atalos was, like so many other ancient people,",
+      "text": "Attalos was, like so many other ancient people,",
       "chapter": null
     },
     {
@@ -1205,7 +1205,7 @@
       "id": 170,
       "start": 564.24,
       "end": 565.84,
-      "text": "to the Stoa of Atalos,",
+      "text": "to the Stoa of Attalos,",
       "chapter": null
     },
     {
@@ -1674,7 +1674,7 @@
       "id": 237,
       "start": 747.26,
       "end": 749.26,
-      "text": "called the Clearoterion.",
+      "text": "called the Kleroterion.",
       "chapter": null
     },
     {
@@ -1814,7 +1814,7 @@
       "id": 257,
       "start": 796.64,
       "end": 799.02,
-      "text": "The Mysticles and Aristides.",
+      "text": "Themistocles and Aristides.",
       "chapter": null
     },
     {
@@ -2570,7 +2570,7 @@
       "id": 365,
       "start": 1040.18,
       "end": 1042.1,
-      "text": "the reconstructed stoa of Atalos",
+      "text": "the reconstructed stoa of Attalos",
       "chapter": null
     },
     {
@@ -3774,14 +3774,14 @@
       "id": 537,
       "start": 1347.98,
       "end": 1349.72,
-      "text": "is the Erechtheon Temple.",
+      "text": "is the Erechtheion Temple.",
       "chapter": null
     },
     {
       "id": 538,
       "start": 1350.74,
       "end": 1351.88,
-      "text": "And below the Erechtheon,",
+      "text": "And below the Erechtheion,",
       "chapter": null
     },
     {
@@ -4530,7 +4530,7 @@
       "id": 645,
       "start": 1511.56,
       "end": 1512.86,
-      "text": "or on the Pinnock's Hill,",
+      "text": "or on the Pnyx Hill,",
       "chapter": null
     },
     {
@@ -4600,7 +4600,7 @@
       "id": 655,
       "start": 1528.68,
       "end": 1529.84,
-      "text": "called the Bulaterion.",
+      "text": "called the Bouleuterion.",
       "chapter": null
     },
     {
@@ -5370,7 +5370,7 @@
       "id": 765,
       "start": 1688.68,
       "end": 1690.08,
-      "text": "called the Pronaus,",
+      "text": "called the Pronaos,",
       "chapter": null
     },
     {
@@ -5405,7 +5405,7 @@
       "id": 770,
       "start": 1694.84,
       "end": 1695.34,
-      "text": "or Sela.",
+      "text": "or Cella.",
       "chapter": null
     },
     {
@@ -5489,7 +5489,7 @@
       "id": 782,
       "start": 1710.86,
       "end": 1711.62,
-      "text": "and meadow peas",
+      "text": "and metopes",
       "chapter": null
     },
     {
@@ -7442,7 +7442,7 @@
       "id": 1061,
       "start": 2061.86,
       "end": 2062.7,
-      "text": "Hadrian was a Grecofile",
+      "text": "Hadrian was a Grecophile",
       "chapter": null
     },
     {
@@ -7652,7 +7652,7 @@
       "id": 1091,
       "start": 2101.64,
       "end": 2102.6,
-      "text": "Adriano,",
+      "text": "Adrianou,",
       "chapter": null
     },
     {
@@ -8786,7 +8786,7 @@
       "id": 1253,
       "start": 2321.6,
       "end": 2322.92,
-      "text": "Keramacos Metro Stop.",
+      "text": "Kerameikos Metro Stop.",
       "chapter": null
     },
     {
@@ -8905,7 +8905,7 @@
       "id": 1270,
       "start": 2347.2,
       "end": 2348.78,
-      "text": "This carried the peplis,",
+      "text": "This carried the peplos,",
       "chapter": null
     },
     {
@@ -9220,7 +9220,7 @@
       "id": 1315,
       "start": 2433.76,
       "end": 2434.38,
-      "text": "freeze fragments,",
+      "text": "frieze fragments,",
       "chapter": null
     },
     {
@@ -10452,7 +10452,7 @@
       "id": 1491,
       "start": 2712.06,
       "end": 2713.1,
-      "text": "the Syri neighborhood,",
+      "text": "the Psyri neighborhood,",
       "chapter": null
     },
     {
@@ -10466,7 +10466,7 @@
       "id": 1493,
       "start": 2715.3,
       "end": 2715.86,
-      "text": "Monasteraki",
+      "text": "Monastiraki",
       "chapter": null
     },
     {
@@ -10739,7 +10739,7 @@
       "id": 1532,
       "start": 2773.92,
       "end": 2774.64,
-      "text": "Grease Guidebook.",
+      "text": "Greece Guidebook.",
       "chapter": null
     },
     {
